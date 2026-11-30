@@ -1,23 +1,23 @@
 trade_id,asset_type,asset,from_manager,to_manager
-2026-27-01,Player,Cunha,Donny,Julius
-2026-27-01,Draft Pick,2026 Julius 6th-round pick,Julius,Donny
-2026-27-01,Draft Pick,2026 Donny 9th-round pick,Julius,Donny
-2026-27-02,Player Rights,Rights to Barcola,Levi,Justin
-2026-27-02,Draft Pick,2027 Justin 7th-round pick,Justin,Levi
-2026-27-03,Player,Ayari,Donny,Levi
-2026-27-03,Player,Lindelöf,Donny,Levi
-2026-27-03,Draft Pick,2027 Donny 5th-round pick,Donny,Levi
-2026-27-03,Player,Araujo,Levi,Donny
-2026-27-03,Player,Barnes,Levi,Donny
-2026-27-03,Draft Pick,2027 Levi 9th-round pick,Levi,Donny
-2026-27-04,Player,Timber,Levi,Justin
-2026-27-04,Player,Costinha,Justin,Levi
-2026-27-04,Draft Pick,2027 Justin 8th-round pick,Justin,Levi
-2026-27-05,Player,Alisson Becker,Levi,Dylan
-2026-27-05,Draft Pick,2027 Levi 10th-round pick,Levi,Dylan
-2026-27-05,Player,Mike Penders,Dylan,Levi
-2026-27-05,Draft Pick,2027 Dylan 7th-round pick,Dylan,Levi
-2026-27-06,Player,Rodrigo Muniz,Donny,Ryan Houseman
-2026-27-06,Player,Rúben Dias,Donny,Ryan Houseman
-2026-27-06,Player,Jean-Philippe Mateta,Ryan Houseman,Donny
-2026-27-06,Player,Neco Williams,Ryan Houseman,Donny
+2026-27-01,Player,Cunha (MUN),Donny,Julius
+2026-27-01,Draft Pick,2026 6th-round pick (via Julius),Julius,Donny
+2026-27-01,Draft Pick,2026 9th-round pick (via Donny),Julius,Donny
+2026-27-02,Player Rights,Rights to Barcola (LIV),Levi,Justin
+2026-27-02,Draft Pick,2027 7th-round pick (via Justin),Justin,Levi
+2026-27-03,Player,Ayari (BHA),Donny,Levi
+2026-27-03,Player,Lindelöf (AVL),Donny,Levi
+2026-27-03,Draft Pick,2027 5th-round pick (via Donny),Donny,Levi
+2026-27-03,Player,Araujo (LIV),Levi,Donny
+2026-27-03,Player,Barnes (NEW),Levi,Donny
+2026-27-03,Draft Pick,2027 9th-round pick (via Levi),Levi,Donny
+2026-27-04,Player,Timber (ARS),Levi,Justin
+2026-27-04,Player,Costinha (BHA),Justin,Levi
+2026-27-04,Draft Pick,2027 8th-round pick (via Justin),Justin,Levi
+2026-27-05,Player,Alisson Becker (LIV),Levi,Dylan
+2026-27-05,Draft Pick,2027 10th-round pick (via Levi),Levi,Dylan
+2026-27-05,Player,Mike Penders (CHE),Dylan,Levi
+2026-27-05,Draft Pick,2027 7th-round pick (via Dylan),Dylan,Levi
+2026-27-06,Player,Rodrigo Muniz (FUL),Donny,Ryan Houseman
+2026-27-06,Player,Rúben Dias (MCI),Donny,Ryan Houseman
+2026-27-06,Player,Jean-Philippe Mateta (CRY),Ryan Houseman,Donny
+2026-27-06,Player,Neco Williams (NFO),Ryan Houseman,Donny
