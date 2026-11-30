@@ -4,7 +4,7 @@ Tracks a simple Elo-style rating within each season. Every manager starts at 150
 
 ## Best Quick Hits
 
-- **Latest Season Power #1**: Alexander Chaban (1556.2 in 2026-27).
+- **Latest Season Power #1**: Ryan Houseman (1544.4 in 2026-27).
 - **Highest Single-Season Peak**: Ryan Donlan reached 1645.6 after 2024-25 33.
 - **Most Weeks At #1 In A Season**: Ryan Donlan (26 weeks in 2024-25).
 
@@ -61,45 +61,46 @@ Use the tabs to switch between seasons. Each season has its own rating chart, fi
 <text class="axis-label" x="54" y="32.0" text-anchor="end">1600</text>
 <line class="tick-line" x1="64.0" y1="398" x2="64.0" y2="404" />
 <text class="axis-label" x="64.0" y="422" text-anchor="middle">Start</text>
-<line class="tick-line" x1="436.7" y1="398" x2="436.7" y2="404" />
-<text class="axis-label" x="436.7" y="422" text-anchor="middle">5</text>
-<line class="tick-line" x1="809.5" y1="398" x2="809.5" y2="404" />
-<text class="axis-label" x="809.5" y="422" text-anchor="middle">10</text>
+<line class="tick-line" x1="405.7" y1="398" x2="405.7" y2="404" />
+<text class="axis-label" x="405.7" y="422" text-anchor="middle">5</text>
+<line class="tick-line" x1="747.3" y1="398" x2="747.3" y2="404" />
+<text class="axis-label" x="747.3" y="422" text-anchor="middle">10</text>
 <line class="tick-line" x1="884.0" y1="398" x2="884.0" y2="404" />
-<text class="axis-label" x="884.0" y="422" text-anchor="middle">11</text>
+<text class="axis-label" x="884.0" y="422" text-anchor="middle">12</text>
 <text class="axis-caption" x="474.0" y="446" text-anchor="middle">Week</text>
 <text class="axis-caption" transform="translate(18 213.0) rotate(-90)" text-anchor="middle">Power rating</text>
-<polyline class="rating-line" points="64.0,213.0 138.5,190.8 213.1,170.1 287.6,149.4 362.2,128.6 436.7,110.6 511.3,138.5 585.8,163.4 660.4,188.1 734.9,210.1 809.5,231.8 884.0,250.4" stroke="hsl(44 76% 38%)"><title>Ryan Donlan</title></polyline>
-<circle class="rating-endpoint" cx="884.0" cy="250.4" r="3.5" fill="hsl(44 76% 38%)"><title>Ryan Donlan</title></circle>
-<polyline class="rating-line" points="64.0,213.0 138.5,235.2 213.1,255.9 287.6,233.7 362.2,211.5 436.7,189.2 511.3,167.2 585.8,192.3 660.4,171.5 734.9,195.1 809.5,173.4 884.0,194.5" stroke="hsl(352 76% 38%)"><title>Justin Miller</title></polyline>
-<circle class="rating-endpoint" cx="884.0" cy="194.5" r="3.5" fill="hsl(352 76% 38%)"><title>Justin Miller</title></circle>
-<polyline class="rating-line" points="64.0,213.0 138.5,190.8 213.1,168.6 287.6,190.9 362.2,170.3 436.7,195.4 511.3,217.4 585.8,192.4 660.4,172.9 734.9,194.9 809.5,172.3 884.0,154.2" stroke="hsl(12 76% 38%)"><title>Ryan Houseman</title></polyline>
-<circle class="rating-endpoint" cx="884.0" cy="154.2" r="3.5" fill="hsl(12 76% 38%)"><title>Ryan Houseman</title></circle>
-<polyline class="rating-line" points="64.0,213.0 138.5,190.8 213.1,214.5 287.6,238.2 362.2,258.7 436.7,236.5 511.3,214.1 585.8,235.1 660.4,210.4 734.9,186.9 809.5,167.4 884.0,195.1" stroke="hsl(266 76% 38%)"><title>Luke Lockwood</title></polyline>
-<circle class="rating-endpoint" cx="884.0" cy="195.1" r="3.5" fill="hsl(266 76% 38%)"><title>Luke Lockwood</title></circle>
-<polyline class="rating-line" points="64.0,213.0 138.5,190.8 213.1,170.1 287.6,147.9 362.2,174.6 436.7,153.6 511.3,178.6 585.8,157.6 660.4,182.1 734.9,160.1 809.5,143.1 884.0,122.0" stroke="hsl(154 76% 38%)"><title>Drake Byrd</title></polyline>
-<circle class="rating-endpoint" cx="884.0" cy="122.0" r="3.5" fill="hsl(154 76% 38%)"><title>Drake Byrd</title></circle>
-<polyline class="rating-line" points="64.0,213.0 138.5,190.8 213.1,213.0 287.6,190.8 362.2,211.6 436.7,232.5 511.3,254.8 585.8,232.6 660.4,253.4 734.9,276.8 809.5,294.5 884.0,312.5" stroke="hsl(118 76% 38%)"><title>Levi Morant</title></polyline>
-<circle class="rating-endpoint" cx="884.0" cy="312.5" r="3.5" fill="hsl(118 76% 38%)"><title>Levi Morant</title></circle>
-<polyline class="rating-line" points="64.0,213.0 138.5,235.2 213.1,213.0 287.6,235.2 362.2,257.3 436.7,279.5 511.3,251.6 585.8,226.5 660.4,202.0 734.9,182.9 809.5,205.6 884.0,186.0" stroke="hsl(292 76% 38%)"><title>Dylan Reid</title></polyline>
-<circle class="rating-endpoint" cx="884.0" cy="186.0" r="3.5" fill="hsl(292 76% 38%)"><title>Dylan Reid</title></circle>
-<polyline class="rating-line" points="64.0,213.0 138.5,235.2 213.1,255.9 287.6,232.2 362.2,210.2 436.7,232.4 511.3,207.5 585.8,186.7 660.4,167.5 734.9,145.5 809.5,127.8 884.0,109.1" stroke="hsl(28 76% 38%)"><title>Alexander Chaban</title></polyline>
-<circle class="rating-endpoint" cx="884.0" cy="109.1" r="3.5" fill="hsl(28 76% 38%)"><title>Alexander Chaban</title></circle>
-<polyline class="rating-line" points="64.0,213.0 138.5,235.2 213.1,257.4 287.6,279.5 362.2,252.9 436.7,270.8 511.3,247.2 585.8,268.0 660.4,287.6 734.9,264.2 809.5,283.8 884.0,303.3" stroke="hsl(224 76% 38%)"><title>Julius Long</title></polyline>
-<circle class="rating-endpoint" cx="884.0" cy="303.3" r="3.5" fill="hsl(224 76% 38%)"><title>Julius Long</title></circle>
-<polyline class="rating-line" points="64.0,213.0 138.5,235.2 213.1,211.5 287.6,232.2 362.2,254.5 436.7,229.4 511.3,253.0 585.8,275.3 660.4,294.5 734.9,313.5 809.5,330.5 884.0,302.8" stroke="hsl(78 76% 38%)"><title>Ethan Ellsworth</title></polyline>
-<circle class="rating-endpoint" cx="884.0" cy="302.8" r="3.5" fill="hsl(78 76% 38%)"><title>Ethan Ellsworth</title></circle>
-<rect class="rating-hover-zone" x="101.3" y="28" width="74.5" height="370" data-tooltip="Week 1&#10;1. Drake Byrd: 1512.0&#10;2. Levi Morant: 1512.0&#10;3. Luke Lockwood: 1512.0&#10;4. Ryan Donlan: 1512.0&#10;5. Ryan Houseman: 1512.0&#10;6. Alexander Chaban: 1488.0&#10;7. Dylan Reid: 1488.0&#10;8. Ethan Ellsworth: 1488.0&#10;9. Julius Long: 1488.0&#10;10. Justin Miller: 1488.0" data-week="1" />
-<rect class="rating-hover-zone" x="175.8" y="28" width="74.5" height="370" data-tooltip="Week 2&#10;1. Ryan Houseman: 1524.0&#10;2. Drake Byrd: 1523.2&#10;3. Ryan Donlan: 1523.2&#10;4. Ethan Ellsworth: 1500.8&#10;5. Dylan Reid: 1500.0&#10;6. Levi Morant: 1500.0&#10;7. Luke Lockwood: 1499.2&#10;8. Alexander Chaban: 1476.8&#10;9. Justin Miller: 1476.8&#10;10. Julius Long: 1476.0" data-week="2" />
-<rect class="rating-hover-zone" x="250.4" y="28" width="74.5" height="370" data-tooltip="Week 3&#10;1. Drake Byrd: 1535.2&#10;2. Ryan Donlan: 1534.4&#10;3. Levi Morant: 1512.0&#10;4. Ryan Houseman: 1512.0&#10;5. Alexander Chaban: 1489.6&#10;6. Ethan Ellsworth: 1489.6&#10;7. Justin Miller: 1488.8&#10;8. Dylan Reid: 1488.0&#10;9. Luke Lockwood: 1486.4&#10;10. Julius Long: 1464.0" data-week="3" />
-<rect class="rating-hover-zone" x="324.9" y="28" width="74.5" height="370" data-tooltip="Week 4&#10;1. Ryan Donlan: 1545.6&#10;2. Ryan Houseman: 1523.1&#10;3. Drake Byrd: 1520.8&#10;4. Alexander Chaban: 1501.5&#10;5. Justin Miller: 1500.8&#10;6. Levi Morant: 1500.8&#10;7. Julius Long: 1478.5&#10;8. Ethan Ellsworth: 1477.6&#10;9. Dylan Reid: 1476.1&#10;10. Luke Lockwood: 1475.3" data-week="4" />
-<rect class="rating-hover-zone" x="399.5" y="28" width="74.5" height="370" data-tooltip="Week 5&#10;1. Ryan Donlan: 1555.3&#10;2. Drake Byrd: 1532.1&#10;3. Justin Miller: 1512.8&#10;4. Ryan Houseman: 1509.5&#10;5. Ethan Ellsworth: 1491.1&#10;6. Alexander Chaban: 1489.5&#10;7. Levi Morant: 1489.5&#10;8. Luke Lockwood: 1487.3&#10;9. Julius Long: 1468.7&#10;10. Dylan Reid: 1464.0" data-week="5" />
-<rect class="rating-hover-zone" x="474.0" y="28" width="74.5" height="370" data-tooltip="Week 6&#10;1. Ryan Donlan: 1540.2&#10;2. Justin Miller: 1524.7&#10;3. Drake Byrd: 1518.6&#10;4. Alexander Chaban: 1503.0&#10;5. Luke Lockwood: 1499.4&#10;6. Ryan Houseman: 1497.6&#10;7. Julius Long: 1481.5&#10;8. Dylan Reid: 1479.1&#10;9. Ethan Ellsworth: 1478.4&#10;10. Levi Morant: 1477.4" data-week="6" />
-<rect class="rating-hover-zone" x="548.5" y="28" width="74.5" height="370" data-tooltip="Week 7&#10;1. Drake Byrd: 1530.0&#10;2. Ryan Donlan: 1526.8&#10;3. Alexander Chaban: 1514.2&#10;4. Justin Miller: 1511.2&#10;5. Ryan Houseman: 1511.1&#10;6. Dylan Reid: 1492.7&#10;7. Levi Morant: 1489.4&#10;8. Luke Lockwood: 1488.0&#10;9. Julius Long: 1470.3&#10;10. Ethan Ellsworth: 1466.3" data-week="7" />
-<rect class="rating-hover-zone" x="623.1" y="28" width="74.5" height="370" data-tooltip="Week 8&#10;1. Alexander Chaban: 1524.6&#10;2. Justin Miller: 1522.4&#10;3. Ryan Houseman: 1521.7&#10;4. Drake Byrd: 1516.7&#10;5. Ryan Donlan: 1513.5&#10;6. Dylan Reid: 1506.0&#10;7. Luke Lockwood: 1501.4&#10;8. Levi Morant: 1478.2&#10;9. Julius Long: 1459.7&#10;10. Ethan Ellsworth: 1456.0" data-week="8" />
-<rect class="rating-hover-zone" x="697.6" y="28" width="74.5" height="370" data-tooltip="Week 9&#10;1. Alexander Chaban: 1536.5&#10;2. Drake Byrd: 1528.6&#10;3. Dylan Reid: 1516.2&#10;4. Luke Lockwood: 1514.1&#10;5. Ryan Houseman: 1509.8&#10;6. Justin Miller: 1509.7&#10;7. Ryan Donlan: 1501.6&#10;8. Julius Long: 1472.3&#10;9. Levi Morant: 1465.5&#10;10. Ethan Ellsworth: 1445.7" data-week="9" />
-<rect class="rating-hover-zone" x="772.2" y="28" width="74.5" height="370" data-tooltip="Week 10&#10;1. Alexander Chaban: 1546.1&#10;2. Drake Byrd: 1537.8&#10;3. Luke Lockwood: 1524.7&#10;4. Ryan Houseman: 1522.0&#10;5. Justin Miller: 1521.4&#10;6. Dylan Reid: 1504.0&#10;7. Ryan Donlan: 1489.8&#10;8. Julius Long: 1461.7&#10;9. Levi Morant: 1456.0&#10;10. Ethan Ellsworth: 1436.5" data-week="10" />
-<rect class="rating-hover-zone" x="846.7" y="28" width="37.3" height="370" data-tooltip="Week 11&#10;1. Alexander Chaban: 1556.2&#10;2. Drake Byrd: 1549.2&#10;3. Ryan Houseman: 1531.8&#10;4. Dylan Reid: 1514.6&#10;5. Justin Miller: 1510.0&#10;6. Luke Lockwood: 1509.7&#10;7. Ryan Donlan: 1479.8&#10;8. Ethan Ellsworth: 1451.5&#10;9. Julius Long: 1451.2&#10;10. Levi Morant: 1446.2" data-week="11" />
+<polyline class="rating-line" points="64.0,213.0 132.3,190.8 200.7,170.1 269.0,149.4 337.3,128.6 405.7,110.6 474.0,138.5 542.3,163.4 610.7,188.1 679.0,210.1 747.3,231.8 815.7,250.4 884.0,230.0" stroke="hsl(44 76% 38%)"><title>Ryan Donlan</title></polyline>
+<circle class="rating-endpoint" cx="884.0" cy="230.0" r="3.5" fill="hsl(44 76% 38%)"><title>Ryan Donlan</title></circle>
+<polyline class="rating-line" points="64.0,213.0 132.3,235.2 200.7,255.9 269.0,233.7 337.3,211.5 405.7,189.2 474.0,167.2 542.3,192.3 610.7,171.5 679.0,195.1 747.3,173.4 815.7,194.5 884.0,176.1" stroke="hsl(352 76% 38%)"><title>Justin Miller</title></polyline>
+<circle class="rating-endpoint" cx="884.0" cy="176.1" r="3.5" fill="hsl(352 76% 38%)"><title>Justin Miller</title></circle>
+<polyline class="rating-line" points="64.0,213.0 132.3,190.8 200.7,168.6 269.0,190.9 337.3,170.3 405.7,195.4 474.0,217.4 542.3,192.4 610.7,172.9 679.0,194.9 747.3,172.3 815.7,154.2 884.0,130.9" stroke="hsl(12 76% 38%)"><title>Ryan Houseman</title></polyline>
+<circle class="rating-endpoint" cx="884.0" cy="130.9" r="3.5" fill="hsl(12 76% 38%)"><title>Ryan Houseman</title></circle>
+<polyline class="rating-line" points="64.0,213.0 132.3,190.8 200.7,214.5 269.0,238.2 337.3,258.7 405.7,236.5 474.0,214.1 542.3,235.1 610.7,210.4 679.0,186.9 747.3,167.4 815.7,195.1 884.0,169.9" stroke="hsl(266 76% 38%)"><title>Luke Lockwood</title></polyline>
+<circle class="rating-endpoint" cx="884.0" cy="169.9" r="3.5" fill="hsl(266 76% 38%)"><title>Luke Lockwood</title></circle>
+<polyline class="rating-line" points="64.0,213.0 132.3,190.8 200.7,170.1 269.0,147.9 337.3,174.6 405.7,153.6 474.0,178.6 542.3,157.6 610.7,182.1 679.0,160.1 747.3,143.1 815.7,122.0 884.0,145.3" stroke="hsl(154 76% 38%)"><title>Drake Byrd</title></polyline>
+<circle class="rating-endpoint" cx="884.0" cy="145.3" r="3.5" fill="hsl(154 76% 38%)"><title>Drake Byrd</title></circle>
+<polyline class="rating-line" points="64.0,213.0 132.3,235.2 200.7,213.0 269.0,235.2 337.3,257.3 405.7,279.5 474.0,251.6 542.3,226.5 610.7,202.0 679.0,182.9 747.3,205.6 815.7,186.0 884.0,168.2" stroke="hsl(292 76% 38%)"><title>Dylan Reid</title></polyline>
+<circle class="rating-endpoint" cx="884.0" cy="168.2" r="3.5" fill="hsl(292 76% 38%)"><title>Dylan Reid</title></circle>
+<polyline class="rating-line" points="64.0,213.0 132.3,190.8 200.7,213.0 269.0,190.8 337.3,211.6 405.7,232.5 474.0,254.8 542.3,232.6 610.7,253.4 679.0,276.8 747.3,294.5 815.7,312.5 884.0,330.4" stroke="hsl(118 76% 38%)"><title>Levi Morant</title></polyline>
+<circle class="rating-endpoint" cx="884.0" cy="330.4" r="3.5" fill="hsl(118 76% 38%)"><title>Levi Morant</title></circle>
+<polyline class="rating-line" points="64.0,213.0 132.3,235.2 200.7,255.9 269.0,232.2 337.3,210.2 405.7,232.4 474.0,207.5 542.3,186.7 610.7,167.5 679.0,145.5 747.3,127.8 815.7,109.1 884.0,134.3" stroke="hsl(28 76% 38%)"><title>Alexander Chaban</title></polyline>
+<circle class="rating-endpoint" cx="884.0" cy="134.3" r="3.5" fill="hsl(28 76% 38%)"><title>Alexander Chaban</title></circle>
+<polyline class="rating-line" points="64.0,213.0 132.3,235.2 200.7,257.4 269.0,279.5 337.3,252.9 405.7,270.8 474.0,247.2 542.3,268.0 610.7,287.6 679.0,264.2 747.3,283.8 815.7,303.3 884.0,321.8" stroke="hsl(224 76% 38%)"><title>Julius Long</title></polyline>
+<circle class="rating-endpoint" cx="884.0" cy="321.8" r="3.5" fill="hsl(224 76% 38%)"><title>Julius Long</title></circle>
+<polyline class="rating-line" points="64.0,213.0 132.3,235.2 200.7,211.5 269.0,232.2 337.3,254.5 405.7,229.4 474.0,253.0 542.3,275.3 610.7,294.5 679.0,313.5 747.3,330.5 815.7,302.8 884.0,323.2" stroke="hsl(78 76% 38%)"><title>Ethan Ellsworth</title></polyline>
+<circle class="rating-endpoint" cx="884.0" cy="323.2" r="3.5" fill="hsl(78 76% 38%)"><title>Ethan Ellsworth</title></circle>
+<rect class="rating-hover-zone" x="98.2" y="28" width="68.3" height="370" data-tooltip="Week 1&#10;1. Drake Byrd: 1512.0&#10;2. Levi Morant: 1512.0&#10;3. Luke Lockwood: 1512.0&#10;4. Ryan Donlan: 1512.0&#10;5. Ryan Houseman: 1512.0&#10;6. Alexander Chaban: 1488.0&#10;7. Dylan Reid: 1488.0&#10;8. Ethan Ellsworth: 1488.0&#10;9. Julius Long: 1488.0&#10;10. Justin Miller: 1488.0" data-week="1" />
+<rect class="rating-hover-zone" x="166.5" y="28" width="68.3" height="370" data-tooltip="Week 2&#10;1. Ryan Houseman: 1524.0&#10;2. Drake Byrd: 1523.2&#10;3. Ryan Donlan: 1523.2&#10;4. Ethan Ellsworth: 1500.8&#10;5. Dylan Reid: 1500.0&#10;6. Levi Morant: 1500.0&#10;7. Luke Lockwood: 1499.2&#10;8. Alexander Chaban: 1476.8&#10;9. Justin Miller: 1476.8&#10;10. Julius Long: 1476.0" data-week="2" />
+<rect class="rating-hover-zone" x="234.8" y="28" width="68.3" height="370" data-tooltip="Week 3&#10;1. Drake Byrd: 1535.2&#10;2. Ryan Donlan: 1534.4&#10;3. Levi Morant: 1512.0&#10;4. Ryan Houseman: 1512.0&#10;5. Alexander Chaban: 1489.6&#10;6. Ethan Ellsworth: 1489.6&#10;7. Justin Miller: 1488.8&#10;8. Dylan Reid: 1488.0&#10;9. Luke Lockwood: 1486.4&#10;10. Julius Long: 1464.0" data-week="3" />
+<rect class="rating-hover-zone" x="303.2" y="28" width="68.3" height="370" data-tooltip="Week 4&#10;1. Ryan Donlan: 1545.6&#10;2. Ryan Houseman: 1523.1&#10;3. Drake Byrd: 1520.8&#10;4. Alexander Chaban: 1501.5&#10;5. Justin Miller: 1500.8&#10;6. Levi Morant: 1500.8&#10;7. Julius Long: 1478.5&#10;8. Ethan Ellsworth: 1477.6&#10;9. Dylan Reid: 1476.1&#10;10. Luke Lockwood: 1475.3" data-week="4" />
+<rect class="rating-hover-zone" x="371.5" y="28" width="68.3" height="370" data-tooltip="Week 5&#10;1. Ryan Donlan: 1555.3&#10;2. Drake Byrd: 1532.1&#10;3. Justin Miller: 1512.8&#10;4. Ryan Houseman: 1509.5&#10;5. Ethan Ellsworth: 1491.1&#10;6. Alexander Chaban: 1489.5&#10;7. Levi Morant: 1489.5&#10;8. Luke Lockwood: 1487.3&#10;9. Julius Long: 1468.7&#10;10. Dylan Reid: 1464.0" data-week="5" />
+<rect class="rating-hover-zone" x="439.8" y="28" width="68.3" height="370" data-tooltip="Week 6&#10;1. Ryan Donlan: 1540.2&#10;2. Justin Miller: 1524.7&#10;3. Drake Byrd: 1518.6&#10;4. Alexander Chaban: 1503.0&#10;5. Luke Lockwood: 1499.4&#10;6. Ryan Houseman: 1497.6&#10;7. Julius Long: 1481.5&#10;8. Dylan Reid: 1479.1&#10;9. Ethan Ellsworth: 1478.4&#10;10. Levi Morant: 1477.4" data-week="6" />
+<rect class="rating-hover-zone" x="508.2" y="28" width="68.3" height="370" data-tooltip="Week 7&#10;1. Drake Byrd: 1530.0&#10;2. Ryan Donlan: 1526.8&#10;3. Alexander Chaban: 1514.2&#10;4. Justin Miller: 1511.2&#10;5. Ryan Houseman: 1511.1&#10;6. Dylan Reid: 1492.7&#10;7. Levi Morant: 1489.4&#10;8. Luke Lockwood: 1488.0&#10;9. Julius Long: 1470.3&#10;10. Ethan Ellsworth: 1466.3" data-week="7" />
+<rect class="rating-hover-zone" x="576.5" y="28" width="68.3" height="370" data-tooltip="Week 8&#10;1. Alexander Chaban: 1524.6&#10;2. Justin Miller: 1522.4&#10;3. Ryan Houseman: 1521.7&#10;4. Drake Byrd: 1516.7&#10;5. Ryan Donlan: 1513.5&#10;6. Dylan Reid: 1506.0&#10;7. Luke Lockwood: 1501.4&#10;8. Levi Morant: 1478.2&#10;9. Julius Long: 1459.7&#10;10. Ethan Ellsworth: 1456.0" data-week="8" />
+<rect class="rating-hover-zone" x="644.8" y="28" width="68.3" height="370" data-tooltip="Week 9&#10;1. Alexander Chaban: 1536.5&#10;2. Drake Byrd: 1528.6&#10;3. Dylan Reid: 1516.2&#10;4. Luke Lockwood: 1514.1&#10;5. Ryan Houseman: 1509.8&#10;6. Justin Miller: 1509.7&#10;7. Ryan Donlan: 1501.6&#10;8. Julius Long: 1472.3&#10;9. Levi Morant: 1465.5&#10;10. Ethan Ellsworth: 1445.7" data-week="9" />
+<rect class="rating-hover-zone" x="713.2" y="28" width="68.3" height="370" data-tooltip="Week 10&#10;1. Alexander Chaban: 1546.1&#10;2. Drake Byrd: 1537.8&#10;3. Luke Lockwood: 1524.7&#10;4. Ryan Houseman: 1522.0&#10;5. Justin Miller: 1521.4&#10;6. Dylan Reid: 1504.0&#10;7. Ryan Donlan: 1489.8&#10;8. Julius Long: 1461.7&#10;9. Levi Morant: 1456.0&#10;10. Ethan Ellsworth: 1436.5" data-week="10" />
+<rect class="rating-hover-zone" x="781.5" y="28" width="68.3" height="370" data-tooltip="Week 11&#10;1. Alexander Chaban: 1556.2&#10;2. Drake Byrd: 1549.2&#10;3. Ryan Houseman: 1531.8&#10;4. Dylan Reid: 1514.6&#10;5. Justin Miller: 1510.0&#10;6. Luke Lockwood: 1509.7&#10;7. Ryan Donlan: 1479.8&#10;8. Ethan Ellsworth: 1451.5&#10;9. Julius Long: 1451.2&#10;10. Levi Morant: 1446.2" data-week="11" />
+<rect class="rating-hover-zone" x="849.8" y="28" width="34.2" height="370" data-tooltip="Week 12&#10;1. Ryan Houseman: 1544.4&#10;2. Alexander Chaban: 1542.6&#10;3. Drake Byrd: 1536.6&#10;4. Dylan Reid: 1524.2&#10;5. Luke Lockwood: 1523.3&#10;6. Justin Miller: 1520.0&#10;7. Ryan Donlan: 1490.8&#10;8. Julius Long: 1441.2&#10;9. Ethan Ellsworth: 1440.5&#10;10. Levi Morant: 1436.5" data-week="12" />
 </svg>
 </div>
 <div class="power-chart-legend" aria-label="Power ranking chart managers">
@@ -108,8 +109,8 @@ Use the tabs to switch between seasons. Each season has its own rating chart, fi
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(12 76% 38%)"></span>Ryan Houseman</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(266 76% 38%)"></span>Luke Lockwood</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(154 76% 38%)"></span>Drake Byrd</span>
-<span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(118 76% 38%)"></span>Levi Morant</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(292 76% 38%)"></span>Dylan Reid</span>
+<span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(118 76% 38%)"></span>Levi Morant</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(28 76% 38%)"></span>Alexander Chaban</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(224 76% 38%)"></span>Julius Long</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(78 76% 38%)"></span>Ethan Ellsworth</span>
@@ -117,30 +118,30 @@ Use the tabs to switch between seasons. Each season has its own rating chart, fi
 ### 2026-27 Power Rankings
 | Rank | Manager | Final Rating | Net | Peak | Peak Week | Low | Low Week | Avg Rank | Weeks #1 | Top 3 Weeks | Bottom 3 Weeks |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | Alexander Chaban | 1556.2 | +56.1 | 1556.2 | 11 | 1476.8 | 2 | 3.64 | 4 | 5 | 1 |
-| 2 | Drake Byrd | 1549.2 | +49.2 | 1549.2 | 11 | 1512.0 | 1 | 2.09 | 3 | 10 | 0 |
-| 3 | Ryan Houseman | 1531.8 | +31.8 | 1531.8 | 11 | 1497.6 | 6 | 3.82 | 1 | 4 | 0 |
-| 4 | Dylan Reid | 1514.6 | +14.6 | 1516.2 | 9 | 1464.0 | 5 | 6.55 | 0 | 1 | 4 |
-| 5 | Justin Miller | 1510.0 | +10.0 | 1524.7 | 6 | 1476.8 | 2 | 5.27 | 0 | 3 | 2 |
-| 6 | Luke Lockwood | 1509.7 | +9.7 | 1524.7 | 10 | 1475.3 | 4 | 6.36 | 0 | 2 | 4 |
-| 7 | Ryan Donlan | 1479.8 | -20.2 | 1555.3 | 5 | 1479.8 | 11 | 3.64 | 3 | 6 | 0 |
-| 8 | Ethan Ellsworth | 1451.5 | -48.5 | 1500.8 | 2 | 1436.5 | 10 | 8.00 | 0 | 0 | 8 |
-| 9 | Julius Long | 1451.2 | -48.8 | 1488.0 | 1 | 1451.2 | 11 | 8.64 | 0 | 0 | 9 |
-| 10 | Levi Morant | 1446.2 | -53.8 | 1512.0 | 1 | 1446.2 | 11 | 7.00 | 0 | 2 | 5 |
+| 1 | Ryan Houseman | 1544.4 | +44.4 | 1544.4 | 12 | 1497.6 | 6 | 3.58 | 2 | 5 | 0 |
+| 2 | Alexander Chaban | 1542.6 | +42.6 | 1556.2 | 11 | 1476.8 | 2 | 3.50 | 4 | 6 | 1 |
+| 3 | Drake Byrd | 1536.6 | +36.6 | 1549.2 | 11 | 1512.0 | 1 | 2.17 | 3 | 11 | 0 |
+| 4 | Dylan Reid | 1524.2 | +24.2 | 1524.2 | 12 | 1464.0 | 5 | 6.33 | 0 | 1 | 4 |
+| 5 | Luke Lockwood | 1523.3 | +23.3 | 1524.7 | 10 | 1475.3 | 4 | 6.25 | 0 | 2 | 4 |
+| 6 | Justin Miller | 1520.0 | +20.0 | 1524.7 | 6 | 1476.8 | 2 | 5.33 | 0 | 3 | 2 |
+| 7 | Ryan Donlan | 1490.8 | -9.2 | 1555.3 | 5 | 1479.8 | 11 | 3.92 | 3 | 6 | 0 |
+| 8 | Julius Long | 1441.2 | -58.8 | 1488.0 | 1 | 1441.2 | 12 | 8.58 | 0 | 0 | 10 |
+| 9 | Ethan Ellsworth | 1440.5 | -59.5 | 1500.8 | 2 | 1436.5 | 10 | 8.08 | 0 | 0 | 9 |
+| 10 | Levi Morant | 1436.5 | -63.5 | 1512.0 | 1 | 1436.5 | 12 | 7.25 | 0 | 2 | 6 |
 
 ### 2026-27 Time At The Top And Bottom
 | Manager | Weeks #1 | Top 3 Weeks | Bottom 3 Weeks | Avg Rank | Final Rank |
 |---|---:|---:|---:|---:|---:|
-| Alexander Chaban | 4 | 5 | 1 | 3.64 | 1 |
-| Drake Byrd | 3 | 10 | 0 | 2.09 | 2 |
-| Ryan Donlan | 3 | 6 | 0 | 3.64 | 7 |
-| Ryan Houseman | 1 | 4 | 0 | 3.82 | 3 |
-| Justin Miller | 0 | 3 | 2 | 5.27 | 5 |
-| Luke Lockwood | 0 | 2 | 4 | 6.36 | 6 |
-| Levi Morant | 0 | 2 | 5 | 7.00 | 10 |
-| Dylan Reid | 0 | 1 | 4 | 6.55 | 4 |
-| Ethan Ellsworth | 0 | 0 | 8 | 8.00 | 8 |
-| Julius Long | 0 | 0 | 9 | 8.64 | 9 |
+| Alexander Chaban | 4 | 6 | 1 | 3.50 | 2 |
+| Drake Byrd | 3 | 11 | 0 | 2.17 | 3 |
+| Ryan Donlan | 3 | 6 | 0 | 3.92 | 7 |
+| Ryan Houseman | 2 | 5 | 0 | 3.58 | 1 |
+| Justin Miller | 0 | 3 | 2 | 5.33 | 6 |
+| Luke Lockwood | 0 | 2 | 4 | 6.25 | 5 |
+| Levi Morant | 0 | 2 | 6 | 7.25 | 10 |
+| Dylan Reid | 0 | 1 | 4 | 6.33 | 4 |
+| Ethan Ellsworth | 0 | 0 | 9 | 8.08 | 9 |
+| Julius Long | 0 | 0 | 10 | 8.58 | 8 |
 
 ### 2026-27 Biggest Upsets
 
@@ -151,13 +152,13 @@ These are the largest pre-game rating gaps where the lower-rated manager beat th
 | 6 | Dylan Reid | Ryan Donlan | 91.3 | 1464.0 | 1555.3 | 49-34 |
 | 11 | Ethan Ellsworth | Luke Lockwood | 88.2 | 1436.5 | 1524.7 | 51-36 |
 | 4 | Julius Long | Drake Byrd | 71.2 | 1464.0 | 1535.2 | 59-28 |
+| 12 | Luke Lockwood | Alexander Chaban | 46.5 | 1509.7 | 1556.2 | 37-29 |
 | 7 | Dylan Reid | Justin Miller | 45.6 | 1479.1 | 1524.7 | 54-53 |
 | 5 | Ethan Ellsworth | Ryan Houseman | 45.5 | 1477.6 | 1523.1 | 57-40 |
 | 7 | Ryan Houseman | Ryan Donlan | 42.6 | 1497.6 | 1540.2 | 46-36 |
 | 6 | Alexander Chaban | Drake Byrd | 42.6 | 1489.5 | 1532.1 | 44-26 |
 | 8 | Luke Lockwood | Ryan Donlan | 38.7 | 1488.0 | 1526.8 | 31-25 |
 | 8 | Dylan Reid | Drake Byrd | 37.3 | 1492.7 | 1530.0 | 64-39 |
-| 2 | Ethan Ellsworth | Luke Lockwood | 24.0 | 1488.0 | 1512.0 | 47-44 |
 
 </section>
 <section class="power-tab-panel" id="power-panel-2025-26" role="tabpanel" aria-labelledby="power-season-2025-26-label">
@@ -225,10 +226,10 @@ These are the largest pre-game rating gaps where the lower-rated manager beat th
 <circle class="rating-endpoint" cx="884.0" cy="207.6" r="3.5" fill="hsl(266 76% 38%)"><title>Luke Lockwood</title></circle>
 <polyline class="rating-line" points="64.0,227.2 85.6,213.6 107.2,227.2 128.7,213.6 150.3,199.0 171.9,186.3 193.5,201.7 215.1,188.0 236.6,176.0 258.2,162.4 279.8,177.7 301.4,194.1 322.9,181.9 344.5,199.1 366.1,186.5 387.7,174.2 409.3,161.1 430.8,178.5 452.4,190.9 474.0,206.7 495.6,222.6 517.2,237.6 538.7,224.9 560.3,237.5 581.9,248.7 603.5,233.9 625.1,248.7 646.6,260.8 668.2,245.2 689.8,231.0 711.4,218.9 732.9,208.8 754.5,220.9 776.1,231.3 797.7,216.0 819.3,204.3 840.8,203.4 862.4,217.6 884.0,208.0" stroke="hsl(154 76% 38%)"><title>Drake Byrd</title></polyline>
 <circle class="rating-endpoint" cx="884.0" cy="208.0" r="3.5" fill="hsl(154 76% 38%)"><title>Drake Byrd</title></circle>
-<polyline class="rating-line" points="64.0,227.2 85.6,240.9 107.2,253.6 128.7,267.3 150.3,250.9 171.9,264.7 193.5,249.4 215.1,235.8 236.6,247.8 258.2,233.3 279.8,245.6 301.4,258.8 322.9,270.8 344.5,255.7 366.1,242.2 387.7,257.2 409.3,269.9 430.8,252.6 452.4,264.8 474.0,246.7 495.6,259.5 517.2,273.0 538.7,285.4 560.3,270.8 581.9,285.2 603.5,267.6 625.1,252.8 646.6,235.9 668.2,248.0 689.8,260.6 711.4,272.4 732.9,258.2 754.5,245.9 776.1,262.9 797.7,272.6 819.3,284.3 840.8,291.8 862.4,274.3 884.0,259.3" stroke="hsl(118 76% 38%)"><title>Levi Morant</title></polyline>
-<circle class="rating-endpoint" cx="884.0" cy="259.3" r="3.5" fill="hsl(118 76% 38%)"><title>Levi Morant</title></circle>
 <polyline class="rating-line" points="64.0,227.2 85.6,213.6 107.2,200.9 128.7,214.5 150.3,228.2 171.9,213.6 193.5,200.8 215.1,214.5 236.6,201.8 258.2,218.0 279.8,232.4 301.4,219.2 322.9,233.7 344.5,217.3 366.1,205.4 387.7,192.5 409.3,205.5 430.8,194.9 452.4,209.9 474.0,223.1 495.6,210.3 517.2,225.4 538.7,210.2 560.3,198.9 581.9,214.7 603.5,229.6 625.1,217.2 646.6,202.9 668.2,215.6 689.8,203.1 711.4,190.8 732.9,205.0 754.5,195.7 776.1,183.0 797.7,198.3 819.3,216.2 840.8,227.5 862.4,236.4 884.0,251.4" stroke="hsl(292 76% 38%)"><title>Dylan Reid</title></polyline>
 <circle class="rating-endpoint" cx="884.0" cy="251.4" r="3.5" fill="hsl(292 76% 38%)"><title>Dylan Reid</title></circle>
+<polyline class="rating-line" points="64.0,227.2 85.6,240.9 107.2,253.6 128.7,267.3 150.3,250.9 171.9,264.7 193.5,249.4 215.1,235.8 236.6,247.8 258.2,233.3 279.8,245.6 301.4,258.8 322.9,270.8 344.5,255.7 366.1,242.2 387.7,257.2 409.3,269.9 430.8,252.6 452.4,264.8 474.0,246.7 495.6,259.5 517.2,273.0 538.7,285.4 560.3,270.8 581.9,285.2 603.5,267.6 625.1,252.8 646.6,235.9 668.2,248.0 689.8,260.6 711.4,272.4 732.9,258.2 754.5,245.9 776.1,262.9 797.7,272.6 819.3,284.3 840.8,291.8 862.4,274.3 884.0,259.3" stroke="hsl(118 76% 38%)"><title>Levi Morant</title></polyline>
+<circle class="rating-endpoint" cx="884.0" cy="259.3" r="3.5" fill="hsl(118 76% 38%)"><title>Levi Morant</title></circle>
 <polyline class="rating-line" points="64.0,227.2 85.6,213.6 107.2,199.9 128.7,186.3 150.3,202.7 171.9,218.1 193.5,231.7 215.1,245.4 236.6,258.7 258.2,244.9 279.8,259.2 301.4,242.7 322.9,228.2 344.5,243.4 366.1,228.6 387.7,239.9 409.3,227.1 430.8,241.6 452.4,257.5 474.0,269.8 495.6,254.0 517.2,238.8 538.7,226.3 560.3,210.0 581.9,195.4 603.5,184.5 625.1,199.8 646.6,216.1 668.2,229.7 689.8,243.9 711.4,256.2 732.9,270.4 754.5,279.5 776.1,289.7 797.7,304.7 819.3,316.3 840.8,329.7 862.4,337.1 884.0,346.8" stroke="hsl(28 76% 38%)"><title>Alexander Chaban</title></polyline>
 <circle class="rating-endpoint" cx="884.0" cy="346.8" r="3.5" fill="hsl(28 76% 38%)"><title>Alexander Chaban</title></circle>
 <polyline class="rating-line" points="64.0,227.2 85.6,240.9 107.2,227.2 128.7,240.9 150.3,255.4 171.9,241.6 193.5,227.8 215.1,240.7 236.6,253.4 258.2,267.3 279.8,252.8 301.4,237.2 322.9,249.4 344.5,262.1 366.1,275.6 387.7,288.1 409.3,297.1 430.8,307.7 452.4,291.8 474.0,276.9 495.6,261.9 517.2,246.9 538.7,257.6 560.3,272.2 581.9,282.8 603.5,266.2 625.1,278.6 646.6,262.3 668.2,263.9 689.8,276.0 711.4,288.1 732.9,297.0 754.5,309.3 776.1,317.8 797.7,326.5 819.3,308.6 840.8,295.2 862.4,309.2 884.0,319.4" stroke="hsl(224 76% 38%)"><title>Julius Long</title></polyline>
@@ -281,8 +282,8 @@ These are the largest pre-game rating gaps where the lower-rated manager beat th
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(12 76% 38%)"></span>Ryan Houseman</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(266 76% 38%)"></span>Luke Lockwood</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(154 76% 38%)"></span>Drake Byrd</span>
-<span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(118 76% 38%)"></span>Levi Morant</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(292 76% 38%)"></span>Dylan Reid</span>
+<span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(118 76% 38%)"></span>Levi Morant</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(28 76% 38%)"></span>Alexander Chaban</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(224 76% 38%)"></span>Julius Long</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(78 76% 38%)"></span>Ethan Ellsworth</span>
@@ -398,10 +399,10 @@ These are the largest pre-game rating gaps where the lower-rated manager beat th
 <circle class="rating-endpoint" cx="884.0" cy="197.7" r="3.5" fill="hsl(266 76% 38%)"><title>Luke Lockwood</title></circle>
 <polyline class="rating-line" points="64.0,227.2 85.6,240.9 107.2,227.2 128.7,227.2 150.3,240.4 171.9,228.1 193.5,243.1 215.1,253.6 236.6,239.4 258.2,252.5 279.8,236.1 301.4,250.8 322.9,262.7 344.5,273.7 366.1,287.7 387.7,274.2 409.3,259.1 430.8,243.6 452.4,256.1 474.0,265.0 495.6,249.8 517.2,233.4 538.7,219.0 560.3,235.1 581.9,250.4 603.5,265.4 625.1,251.6 646.6,262.8 668.2,270.8 689.8,255.6 711.4,264.8 732.9,250.2 754.5,262.1 776.1,250.0 797.7,264.8 819.3,252.6 840.8,263.8 862.4,245.4 884.0,261.3" stroke="hsl(154 76% 38%)"><title>Drake Byrd</title></polyline>
 <circle class="rating-endpoint" cx="884.0" cy="261.3" r="3.5" fill="hsl(154 76% 38%)"><title>Drake Byrd</title></circle>
-<polyline class="rating-line" points="64.0,227.2 85.6,213.6 107.2,199.9 128.7,187.2 150.3,176.3 171.9,164.3 193.5,150.6 215.1,140.1 236.6,158.8 258.2,173.3 279.8,190.8 301.4,205.2 322.9,220.0 344.5,208.1 366.1,222.8 387.7,234.1 409.3,249.1 430.8,262.4 452.4,246.2 474.0,262.0 495.6,272.8 517.2,285.7 538.7,300.1 560.3,282.3 581.9,289.8 603.5,274.8 625.1,288.5 646.6,300.5 668.2,286.8 689.8,295.3 711.4,282.2 732.9,293.4 754.5,276.6 776.1,283.7 797.7,268.9 819.3,256.4 840.8,243.5 862.4,231.3 884.0,212.3" stroke="hsl(118 76% 38%)"><title>Levi Morant</title></polyline>
-<circle class="rating-endpoint" cx="884.0" cy="212.3" r="3.5" fill="hsl(118 76% 38%)"><title>Levi Morant</title></circle>
 <polyline class="rating-line" points="64.0,227.2 85.6,213.6 107.2,228.2 128.7,240.9 150.3,252.7 171.9,239.0 193.5,225.3 215.1,237.4 236.6,251.6 258.2,264.8 279.8,250.0 301.4,237.1 322.9,222.3 344.5,220.3 366.1,206.8 387.7,221.1 409.3,206.0 430.8,221.5 452.4,234.6 474.0,236.5 495.6,252.1 517.2,239.1 538.7,248.6 560.3,234.5 581.9,246.8 603.5,260.7 625.1,274.5 646.6,284.1 668.2,296.8 689.8,311.0 711.4,324.1 732.9,330.4 754.5,314.6 776.1,325.0 797.7,308.8 819.3,320.9 840.8,327.3 862.4,336.6 884.0,348.9" stroke="hsl(292 76% 38%)"><title>Dylan Reid</title></polyline>
 <circle class="rating-endpoint" cx="884.0" cy="348.9" r="3.5" fill="hsl(292 76% 38%)"><title>Dylan Reid</title></circle>
+<polyline class="rating-line" points="64.0,227.2 85.6,213.6 107.2,199.9 128.7,187.2 150.3,176.3 171.9,164.3 193.5,150.6 215.1,140.1 236.6,158.8 258.2,173.3 279.8,190.8 301.4,205.2 322.9,220.0 344.5,208.1 366.1,222.8 387.7,234.1 409.3,249.1 430.8,262.4 452.4,246.2 474.0,262.0 495.6,272.8 517.2,285.7 538.7,300.1 560.3,282.3 581.9,289.8 603.5,274.8 625.1,288.5 646.6,300.5 668.2,286.8 689.8,295.3 711.4,282.2 732.9,293.4 754.5,276.6 776.1,283.7 797.7,268.9 819.3,256.4 840.8,243.5 862.4,231.3 884.0,212.3" stroke="hsl(118 76% 38%)"><title>Levi Morant</title></polyline>
+<circle class="rating-endpoint" cx="884.0" cy="212.3" r="3.5" fill="hsl(118 76% 38%)"><title>Levi Morant</title></circle>
 <polyline class="rating-line" points="64.0,227.2 85.6,240.9 107.2,226.3 128.7,240.9 150.3,254.6 171.9,266.4 193.5,251.4 215.1,262.5 236.6,275.9 258.2,288.4 279.8,270.9 301.4,283.9 322.9,296.5 344.5,280.3 366.1,290.4 387.7,304.0 409.3,312.3 430.8,294.5 452.4,308.5 474.0,292.7 495.6,277.1 517.2,289.3 538.7,299.5 560.3,283.4 581.9,268.0 603.5,275.8 625.1,285.6 646.6,298.7 668.2,312.4 689.8,298.2 711.4,282.7 732.9,294.0 754.5,306.2 776.1,318.3 797.7,296.8 819.3,304.1 840.8,286.2 862.4,298.4 884.0,286.0" stroke="hsl(28 76% 38%)"><title>Alexander Chaban</title></polyline>
 <circle class="rating-endpoint" cx="884.0" cy="286.0" r="3.5" fill="hsl(28 76% 38%)"><title>Alexander Chaban</title></circle>
 <polyline class="rating-line" points="64.0,227.2 85.6,213.6 107.2,200.9 128.7,214.5 150.3,201.3 171.9,189.5 193.5,177.1 215.1,165.1 236.6,182.0 258.2,167.5 279.8,185.1 301.4,172.8 322.9,186.6 344.5,175.5 366.1,165.4 387.7,180.8 409.3,195.8 430.8,185.4 452.4,201.7 474.0,216.6 495.6,230.0 517.2,211.8 538.7,226.2 560.3,242.4 581.9,254.0 603.5,240.1 625.1,241.2 646.6,229.2 668.2,243.3 689.8,227.5 711.4,236.8 732.9,251.5 754.5,239.3 776.1,248.8 797.7,265.1 819.3,276.1 840.8,289.1 862.4,275.7 884.0,258.8" stroke="hsl(224 76% 38%)"><title>Julius Long</title></polyline>
@@ -454,8 +455,8 @@ These are the largest pre-game rating gaps where the lower-rated manager beat th
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(12 76% 38%)"></span>Ryan Houseman</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(266 76% 38%)"></span>Luke Lockwood</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(154 76% 38%)"></span>Drake Byrd</span>
-<span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(118 76% 38%)"></span>Levi Morant</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(292 76% 38%)"></span>Dylan Reid</span>
+<span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(118 76% 38%)"></span>Levi Morant</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(28 76% 38%)"></span>Alexander Chaban</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(224 76% 38%)"></span>Julius Long</span>
 <span class="power-chart-legend-item"><span class="power-chart-legend-swatch" style="background:hsl(78 76% 38%)"></span>Ethan Ellsworth</span>

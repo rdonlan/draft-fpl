@@ -2,7 +2,7 @@
 
 Each dropdown collects that manager's live career record, All-Time Best XI, scoring profile, power-ranking history, streaks, belt history, opponent records, and signature games.
 
-<div class="live-career-warning" role="alert"><strong>LIVE MANAGER TOTALS — THROUGH GW11 OF 2026/27</strong><span>The active season is incomplete. Every manager snapshot and rivalry total includes completed 2026/27 results and will change after each refresh.</span></div>
+<div class="live-career-warning" role="alert"><strong>LIVE MANAGER TOTALS — THROUGH GW12 OF 2026/27</strong><span>The active season is incomplete. Every manager snapshot and rivalry total includes completed 2026/27 results and will change after each refresh.</span></div>
 
 Use this page when you want the story of one manager instead of another league-wide leaderboard.
 
@@ -22,7 +22,7 @@ Pick two managers to see their rivalry scoreboard, season splits, recent form, b
 
 </details>
 
-<section class="rivalry-hub" data-rivalry-hub data-manager-order="Ryan Donlan|Justin Miller|Ryan Houseman|Luke Lockwood|Drake Byrd|Levi Morant|Dylan Reid|Alexander Chaban|Julius Long|Ethan Ellsworth">
+<section class="rivalry-hub" data-rivalry-hub data-manager-order="Ryan Donlan|Justin Miller|Ryan Houseman|Luke Lockwood|Drake Byrd|Dylan Reid|Levi Morant|Alexander Chaban|Julius Long|Ethan Ellsworth">
 <div class="rivalry-controls">
 <label class="rivalry-filter-label"><span>Manager 1</span><select class="rivalry-select" data-rivalry-manager-a>
 <option value="Ryan Donlan" selected>Ryan Donlan</option>
@@ -30,8 +30,8 @@ Pick two managers to see their rivalry scoreboard, season splits, recent form, b
 <option value="Ryan Houseman">Ryan Houseman</option>
 <option value="Luke Lockwood">Luke Lockwood</option>
 <option value="Drake Byrd">Drake Byrd</option>
-<option value="Levi Morant">Levi Morant</option>
 <option value="Dylan Reid">Dylan Reid</option>
+<option value="Levi Morant">Levi Morant</option>
 <option value="Alexander Chaban">Alexander Chaban</option>
 <option value="Julius Long">Julius Long</option>
 <option value="Ethan Ellsworth">Ethan Ellsworth</option>
@@ -42,8 +42,8 @@ Pick two managers to see their rivalry scoreboard, season splits, recent form, b
 <option value="Ryan Houseman">Ryan Houseman</option>
 <option value="Luke Lockwood">Luke Lockwood</option>
 <option value="Drake Byrd">Drake Byrd</option>
-<option value="Levi Morant">Levi Morant</option>
 <option value="Dylan Reid">Dylan Reid</option>
+<option value="Levi Morant">Levi Morant</option>
 <option value="Alexander Chaban">Alexander Chaban</option>
 <option value="Julius Long">Julius Long</option>
 <option value="Ethan Ellsworth">Ethan Ellsworth</option>
@@ -147,6 +147,153 @@ Pick two managers to see their rivalry scoreboard, season splits, recent form, b
 <tr><td data-label="Metric">Belt Fights</td><td data-label="Value">0</td></tr>
 <tr><td data-label="Metric">Cup Meetings</td><td data-label="Value">2 (Levi Morant 2-0-0, Alexander Chaban 0-0-2)</td></tr>
 <tr><td data-label="Metric">Trades</td><td data-label="Value">2</td></tr>
+</tbody></table></div>
+</article>
+<article class="rivalry-card" data-rivalry-card data-manager-a="Ryan Donlan" data-manager-b="Ethan Ellsworth" hidden>
+<div class="rivalry-card-title">Ryan Donlan vs Ethan Ellsworth</div>
+<div class="rivalry-card-kpis">
+<div class="rivalry-kpi">
+<span>Series Leader</span>
+<strong>Ryan Donlan (8-0-3)</strong>
+</div>
+<div class="rivalry-kpi">
+<span>Scoring Edge</span>
+<strong>Ryan Donlan +38 total (+3.45/GW)</strong>
+</div>
+<div class="rivalry-kpi">
+<span>Games</span>
+<strong>11</strong>
+</div>
+</div>
+<div class="rivalry-card-subtitle">Rivalry Scoreboard</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Manager</th><th>Record</th><th>H2H Pts</th><th>PF</th><th>Avg Score</th><th>Point Diff</th><th>Last 5</th><th>Current Streak</th></tr></thead>
+<tbody>
+<tr><td data-label="Manager">Ryan Donlan</td><td data-label="Record">8-0-3</td><td data-label="H2H Pts">24</td><td data-label="PF">458</td><td data-label="Avg Score">41.64</td><td data-label="Point Diff">+38</td><td data-label="Last 5">W W W W W</td><td data-label="Current Streak">6 Wins</td></tr>
+<tr><td data-label="Manager">Ethan Ellsworth</td><td data-label="Record">3-0-8</td><td data-label="H2H Pts">9</td><td data-label="PF">420</td><td data-label="Avg Score">38.18</td><td data-label="Point Diff">-38</td><td data-label="Last 5">L L L L L</td><td data-label="Current Streak">6 Losses</td></tr>
+</tbody></table></div>
+<div class="rivalry-card-subtitle">Season Splits</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Season</th><th>Ryan Donlan Record</th><th>Ethan Ellsworth Record</th><th>Ryan Donlan PF</th><th>Ethan Ellsworth PF</th></tr></thead>
+<tbody>
+<tr><td data-label="Season">2024-25</td><td data-label="Ryan Donlan Record">2-0-2</td><td data-label="Ethan Ellsworth Record">2-0-2</td><td data-label="Ryan Donlan PF">158</td><td data-label="Ethan Ellsworth PF">146</td></tr>
+<tr><td data-label="Season">2025-26</td><td data-label="Ryan Donlan Record">4-0-1</td><td data-label="Ethan Ellsworth Record">1-0-4</td><td data-label="Ryan Donlan PF">192</td><td data-label="Ethan Ellsworth PF">193</td></tr>
+<tr><td data-label="Season">2026-27</td><td data-label="Ryan Donlan Record">2-0-0</td><td data-label="Ethan Ellsworth Record">0-0-2</td><td data-label="Ryan Donlan PF">108</td><td data-label="Ethan Ellsworth PF">81</td></tr>
+</tbody></table></div>
+<div class="rivalry-card-subtitle">Big Moments</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Metric</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td data-label="Metric">Closest Match</td><td data-label="Value">2024-25 27: Ethan Ellsworth 46, Ryan Donlan 44 (2)</td></tr>
+<tr><td data-label="Metric">Biggest Win</td><td data-label="Value">2025-26 2: Ethan Ellsworth 57, Ryan Donlan 20 (37)</td></tr>
+<tr><td data-label="Metric">Highest Combined Score</td><td data-label="Value">2026-27 12: Ryan Donlan 63, Ethan Ellsworth 57 (6); 120 combined</td></tr>
+<tr><td data-label="Metric">Most Recent Match</td><td data-label="Value">2026-27 12: Ryan Donlan 63, Ethan Ellsworth 57 (6)</td></tr>
+</tbody></table></div>
+<div class="rivalry-card-subtitle">Extra Context</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Metric</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td data-label="Metric">Belt Fights</td><td data-label="Value">5 (Ryan Donlan 5-0-0, Ethan Ellsworth 0-0-5)</td></tr>
+<tr><td data-label="Metric">Cup Meetings</td><td data-label="Value">0</td></tr>
+<tr><td data-label="Metric">Trades</td><td data-label="Value">3</td></tr>
+</tbody></table></div>
+</article>
+<article class="rivalry-card" data-rivalry-card data-manager-a="Dylan Reid" data-manager-b="Levi Morant" hidden>
+<div class="rivalry-card-title">Dylan Reid vs Levi Morant</div>
+<div class="rivalry-card-kpis">
+<div class="rivalry-kpi">
+<span>Series Leader</span>
+<strong>Dylan Reid (7-0-4)</strong>
+</div>
+<div class="rivalry-kpi">
+<span>Scoring Edge</span>
+<strong>Dylan Reid +45 total (+4.09/GW)</strong>
+</div>
+<div class="rivalry-kpi">
+<span>Games</span>
+<strong>11</strong>
+</div>
+</div>
+<div class="rivalry-card-subtitle">Rivalry Scoreboard</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Manager</th><th>Record</th><th>H2H Pts</th><th>PF</th><th>Avg Score</th><th>Point Diff</th><th>Last 5</th><th>Current Streak</th></tr></thead>
+<tbody>
+<tr><td data-label="Manager">Dylan Reid</td><td data-label="Record">7-0-4</td><td data-label="H2H Pts">21</td><td data-label="PF">446</td><td data-label="Avg Score">40.55</td><td data-label="Point Diff">+45</td><td data-label="Last 5">W W L L W</td><td data-label="Current Streak">1 Win</td></tr>
+<tr><td data-label="Manager">Levi Morant</td><td data-label="Record">4-0-7</td><td data-label="H2H Pts">12</td><td data-label="PF">401</td><td data-label="Avg Score">36.45</td><td data-label="Point Diff">-45</td><td data-label="Last 5">L L W W L</td><td data-label="Current Streak">1 Loss</td></tr>
+</tbody></table></div>
+<div class="rivalry-card-subtitle">Season Splits</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Season</th><th>Dylan Reid Record</th><th>Levi Morant Record</th><th>Dylan Reid PF</th><th>Levi Morant PF</th></tr></thead>
+<tbody>
+<tr><td data-label="Season">2024-25</td><td data-label="Dylan Reid Record">2-0-2</td><td data-label="Levi Morant Record">2-0-2</td><td data-label="Dylan Reid PF">146</td><td data-label="Levi Morant PF">146</td></tr>
+<tr><td data-label="Season">2025-26</td><td data-label="Dylan Reid Record">4-0-1</td><td data-label="Levi Morant Record">1-0-4</td><td data-label="Dylan Reid PF">234</td><td data-label="Levi Morant PF">186</td></tr>
+<tr><td data-label="Season">2026-27</td><td data-label="Dylan Reid Record">1-0-1</td><td data-label="Levi Morant Record">1-0-1</td><td data-label="Dylan Reid PF">66</td><td data-label="Levi Morant PF">69</td></tr>
+</tbody></table></div>
+<div class="rivalry-card-subtitle">Big Moments</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Metric</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td data-label="Metric">Closest Match</td><td data-label="Value">2025-26 2: Dylan Reid 41, Levi Morant 35 (6)</td></tr>
+<tr><td data-label="Metric">Biggest Win</td><td data-label="Value">2025-26 11: Dylan Reid 52, Levi Morant 32 (20)</td></tr>
+<tr><td data-label="Metric">Highest Combined Score</td><td data-label="Value">2025-26 29: Dylan Reid 57, Levi Morant 46 (11); 103 combined</td></tr>
+<tr><td data-label="Metric">Most Recent Match</td><td data-label="Value">2026-27 12: Dylan Reid 38, Levi Morant 26 (12)</td></tr>
+</tbody></table></div>
+<div class="rivalry-card-subtitle">Extra Context</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Metric</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td data-label="Metric">Belt Fights</td><td data-label="Value">0</td></tr>
+<tr><td data-label="Metric">Cup Meetings</td><td data-label="Value">1 (Dylan Reid 1-0-0, Levi Morant 0-0-1)</td></tr>
+<tr><td data-label="Metric">Trades</td><td data-label="Value">4</td></tr>
+</tbody></table></div>
+</article>
+<article class="rivalry-card" data-rivalry-card data-manager-a="Ryan Houseman" data-manager-b="Drake Byrd" hidden>
+<div class="rivalry-card-title">Ryan Houseman vs Drake Byrd</div>
+<div class="rivalry-card-kpis">
+<div class="rivalry-kpi">
+<span>Series Leader</span>
+<strong>Ryan Houseman (8-0-3)</strong>
+</div>
+<div class="rivalry-kpi">
+<span>Scoring Edge</span>
+<strong>Ryan Houseman +64 total (+5.82/GW)</strong>
+</div>
+<div class="rivalry-kpi">
+<span>Games</span>
+<strong>11</strong>
+</div>
+</div>
+<div class="rivalry-card-subtitle">Rivalry Scoreboard</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Manager</th><th>Record</th><th>H2H Pts</th><th>PF</th><th>Avg Score</th><th>Point Diff</th><th>Last 5</th><th>Current Streak</th></tr></thead>
+<tbody>
+<tr><td data-label="Manager">Ryan Houseman</td><td data-label="Record">8-0-3</td><td data-label="H2H Pts">24</td><td data-label="PF">510</td><td data-label="Avg Score">46.36</td><td data-label="Point Diff">+64</td><td data-label="Last 5">W L W L W</td><td data-label="Current Streak">1 Win</td></tr>
+<tr><td data-label="Manager">Drake Byrd</td><td data-label="Record">3-0-8</td><td data-label="H2H Pts">9</td><td data-label="PF">446</td><td data-label="Avg Score">40.55</td><td data-label="Point Diff">-64</td><td data-label="Last 5">L W L W L</td><td data-label="Current Streak">1 Loss</td></tr>
+</tbody></table></div>
+<div class="rivalry-card-subtitle">Season Splits</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Season</th><th>Ryan Houseman Record</th><th>Drake Byrd Record</th><th>Ryan Houseman PF</th><th>Drake Byrd PF</th></tr></thead>
+<tbody>
+<tr><td data-label="Season">2024-25</td><td data-label="Ryan Houseman Record">4-0-0</td><td data-label="Drake Byrd Record">0-0-4</td><td data-label="Ryan Houseman PF">175</td><td data-label="Drake Byrd PF">142</td></tr>
+<tr><td data-label="Season">2025-26</td><td data-label="Ryan Houseman Record">3-0-2</td><td data-label="Drake Byrd Record">2-0-3</td><td data-label="Ryan Houseman PF">245</td><td data-label="Drake Byrd PF">213</td></tr>
+<tr><td data-label="Season">2026-27</td><td data-label="Ryan Houseman Record">1-0-1</td><td data-label="Drake Byrd Record">1-0-1</td><td data-label="Ryan Houseman PF">90</td><td data-label="Drake Byrd PF">91</td></tr>
+</tbody></table></div>
+<div class="rivalry-card-subtitle">Big Moments</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Metric</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td data-label="Metric">Closest Match</td><td data-label="Value">2026-27 12: Ryan Houseman 56, Drake Byrd 52 (4)</td></tr>
+<tr><td data-label="Metric">Biggest Win</td><td data-label="Value">2025-26 19: Ryan Houseman 54, Drake Byrd 23 (31)</td></tr>
+<tr><td data-label="Metric">Highest Combined Score</td><td data-label="Value">2025-26 10: Ryan Houseman 61, Drake Byrd 51 (10); 112 combined</td></tr>
+<tr><td data-label="Metric">Most Recent Match</td><td data-label="Value">2026-27 12: Ryan Houseman 56, Drake Byrd 52 (4)</td></tr>
+</tbody></table></div>
+<div class="rivalry-card-subtitle">Extra Context</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Metric</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td data-label="Metric">Belt Fights</td><td data-label="Value">3 (Ryan Houseman 2-0-1, Drake Byrd 1-0-2)</td></tr>
+<tr><td data-label="Metric">Cup Meetings</td><td data-label="Value">1 (Ryan Houseman 1-0-0, Drake Byrd 0-0-1)</td></tr>
+<tr><td data-label="Metric">Trades</td><td data-label="Value">0</td></tr>
 </tbody></table></div>
 </article>
 <article class="rivalry-card" data-rivalry-card data-manager-a="Julius Long" data-manager-b="Ethan Ellsworth" hidden>
@@ -492,55 +639,6 @@ Pick two managers to see their rivalry scoreboard, season splits, recent form, b
 <tr><td data-label="Metric">Trades</td><td data-label="Value">0</td></tr>
 </tbody></table></div>
 </article>
-<article class="rivalry-card" data-rivalry-card data-manager-a="Ryan Donlan" data-manager-b="Ethan Ellsworth" hidden>
-<div class="rivalry-card-title">Ryan Donlan vs Ethan Ellsworth</div>
-<div class="rivalry-card-kpis">
-<div class="rivalry-kpi">
-<span>Series Leader</span>
-<strong>Ryan Donlan (7-0-3)</strong>
-</div>
-<div class="rivalry-kpi">
-<span>Scoring Edge</span>
-<strong>Ryan Donlan +32 total (+3.20/GW)</strong>
-</div>
-<div class="rivalry-kpi">
-<span>Games</span>
-<strong>10</strong>
-</div>
-</div>
-<div class="rivalry-card-subtitle">Rivalry Scoreboard</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Manager</th><th>Record</th><th>H2H Pts</th><th>PF</th><th>Avg Score</th><th>Point Diff</th><th>Last 5</th><th>Current Streak</th></tr></thead>
-<tbody>
-<tr><td data-label="Manager">Ryan Donlan</td><td data-label="Record">7-0-3</td><td data-label="H2H Pts">21</td><td data-label="PF">395</td><td data-label="Avg Score">39.50</td><td data-label="Point Diff">+32</td><td data-label="Last 5">W W W W W</td><td data-label="Current Streak">5 Wins</td></tr>
-<tr><td data-label="Manager">Ethan Ellsworth</td><td data-label="Record">3-0-7</td><td data-label="H2H Pts">9</td><td data-label="PF">363</td><td data-label="Avg Score">36.30</td><td data-label="Point Diff">-32</td><td data-label="Last 5">L L L L L</td><td data-label="Current Streak">5 Losses</td></tr>
-</tbody></table></div>
-<div class="rivalry-card-subtitle">Season Splits</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Season</th><th>Ryan Donlan Record</th><th>Ethan Ellsworth Record</th><th>Ryan Donlan PF</th><th>Ethan Ellsworth PF</th></tr></thead>
-<tbody>
-<tr><td data-label="Season">2024-25</td><td data-label="Ryan Donlan Record">2-0-2</td><td data-label="Ethan Ellsworth Record">2-0-2</td><td data-label="Ryan Donlan PF">158</td><td data-label="Ethan Ellsworth PF">146</td></tr>
-<tr><td data-label="Season">2025-26</td><td data-label="Ryan Donlan Record">4-0-1</td><td data-label="Ethan Ellsworth Record">1-0-4</td><td data-label="Ryan Donlan PF">192</td><td data-label="Ethan Ellsworth PF">193</td></tr>
-<tr><td data-label="Season">2026-27</td><td data-label="Ryan Donlan Record">1-0-0</td><td data-label="Ethan Ellsworth Record">0-0-1</td><td data-label="Ryan Donlan PF">45</td><td data-label="Ethan Ellsworth PF">24</td></tr>
-</tbody></table></div>
-<div class="rivalry-card-subtitle">Big Moments</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Metric</th><th>Value</th></tr></thead>
-<tbody>
-<tr><td data-label="Metric">Closest Match</td><td data-label="Value">2024-25 27: Ethan Ellsworth 46, Ryan Donlan 44 (2)</td></tr>
-<tr><td data-label="Metric">Biggest Win</td><td data-label="Value">2025-26 2: Ethan Ellsworth 57, Ryan Donlan 20 (37)</td></tr>
-<tr><td data-label="Metric">Highest Combined Score</td><td data-label="Value">2024-25 27: Ethan Ellsworth 46, Ryan Donlan 44 (2); 90 combined</td></tr>
-<tr><td data-label="Metric">Most Recent Match</td><td data-label="Value">2026-27 3: Ryan Donlan 45, Ethan Ellsworth 24 (21)</td></tr>
-</tbody></table></div>
-<div class="rivalry-card-subtitle">Extra Context</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Metric</th><th>Value</th></tr></thead>
-<tbody>
-<tr><td data-label="Metric">Belt Fights</td><td data-label="Value">5 (Ryan Donlan 5-0-0, Ethan Ellsworth 0-0-5)</td></tr>
-<tr><td data-label="Metric">Cup Meetings</td><td data-label="Value">0</td></tr>
-<tr><td data-label="Metric">Trades</td><td data-label="Value">3</td></tr>
-</tbody></table></div>
-</article>
 <article class="rivalry-card" data-rivalry-card data-manager-a="Dylan Reid" data-manager-b="Julius Long" hidden>
 <div class="rivalry-card-title">Dylan Reid vs Julius Long</div>
 <div class="rivalry-card-kpis">
@@ -588,55 +686,6 @@ Pick two managers to see their rivalry scoreboard, season splits, recent form, b
 <tr><td data-label="Metric">Belt Fights</td><td data-label="Value">0</td></tr>
 <tr><td data-label="Metric">Cup Meetings</td><td data-label="Value">3 (Dylan Reid 2-0-1, Julius Long 1-0-2)</td></tr>
 <tr><td data-label="Metric">Trades</td><td data-label="Value">0</td></tr>
-</tbody></table></div>
-</article>
-<article class="rivalry-card" data-rivalry-card data-manager-a="Levi Morant" data-manager-b="Dylan Reid" hidden>
-<div class="rivalry-card-title">Levi Morant vs Dylan Reid</div>
-<div class="rivalry-card-kpis">
-<div class="rivalry-kpi">
-<span>Series Leader</span>
-<strong>Dylan Reid (6-0-4)</strong>
-</div>
-<div class="rivalry-kpi">
-<span>Scoring Edge</span>
-<strong>Dylan Reid +33 total (+3.30/GW)</strong>
-</div>
-<div class="rivalry-kpi">
-<span>Games</span>
-<strong>10</strong>
-</div>
-</div>
-<div class="rivalry-card-subtitle">Rivalry Scoreboard</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Manager</th><th>Record</th><th>H2H Pts</th><th>PF</th><th>Avg Score</th><th>Point Diff</th><th>Last 5</th><th>Current Streak</th></tr></thead>
-<tbody>
-<tr><td data-label="Manager">Levi Morant</td><td data-label="Record">4-0-6</td><td data-label="H2H Pts">12</td><td data-label="PF">375</td><td data-label="Avg Score">37.50</td><td data-label="Point Diff">-33</td><td data-label="Last 5">L L L W W</td><td data-label="Current Streak">2 Wins</td></tr>
-<tr><td data-label="Manager">Dylan Reid</td><td data-label="Record">6-0-4</td><td data-label="H2H Pts">18</td><td data-label="PF">408</td><td data-label="Avg Score">40.80</td><td data-label="Point Diff">+33</td><td data-label="Last 5">W W W L L</td><td data-label="Current Streak">2 Losses</td></tr>
-</tbody></table></div>
-<div class="rivalry-card-subtitle">Season Splits</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Season</th><th>Levi Morant Record</th><th>Dylan Reid Record</th><th>Levi Morant PF</th><th>Dylan Reid PF</th></tr></thead>
-<tbody>
-<tr><td data-label="Season">2024-25</td><td data-label="Levi Morant Record">2-0-2</td><td data-label="Dylan Reid Record">2-0-2</td><td data-label="Levi Morant PF">146</td><td data-label="Dylan Reid PF">146</td></tr>
-<tr><td data-label="Season">2025-26</td><td data-label="Levi Morant Record">1-0-4</td><td data-label="Dylan Reid Record">4-0-1</td><td data-label="Levi Morant PF">186</td><td data-label="Dylan Reid PF">234</td></tr>
-<tr><td data-label="Season">2026-27</td><td data-label="Levi Morant Record">1-0-0</td><td data-label="Dylan Reid Record">0-0-1</td><td data-label="Levi Morant PF">43</td><td data-label="Dylan Reid PF">28</td></tr>
-</tbody></table></div>
-<div class="rivalry-card-subtitle">Big Moments</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Metric</th><th>Value</th></tr></thead>
-<tbody>
-<tr><td data-label="Metric">Closest Match</td><td data-label="Value">2025-26 2: Dylan Reid 41, Levi Morant 35 (6)</td></tr>
-<tr><td data-label="Metric">Biggest Win</td><td data-label="Value">2025-26 11: Dylan Reid 52, Levi Morant 32 (20)</td></tr>
-<tr><td data-label="Metric">Highest Combined Score</td><td data-label="Value">2025-26 29: Dylan Reid 57, Levi Morant 46 (11); 103 combined</td></tr>
-<tr><td data-label="Metric">Most Recent Match</td><td data-label="Value">2026-27 3: Levi Morant 43, Dylan Reid 28 (15)</td></tr>
-</tbody></table></div>
-<div class="rivalry-card-subtitle">Extra Context</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Metric</th><th>Value</th></tr></thead>
-<tbody>
-<tr><td data-label="Metric">Belt Fights</td><td data-label="Value">0</td></tr>
-<tr><td data-label="Metric">Cup Meetings</td><td data-label="Value">1 (Levi Morant 0-0-1, Dylan Reid 1-0-0)</td></tr>
-<tr><td data-label="Metric">Trades</td><td data-label="Value">4</td></tr>
 </tbody></table></div>
 </article>
 <article class="rivalry-card" data-rivalry-card data-manager-a="Ryan Houseman" data-manager-b="Dylan Reid" hidden>
@@ -688,6 +737,55 @@ Pick two managers to see their rivalry scoreboard, season splits, recent form, b
 <tr><td data-label="Metric">Trades</td><td data-label="Value">0</td></tr>
 </tbody></table></div>
 </article>
+<article class="rivalry-card" data-rivalry-card data-manager-a="Luke Lockwood" data-manager-b="Alexander Chaban" hidden>
+<div class="rivalry-card-title">Luke Lockwood vs Alexander Chaban</div>
+<div class="rivalry-card-kpis">
+<div class="rivalry-kpi">
+<span>Series Leader</span>
+<strong>Luke Lockwood (7-0-3)</strong>
+</div>
+<div class="rivalry-kpi">
+<span>Scoring Edge</span>
+<strong>Luke Lockwood +56 total (+5.60/GW)</strong>
+</div>
+<div class="rivalry-kpi">
+<span>Games</span>
+<strong>10</strong>
+</div>
+</div>
+<div class="rivalry-card-subtitle">Rivalry Scoreboard</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Manager</th><th>Record</th><th>H2H Pts</th><th>PF</th><th>Avg Score</th><th>Point Diff</th><th>Last 5</th><th>Current Streak</th></tr></thead>
+<tbody>
+<tr><td data-label="Manager">Luke Lockwood</td><td data-label="Record">7-0-3</td><td data-label="H2H Pts">21</td><td data-label="PF">429</td><td data-label="Avg Score">42.90</td><td data-label="Point Diff">+56</td><td data-label="Last 5">W L W L W</td><td data-label="Current Streak">1 Win</td></tr>
+<tr><td data-label="Manager">Alexander Chaban</td><td data-label="Record">3-0-7</td><td data-label="H2H Pts">9</td><td data-label="PF">373</td><td data-label="Avg Score">37.30</td><td data-label="Point Diff">-56</td><td data-label="Last 5">L W L W L</td><td data-label="Current Streak">1 Loss</td></tr>
+</tbody></table></div>
+<div class="rivalry-card-subtitle">Season Splits</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Season</th><th>Luke Lockwood Record</th><th>Alexander Chaban Record</th><th>Luke Lockwood PF</th><th>Alexander Chaban PF</th></tr></thead>
+<tbody>
+<tr><td data-label="Season">2024-25</td><td data-label="Luke Lockwood Record">3-0-1</td><td data-label="Alexander Chaban Record">1-0-3</td><td data-label="Luke Lockwood PF">163</td><td data-label="Alexander Chaban PF">133</td></tr>
+<tr><td data-label="Season">2025-26</td><td data-label="Luke Lockwood Record">3-0-1</td><td data-label="Alexander Chaban Record">1-0-3</td><td data-label="Luke Lockwood PF">198</td><td data-label="Alexander Chaban PF">159</td></tr>
+<tr><td data-label="Season">2026-27</td><td data-label="Luke Lockwood Record">1-0-1</td><td data-label="Alexander Chaban Record">1-0-1</td><td data-label="Luke Lockwood PF">68</td><td data-label="Alexander Chaban PF">81</td></tr>
+</tbody></table></div>
+<div class="rivalry-card-subtitle">Big Moments</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Metric</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td data-label="Metric">Closest Match</td><td data-label="Value">2025-26 15: Luke Lockwood 60, Alexander Chaban 58 (2)</td></tr>
+<tr><td data-label="Metric">Biggest Win</td><td data-label="Value">2025-26 6: Luke Lockwood 55, Alexander Chaban 20 (35)</td></tr>
+<tr><td data-label="Metric">Highest Combined Score</td><td data-label="Value">2025-26 15: Luke Lockwood 60, Alexander Chaban 58 (2); 118 combined</td></tr>
+<tr><td data-label="Metric">Most Recent Match</td><td data-label="Value">2026-27 12: Luke Lockwood 37, Alexander Chaban 29 (8)</td></tr>
+</tbody></table></div>
+<div class="rivalry-card-subtitle">Extra Context</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Metric</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td data-label="Metric">Belt Fights</td><td data-label="Value">1 (Luke Lockwood 0-0-1, Alexander Chaban 1-0-0)</td></tr>
+<tr><td data-label="Metric">Cup Meetings</td><td data-label="Value">1 (Luke Lockwood 0-0-1, Alexander Chaban 1-0-0)</td></tr>
+<tr><td data-label="Metric">Trades</td><td data-label="Value">0</td></tr>
+</tbody></table></div>
+</article>
 <article class="rivalry-card" data-rivalry-card data-manager-a="Ryan Donlan" data-manager-b="Luke Lockwood" hidden>
 <div class="rivalry-card-title">Ryan Donlan vs Luke Lockwood</div>
 <div class="rivalry-card-kpis">
@@ -735,55 +833,6 @@ Pick two managers to see their rivalry scoreboard, season splits, recent form, b
 <tr><td data-label="Metric">Belt Fights</td><td data-label="Value">3 (Ryan Donlan 3-0-0, Luke Lockwood 0-0-3)</td></tr>
 <tr><td data-label="Metric">Cup Meetings</td><td data-label="Value">1 (Ryan Donlan 0-0-1, Luke Lockwood 1-0-0)</td></tr>
 <tr><td data-label="Metric">Trades</td><td data-label="Value">1</td></tr>
-</tbody></table></div>
-</article>
-<article class="rivalry-card" data-rivalry-card data-manager-a="Ryan Houseman" data-manager-b="Drake Byrd" hidden>
-<div class="rivalry-card-title">Ryan Houseman vs Drake Byrd</div>
-<div class="rivalry-card-kpis">
-<div class="rivalry-kpi">
-<span>Series Leader</span>
-<strong>Ryan Houseman (7-0-3)</strong>
-</div>
-<div class="rivalry-kpi">
-<span>Scoring Edge</span>
-<strong>Ryan Houseman +60 total (+6.00/GW)</strong>
-</div>
-<div class="rivalry-kpi">
-<span>Games</span>
-<strong>10</strong>
-</div>
-</div>
-<div class="rivalry-card-subtitle">Rivalry Scoreboard</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Manager</th><th>Record</th><th>H2H Pts</th><th>PF</th><th>Avg Score</th><th>Point Diff</th><th>Last 5</th><th>Current Streak</th></tr></thead>
-<tbody>
-<tr><td data-label="Manager">Ryan Houseman</td><td data-label="Record">7-0-3</td><td data-label="H2H Pts">21</td><td data-label="PF">454</td><td data-label="Avg Score">45.40</td><td data-label="Point Diff">+60</td><td data-label="Last 5">W W L W L</td><td data-label="Current Streak">1 Loss</td></tr>
-<tr><td data-label="Manager">Drake Byrd</td><td data-label="Record">3-0-7</td><td data-label="H2H Pts">9</td><td data-label="PF">394</td><td data-label="Avg Score">39.40</td><td data-label="Point Diff">-60</td><td data-label="Last 5">L L W L W</td><td data-label="Current Streak">1 Win</td></tr>
-</tbody></table></div>
-<div class="rivalry-card-subtitle">Season Splits</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Season</th><th>Ryan Houseman Record</th><th>Drake Byrd Record</th><th>Ryan Houseman PF</th><th>Drake Byrd PF</th></tr></thead>
-<tbody>
-<tr><td data-label="Season">2024-25</td><td data-label="Ryan Houseman Record">4-0-0</td><td data-label="Drake Byrd Record">0-0-4</td><td data-label="Ryan Houseman PF">175</td><td data-label="Drake Byrd PF">142</td></tr>
-<tr><td data-label="Season">2025-26</td><td data-label="Ryan Houseman Record">3-0-2</td><td data-label="Drake Byrd Record">2-0-3</td><td data-label="Ryan Houseman PF">245</td><td data-label="Drake Byrd PF">213</td></tr>
-<tr><td data-label="Season">2026-27</td><td data-label="Ryan Houseman Record">0-0-1</td><td data-label="Drake Byrd Record">1-0-0</td><td data-label="Ryan Houseman PF">34</td><td data-label="Drake Byrd PF">39</td></tr>
-</tbody></table></div>
-<div class="rivalry-card-subtitle">Big Moments</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Metric</th><th>Value</th></tr></thead>
-<tbody>
-<tr><td data-label="Metric">Closest Match</td><td data-label="Value">2024-25 18: Ryan Houseman 37, Drake Byrd 32 (5)</td></tr>
-<tr><td data-label="Metric">Biggest Win</td><td data-label="Value">2025-26 19: Ryan Houseman 54, Drake Byrd 23 (31)</td></tr>
-<tr><td data-label="Metric">Highest Combined Score</td><td data-label="Value">2025-26 10: Ryan Houseman 61, Drake Byrd 51 (10); 112 combined</td></tr>
-<tr><td data-label="Metric">Most Recent Match</td><td data-label="Value">2026-27 3: Drake Byrd 39, Ryan Houseman 34 (5)</td></tr>
-</tbody></table></div>
-<div class="rivalry-card-subtitle">Extra Context</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Metric</th><th>Value</th></tr></thead>
-<tbody>
-<tr><td data-label="Metric">Belt Fights</td><td data-label="Value">2 (Ryan Houseman 1-0-1, Drake Byrd 1-0-1)</td></tr>
-<tr><td data-label="Metric">Cup Meetings</td><td data-label="Value">1 (Ryan Houseman 1-0-0, Drake Byrd 0-0-1)</td></tr>
-<tr><td data-label="Metric">Trades</td><td data-label="Value">0</td></tr>
 </tbody></table></div>
 </article>
 <article class="rivalry-card" data-rivalry-card data-manager-a="Ryan Houseman" data-manager-b="Levi Morant" hidden>
@@ -1078,6 +1127,55 @@ Pick two managers to see their rivalry scoreboard, season splits, recent form, b
 <tr><td data-label="Metric">Belt Fights</td><td data-label="Value">4 (Ryan Donlan 3-0-1, Drake Byrd 1-0-3)</td></tr>
 <tr><td data-label="Metric">Cup Meetings</td><td data-label="Value">3 (Ryan Donlan 2-0-1, Drake Byrd 1-0-2)</td></tr>
 <tr><td data-label="Metric">Trades</td><td data-label="Value">1</td></tr>
+</tbody></table></div>
+</article>
+<article class="rivalry-card" data-rivalry-card data-manager-a="Justin Miller" data-manager-b="Julius Long" hidden>
+<div class="rivalry-card-title">Justin Miller vs Julius Long</div>
+<div class="rivalry-card-kpis">
+<div class="rivalry-kpi">
+<span>Series Leader</span>
+<strong>Justin Miller (8-0-2)</strong>
+</div>
+<div class="rivalry-kpi">
+<span>Scoring Edge</span>
+<strong>Justin Miller +117 total (+11.70/GW)</strong>
+</div>
+<div class="rivalry-kpi">
+<span>Games</span>
+<strong>10</strong>
+</div>
+</div>
+<div class="rivalry-card-subtitle">Rivalry Scoreboard</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Manager</th><th>Record</th><th>H2H Pts</th><th>PF</th><th>Avg Score</th><th>Point Diff</th><th>Last 5</th><th>Current Streak</th></tr></thead>
+<tbody>
+<tr><td data-label="Manager">Justin Miller</td><td data-label="Record">8-0-2</td><td data-label="H2H Pts">24</td><td data-label="PF">525</td><td data-label="Avg Score">52.50</td><td data-label="Point Diff">+117</td><td data-label="Last 5">W W W W W</td><td data-label="Current Streak">5 Wins</td></tr>
+<tr><td data-label="Manager">Julius Long</td><td data-label="Record">2-0-8</td><td data-label="H2H Pts">6</td><td data-label="PF">408</td><td data-label="Avg Score">40.80</td><td data-label="Point Diff">-117</td><td data-label="Last 5">L L L L L</td><td data-label="Current Streak">5 Losses</td></tr>
+</tbody></table></div>
+<div class="rivalry-card-subtitle">Season Splits</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Season</th><th>Justin Miller Record</th><th>Julius Long Record</th><th>Justin Miller PF</th><th>Julius Long PF</th></tr></thead>
+<tbody>
+<tr><td data-label="Season">2024-25</td><td data-label="Justin Miller Record">3-0-1</td><td data-label="Julius Long Record">1-0-3</td><td data-label="Justin Miller PF">228</td><td data-label="Julius Long PF">159</td></tr>
+<tr><td data-label="Season">2025-26</td><td data-label="Justin Miller Record">3-0-1</td><td data-label="Julius Long Record">1-0-3</td><td data-label="Justin Miller PF">199</td><td data-label="Julius Long PF">176</td></tr>
+<tr><td data-label="Season">2026-27</td><td data-label="Justin Miller Record">2-0-0</td><td data-label="Julius Long Record">0-0-2</td><td data-label="Justin Miller PF">98</td><td data-label="Julius Long PF">73</td></tr>
+</tbody></table></div>
+<div class="rivalry-card-subtitle">Big Moments</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Metric</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td data-label="Metric">Closest Match</td><td data-label="Value">2025-26 24: Justin Miller 43, Julius Long 41 (2)</td></tr>
+<tr><td data-label="Metric">Biggest Win</td><td data-label="Value">2024-25 24: Justin Miller 80, Julius Long 30 (50)</td></tr>
+<tr><td data-label="Metric">Highest Combined Score</td><td data-label="Value">2025-26 33: Justin Miller 68, Julius Long 54 (14); 122 combined</td></tr>
+<tr><td data-label="Metric">Most Recent Match</td><td data-label="Value">2026-27 12: Justin Miller 43, Julius Long 37 (6)</td></tr>
+</tbody></table></div>
+<div class="rivalry-card-subtitle">Extra Context</div>
+<div class="table-wrap rivalry-summary-table"><table>
+<thead><tr><th>Metric</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td data-label="Metric">Belt Fights</td><td data-label="Value">1 (Justin Miller 1-0-0, Julius Long 0-0-1)</td></tr>
+<tr><td data-label="Metric">Cup Meetings</td><td data-label="Value">2 (Justin Miller 1-0-1, Julius Long 1-0-1)</td></tr>
+<tr><td data-label="Metric">Trades</td><td data-label="Value">2</td></tr>
 </tbody></table></div>
 </article>
 <article class="rivalry-card" data-rivalry-card data-manager-a="Justin Miller" data-manager-b="Ryan Houseman" hidden>
@@ -1717,55 +1815,6 @@ Pick two managers to see their rivalry scoreboard, season splits, recent form, b
 <tr><td data-label="Metric">Trades</td><td data-label="Value">0</td></tr>
 </tbody></table></div>
 </article>
-<article class="rivalry-card" data-rivalry-card data-manager-a="Luke Lockwood" data-manager-b="Alexander Chaban" hidden>
-<div class="rivalry-card-title">Luke Lockwood vs Alexander Chaban</div>
-<div class="rivalry-card-kpis">
-<div class="rivalry-kpi">
-<span>Series Leader</span>
-<strong>Luke Lockwood (6-0-3)</strong>
-</div>
-<div class="rivalry-kpi">
-<span>Scoring Edge</span>
-<strong>Luke Lockwood +48 total (+5.33/GW)</strong>
-</div>
-<div class="rivalry-kpi">
-<span>Games</span>
-<strong>9</strong>
-</div>
-</div>
-<div class="rivalry-card-subtitle">Rivalry Scoreboard</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Manager</th><th>Record</th><th>H2H Pts</th><th>PF</th><th>Avg Score</th><th>Point Diff</th><th>Last 5</th><th>Current Streak</th></tr></thead>
-<tbody>
-<tr><td data-label="Manager">Luke Lockwood</td><td data-label="Record">6-0-3</td><td data-label="H2H Pts">18</td><td data-label="PF">392</td><td data-label="Avg Score">43.56</td><td data-label="Point Diff">+48</td><td data-label="Last 5">W W L W L</td><td data-label="Current Streak">1 Loss</td></tr>
-<tr><td data-label="Manager">Alexander Chaban</td><td data-label="Record">3-0-6</td><td data-label="H2H Pts">9</td><td data-label="PF">344</td><td data-label="Avg Score">38.22</td><td data-label="Point Diff">-48</td><td data-label="Last 5">L L W L W</td><td data-label="Current Streak">1 Win</td></tr>
-</tbody></table></div>
-<div class="rivalry-card-subtitle">Season Splits</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Season</th><th>Luke Lockwood Record</th><th>Alexander Chaban Record</th><th>Luke Lockwood PF</th><th>Alexander Chaban PF</th></tr></thead>
-<tbody>
-<tr><td data-label="Season">2024-25</td><td data-label="Luke Lockwood Record">3-0-1</td><td data-label="Alexander Chaban Record">1-0-3</td><td data-label="Luke Lockwood PF">163</td><td data-label="Alexander Chaban PF">133</td></tr>
-<tr><td data-label="Season">2025-26</td><td data-label="Luke Lockwood Record">3-0-1</td><td data-label="Alexander Chaban Record">1-0-3</td><td data-label="Luke Lockwood PF">198</td><td data-label="Alexander Chaban PF">159</td></tr>
-<tr><td data-label="Season">2026-27</td><td data-label="Luke Lockwood Record">0-0-1</td><td data-label="Alexander Chaban Record">1-0-0</td><td data-label="Luke Lockwood PF">31</td><td data-label="Alexander Chaban PF">52</td></tr>
-</tbody></table></div>
-<div class="rivalry-card-subtitle">Big Moments</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Metric</th><th>Value</th></tr></thead>
-<tbody>
-<tr><td data-label="Metric">Closest Match</td><td data-label="Value">2025-26 15: Luke Lockwood 60, Alexander Chaban 58 (2)</td></tr>
-<tr><td data-label="Metric">Biggest Win</td><td data-label="Value">2025-26 6: Luke Lockwood 55, Alexander Chaban 20 (35)</td></tr>
-<tr><td data-label="Metric">Highest Combined Score</td><td data-label="Value">2025-26 15: Luke Lockwood 60, Alexander Chaban 58 (2); 118 combined</td></tr>
-<tr><td data-label="Metric">Most Recent Match</td><td data-label="Value">2026-27 3: Alexander Chaban 52, Luke Lockwood 31 (21)</td></tr>
-</tbody></table></div>
-<div class="rivalry-card-subtitle">Extra Context</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Metric</th><th>Value</th></tr></thead>
-<tbody>
-<tr><td data-label="Metric">Belt Fights</td><td data-label="Value">1 (Luke Lockwood 0-0-1, Alexander Chaban 1-0-0)</td></tr>
-<tr><td data-label="Metric">Cup Meetings</td><td data-label="Value">1 (Luke Lockwood 0-0-1, Alexander Chaban 1-0-0)</td></tr>
-<tr><td data-label="Metric">Trades</td><td data-label="Value">0</td></tr>
-</tbody></table></div>
-</article>
 <article class="rivalry-card" data-rivalry-card data-manager-a="Ryan Donlan" data-manager-b="Julius Long" hidden>
 <div class="rivalry-card-title">Ryan Donlan vs Julius Long</div>
 <div class="rivalry-card-kpis">
@@ -2158,55 +2207,6 @@ Pick two managers to see their rivalry scoreboard, season splits, recent form, b
 <tr><td data-label="Metric">Trades</td><td data-label="Value">0</td></tr>
 </tbody></table></div>
 </article>
-<article class="rivalry-card" data-rivalry-card data-manager-a="Justin Miller" data-manager-b="Julius Long" hidden>
-<div class="rivalry-card-title">Justin Miller vs Julius Long</div>
-<div class="rivalry-card-kpis">
-<div class="rivalry-kpi">
-<span>Series Leader</span>
-<strong>Justin Miller (7-0-2)</strong>
-</div>
-<div class="rivalry-kpi">
-<span>Scoring Edge</span>
-<strong>Justin Miller +111 total (+12.33/GW)</strong>
-</div>
-<div class="rivalry-kpi">
-<span>Games</span>
-<strong>9</strong>
-</div>
-</div>
-<div class="rivalry-card-subtitle">Rivalry Scoreboard</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Manager</th><th>Record</th><th>H2H Pts</th><th>PF</th><th>Avg Score</th><th>Point Diff</th><th>Last 5</th><th>Current Streak</th></tr></thead>
-<tbody>
-<tr><td data-label="Manager">Justin Miller</td><td data-label="Record">7-0-2</td><td data-label="H2H Pts">21</td><td data-label="PF">482</td><td data-label="Avg Score">53.56</td><td data-label="Point Diff">+111</td><td data-label="Last 5">L W W W W</td><td data-label="Current Streak">4 Wins</td></tr>
-<tr><td data-label="Manager">Julius Long</td><td data-label="Record">2-0-7</td><td data-label="H2H Pts">6</td><td data-label="PF">371</td><td data-label="Avg Score">41.22</td><td data-label="Point Diff">-111</td><td data-label="Last 5">W L L L L</td><td data-label="Current Streak">4 Losses</td></tr>
-</tbody></table></div>
-<div class="rivalry-card-subtitle">Season Splits</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Season</th><th>Justin Miller Record</th><th>Julius Long Record</th><th>Justin Miller PF</th><th>Julius Long PF</th></tr></thead>
-<tbody>
-<tr><td data-label="Season">2024-25</td><td data-label="Justin Miller Record">3-0-1</td><td data-label="Julius Long Record">1-0-3</td><td data-label="Justin Miller PF">228</td><td data-label="Julius Long PF">159</td></tr>
-<tr><td data-label="Season">2025-26</td><td data-label="Justin Miller Record">3-0-1</td><td data-label="Julius Long Record">1-0-3</td><td data-label="Justin Miller PF">199</td><td data-label="Julius Long PF">176</td></tr>
-<tr><td data-label="Season">2026-27</td><td data-label="Justin Miller Record">1-0-0</td><td data-label="Julius Long Record">0-0-1</td><td data-label="Justin Miller PF">55</td><td data-label="Julius Long PF">36</td></tr>
-</tbody></table></div>
-<div class="rivalry-card-subtitle">Big Moments</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Metric</th><th>Value</th></tr></thead>
-<tbody>
-<tr><td data-label="Metric">Closest Match</td><td data-label="Value">2025-26 24: Justin Miller 43, Julius Long 41 (2)</td></tr>
-<tr><td data-label="Metric">Biggest Win</td><td data-label="Value">2024-25 24: Justin Miller 80, Julius Long 30 (50)</td></tr>
-<tr><td data-label="Metric">Highest Combined Score</td><td data-label="Value">2025-26 33: Justin Miller 68, Julius Long 54 (14); 122 combined</td></tr>
-<tr><td data-label="Metric">Most Recent Match</td><td data-label="Value">2026-27 3: Justin Miller 55, Julius Long 36 (19)</td></tr>
-</tbody></table></div>
-<div class="rivalry-card-subtitle">Extra Context</div>
-<div class="table-wrap rivalry-summary-table"><table>
-<thead><tr><th>Metric</th><th>Value</th></tr></thead>
-<tbody>
-<tr><td data-label="Metric">Belt Fights</td><td data-label="Value">1 (Justin Miller 1-0-0, Julius Long 0-0-1)</td></tr>
-<tr><td data-label="Metric">Cup Meetings</td><td data-label="Value">2 (Justin Miller 1-0-1, Julius Long 1-0-1)</td></tr>
-<tr><td data-label="Metric">Trades</td><td data-label="Value">2</td></tr>
-</tbody></table></div>
-</article>
 <article class="rivalry-card" data-rivalry-card data-manager-a="Ryan Houseman" data-manager-b="Alexander Chaban" hidden>
 <div class="rivalry-card-title">Ryan Houseman vs Alexander Chaban</div>
 <div class="rivalry-card-kpis">
@@ -2264,42 +2264,42 @@ Pick two managers to see their rivalry scoreboard, season splits, recent form, b
 <details>
 <summary><h2>Ryan Donlan</h2></summary>
 
-Live career rank #1 with a 59-1-27 record through GW11 of 2026-27.
+Live career rank #1 with a 60-1-27 record through GW12 of 2026-27.
 
 ### Snapshot
 | Metric | Value |
 |---|---:|
 | Cumulative Rank | 1 |
-| Record | 59-1-27 |
-| H2H Points | 178 |
-| H2H Points/GW | 2.05 |
-| Points For | 4021 |
-| Points Against | 3330 |
-| PF/GW | 46.22 |
-| PA/GW | 38.28 |
-| Avg Weekly Rank | 4.56 |
+| Record | 60-1-27 |
+| H2H Points | 181 |
+| H2H Points/GW | 2.06 |
+| Points For | 4084 |
+| Points Against | 3387 |
+| PF/GW | 46.41 |
+| PA/GW | 38.49 |
+| Avg Weekly Rank | 4.52 |
 
 ### Season Splits
 | Season | Rank | Record | H2H Pts | PF | PA | PF/GW | Top Scores | Bottom Scores |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 1 | 27-1-10 | 82 | 1757 | 1452 | 46.2 | 5 | 2 |
 | 2025-26 | 1 | 27-0-11 | 81 | 1764 | 1444 | 46.4 | 4 | 2 |
-| 2026-27 | 7 | 5-0-6 | 15 | 500 | 434 | 45.5 | 3 | 2 |
+| 2026-27 | 7 | 6-0-6 | 18 | 563 | 491 | 46.9 | 4 | 2 |
 
 ### All-Time Best XI
 The highest-scoring legal lineup built from points these players contributed while starting for this manager across all recorded seasons.
 
-<section class="manager-best-xi" data-manager-best-xi="Ryan Donlan" data-formation="3-5-2" data-total="2053">
+<section class="manager-best-xi" data-manager-best-xi="Ryan Donlan" data-formation="3-5-2" data-total="2082">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 3-5-2</span>
-<strong>2,053 contributed points</strong>
+<strong>2,082 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 2" aria-label="FWD">
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Erling Haaland</strong>
-<span class="manager-best-xi-points">492 pts</span>
+<span class="manager-best-xi-points">501 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
@@ -2316,7 +2316,7 @@ The highest-scoring legal lineup built from points these players contributed whi
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Morgan Gibbs-White</strong>
-<span class="manager-best-xi-points">216 pts</span>
+<span class="manager-best-xi-points">229 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -2355,7 +2355,7 @@ The highest-scoring legal lineup built from points these players contributed whi
 <article class="manager-best-xi-player manager-best-xi-pos-gkp">
 <span>GKP</span>
 <strong>Caoimhín Kelleher</strong>
-<span class="manager-best-xi-points">141 pts</span>
+<span class="manager-best-xi-points">148 pts</span>
 </article>
 </div>
 </div>
@@ -2451,12 +2451,12 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 2 | 1587.8 | +87.8 | 1645.6 | 33 | 1512.0 | 1 | 1.45 | 26 | 37 | 0 |
 | 2025-26 | 1 | 1640.3 | +140.3 | 1640.3 | 38 | 1465.6 | 3 | 3.13 | 18 | 22 | 4 |
-| 2026-27 | 7 | 1479.8 | -20.2 | 1555.3 | 5 | 1479.8 | 11 | 3.64 | 3 | 6 | 0 |
+| 2026-27 | 7 | 1490.8 | -9.2 | 1555.3 | 5 | 1479.8 | 11 | 3.92 | 3 | 6 | 0 |
 
 ### Scoring Personality
 | PF/GW | Avg Weekly Rank | Score Stdev | Top 1 | Top 3 | Top 5 | Bottom 5 | Bottom 3 | Bottom 1 | Best Week | Worst Week |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 46.22 | 4.56 | 15.05 | 13.8% | 43.7% | 67.8% | 32.2% | 20.7% | 6.9% | 2025-26 33 (103) | 2024-25 8 (19) |
+| 46.41 | 4.52 | 15.07 | 14.8% | 44.3% | 68.2% | 31.8% | 20.5% | 6.8% | 2025-26 33 (103) | 2024-25 8 (19) |
 
 ### Streaks And Belt
 | Longest Win Streak | Win Week(s) | Longest Loss Streak | Loss Week(s) | Reigns | Belt Record | Belt Win % | Longest Defense Run | Weeks Holding |
@@ -2468,8 +2468,8 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 |---|---:|---:|---:|---:|---:|---:|
 | Justin Miller | 9-0-1 | 27 | 10 | 55.10 | 40.80 | +14.30 |
 | Julius Long | 8-0-1 | 24 | 9 | 44.00 | 37.44 | +6.56 |
+| Ethan Ellsworth | 8-0-3 | 24 | 11 | 41.64 | 38.18 | +3.45 |
 | Dylan Reid | 7-1-2 | 22 | 10 | 43.60 | 36.30 | +7.30 |
-| Ethan Ellsworth | 7-0-3 | 21 | 10 | 39.50 | 36.30 | +3.20 |
 | Alexander Chaban | 6-0-4 | 18 | 10 | 49.70 | 36.70 | +13.00 |
 | Drake Byrd | 6-0-4 | 18 | 10 | 49.00 | 39.80 | +9.20 |
 | Levi Morant | 6-0-3 | 18 | 9 | 53.89 | 45.44 | +8.44 |
@@ -2493,27 +2493,27 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 <details>
 <summary><h2>Justin Miller</h2></summary>
 
-Live career rank #2 with a 56-1-30 record through GW11 of 2026-27.
+Live career rank #2 with a 57-1-30 record through GW12 of 2026-27.
 
 ### Snapshot
 | Metric | Value |
 |---|---:|
 | Cumulative Rank | 2 |
-| Record | 56-1-30 |
-| H2H Points | 169 |
-| H2H Points/GW | 1.94 |
-| Points For | 3969 |
-| Points Against | 3687 |
-| PF/GW | 45.62 |
-| PA/GW | 42.38 |
-| Avg Weekly Rank | 4.30 |
+| Record | 57-1-30 |
+| H2H Points | 172 |
+| H2H Points/GW | 1.95 |
+| Points For | 4012 |
+| Points Against | 3724 |
+| PF/GW | 45.59 |
+| PA/GW | 42.32 |
+| Avg Weekly Rank | 4.31 |
 
 ### Season Splits
 | Season | Rank | Record | H2H Pts | PF | PA | PF/GW | Top Scores | Bottom Scores |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 2 | 26-1-11 | 79 | 1800 | 1557 | 47.4 | 11 | 2 |
 | 2025-26 | 2 | 24-0-14 | 72 | 1681 | 1642 | 44.2 | 8 | 3 |
-| 2026-27 | 5 | 6-0-5 | 18 | 488 | 488 | 44.4 | 1 | 0 |
+| 2026-27 | 4 | 7-0-5 | 21 | 531 | 525 | 44.2 | 1 | 0 |
 
 ### All-Time Best XI
 The highest-scoring legal lineup built from points these players contributed while starting for this manager across all recorded seasons.
@@ -2680,12 +2680,12 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 1 | 1620.8 | +120.8 | 1637.4 | 37 | 1476.8 | 7 | 2.82 | 4 | 28 | 0 |
 | 2025-26 | 2 | 1597.0 | +97.0 | 1597.0 | 38 | 1455.2 | 8 | 4.53 | 0 | 19 | 6 |
-| 2026-27 | 5 | 1510.0 | +10.0 | 1524.7 | 6 | 1476.8 | 2 | 5.27 | 0 | 3 | 2 |
+| 2026-27 | 6 | 1520.0 | +20.0 | 1524.7 | 6 | 1476.8 | 2 | 5.33 | 0 | 3 | 2 |
 
 ### Scoring Personality
 | PF/GW | Avg Weekly Rank | Score Stdev | Top 1 | Top 3 | Top 5 | Bottom 5 | Bottom 3 | Bottom 1 | Best Week | Worst Week |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 45.62 | 4.30 | 11.57 | 23.0% | 43.7% | 72.4% | 27.6% | 17.2% | 5.7% | 2024-25 24 (80) | 2025-26 14 (22) |
+| 45.59 | 4.31 | 11.51 | 22.7% | 43.2% | 72.7% | 27.3% | 17.0% | 5.7% | 2024-25 24 (80) | 2025-26 14 (22) |
 
 ### Streaks And Belt
 | Longest Win Streak | Win Week(s) | Longest Loss Streak | Loss Week(s) | Reigns | Belt Record | Belt Win % | Longest Defense Run | Weeks Holding |
@@ -2696,8 +2696,8 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 | Opponent | Record | H2H Pts | Games | PF/GW | PA/GW | Margin/GW |
 |---|---:|---:|---:|---:|---:|---:|
 | Ryan Houseman | 10-0-0 | 30 | 10 | 48.60 | 36.90 | +11.70 |
+| Julius Long | 8-0-2 | 24 | 10 | 52.50 | 40.80 | +11.70 |
 | Alexander Chaban | 8-0-2 | 24 | 10 | 46.40 | 39.70 | +6.70 |
-| Julius Long | 7-0-2 | 21 | 9 | 53.56 | 41.22 | +12.33 |
 | Dylan Reid | 7-0-2 | 21 | 9 | 47.44 | 39.44 | +8.00 |
 | Luke Lockwood | 7-0-3 | 21 | 10 | 48.50 | 40.80 | +7.70 |
 | Ethan Ellsworth | 6-0-3 | 18 | 9 | 45.00 | 40.56 | +4.44 |
@@ -2722,35 +2722,35 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 <details>
 <summary><h2>Ryan Houseman</h2></summary>
 
-Live career rank #3 with a 48-0-39 record through GW11 of 2026-27.
+Live career rank #3 with a 49-0-39 record through GW12 of 2026-27.
 
 ### Snapshot
 | Metric | Value |
 |---|---:|
 | Cumulative Rank | 3 |
-| Record | 48-0-39 |
-| H2H Points | 144 |
-| H2H Points/GW | 1.66 |
-| Points For | 3589 |
-| Points Against | 3404 |
-| PF/GW | 41.25 |
-| PA/GW | 39.13 |
-| Avg Weekly Rank | 5.52 |
+| Record | 49-0-39 |
+| H2H Points | 147 |
+| H2H Points/GW | 1.67 |
+| Points For | 3645 |
+| Points Against | 3456 |
+| PF/GW | 41.42 |
+| PA/GW | 39.27 |
+| Avg Weekly Rank | 5.49 |
 
 ### Season Splits
 | Season | Rank | Record | H2H Pts | PF | PA | PF/GW | Top Scores | Bottom Scores |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 3 | 21-0-17 | 63 | 1478 | 1445 | 38.9 | 2 | 5 |
 | 2025-26 | 5 | 20-0-18 | 60 | 1659 | 1566 | 43.7 | 6 | 4 |
-| 2026-27 | 3 | 7-0-4 | 21 | 452 | 393 | 41.1 | 1 | 2 |
+| 2026-27 | 3 | 8-0-4 | 24 | 508 | 445 | 42.3 | 1 | 2 |
 
 ### All-Time Best XI
 The highest-scoring legal lineup built from points these players contributed while starting for this manager across all recorded seasons.
 
-<section class="manager-best-xi" data-manager-best-xi="Ryan Houseman" data-formation="3-4-3" data-total="1931">
+<section class="manager-best-xi" data-manager-best-xi="Ryan Houseman" data-formation="3-4-3" data-total="1942">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 3-4-3</span>
-<strong>1,931 contributed points</strong>
+<strong>1,942 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 3" aria-label="FWD">
@@ -2779,7 +2779,7 @@ The highest-scoring legal lineup built from points these players contributed whi
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Dominik Szoboszlai</strong>
-<span class="manager-best-xi-points">196 pts</span>
+<span class="manager-best-xi-points">206 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -2796,7 +2796,7 @@ The highest-scoring legal lineup built from points these players contributed whi
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Gabriel dos Santos Magalhães</strong>
-<span class="manager-best-xi-points">276 pts</span>
+<span class="manager-best-xi-points">277 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
@@ -2909,24 +2909,24 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 3 | 1527.1 | +27.1 | 1551.4 | 36 | 1476.8 | 2 | 4.42 | 0 | 15 | 3 |
 | 2025-26 | 3 | 1526.8 | +26.8 | 1528.3 | 10 | 1468.5 | 23 | 5.82 | 0 | 5 | 5 |
-| 2026-27 | 3 | 1531.8 | +31.8 | 1531.8 | 11 | 1497.6 | 6 | 3.82 | 1 | 4 | 0 |
+| 2026-27 | 1 | 1544.4 | +44.4 | 1544.4 | 12 | 1497.6 | 6 | 3.58 | 2 | 5 | 0 |
 
 ### Scoring Personality
 | PF/GW | Avg Weekly Rank | Score Stdev | Top 1 | Top 3 | Top 5 | Bottom 5 | Bottom 3 | Bottom 1 | Best Week | Worst Week |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 41.25 | 5.52 | 13.26 | 10.3% | 31.0% | 52.9% | 47.1% | 29.9% | 12.6% | 2024-25 22 (81) | 2024-25 6 (22) |
+| 41.42 | 5.49 | 13.28 | 10.2% | 31.8% | 53.4% | 46.6% | 29.5% | 12.5% | 2024-25 22 (81) | 2024-25 6 (22) |
 
 ### Streaks And Belt
 | Longest Win Streak | Win Week(s) | Longest Loss Streak | Loss Week(s) | Reigns | Belt Record | Belt Win % | Longest Defense Run | Weeks Holding |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 6 | 2025-26 35 to 2026-27 2 | 4 | 2024-25 37 to 2025-26 2, 2025-26 13-16, 2025-26 31-34 | 4 | 10-6 | 62.5% | 3 | 10 |
+| 6 | 2025-26 35 to 2026-27 2 | 4 | 2024-25 37 to 2025-26 2, 2025-26 13-16, 2025-26 31-34 | 4 | 11-6 | 64.7% | 3 | 11 |
 
 ### Head-To-Head By Opponent
 | Opponent | Record | H2H Pts | Games | PF/GW | PA/GW | Margin/GW |
 |---|---:|---:|---:|---:|---:|---:|
+| Drake Byrd | 8-0-3 | 24 | 11 | 46.36 | 40.55 | +5.82 |
 | Alexander Chaban | 7-0-2 | 21 | 9 | 49.56 | 36.78 | +12.78 |
 | Levi Morant | 7-0-3 | 21 | 10 | 42.80 | 36.60 | +6.20 |
-| Drake Byrd | 7-0-3 | 21 | 10 | 45.40 | 39.40 | +6.00 |
 | Ethan Ellsworth | 7-0-2 | 21 | 9 | 43.22 | 39.78 | +3.44 |
 | Dylan Reid | 6-0-4 | 18 | 10 | 43.50 | 39.80 | +3.70 |
 | Luke Lockwood | 5-0-4 | 15 | 9 | 38.33 | 36.33 | +2.00 |
@@ -2951,35 +2951,35 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 <details>
 <summary><h2>Luke Lockwood</h2></summary>
 
-Live career rank #4 with a 45-4-38 record through GW11 of 2026-27.
+Live career rank #4 with a 46-4-38 record through GW12 of 2026-27.
 
 ### Snapshot
 | Metric | Value |
 |---|---:|
 | Cumulative Rank | 4 |
-| Record | 45-4-38 |
-| H2H Points | 139 |
-| H2H Points/GW | 1.60 |
-| Points For | 3547 |
-| Points Against | 3410 |
-| PF/GW | 40.77 |
-| PA/GW | 39.20 |
-| Avg Weekly Rank | 5.69 |
+| Record | 46-4-38 |
+| H2H Points | 142 |
+| H2H Points/GW | 1.61 |
+| Points For | 3584 |
+| Points Against | 3439 |
+| PF/GW | 40.73 |
+| PA/GW | 39.08 |
+| Avg Weekly Rank | 5.71 |
 
 ### Season Splits
 | Season | Rank | Record | H2H Pts | PF | PA | PF/GW | Top Scores | Bottom Scores |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 5 | 18-2-18 | 56 | 1534 | 1518 | 40.4 | 2 | 5 |
 | 2025-26 | 3 | 21-2-15 | 65 | 1527 | 1468 | 40.2 | 3 | 2 |
-| 2026-27 | 6 | 6-0-5 | 18 | 486 | 424 | 44.2 | 2 | 1 |
+| 2026-27 | 6 | 7-0-5 | 21 | 523 | 453 | 43.6 | 2 | 1 |
 
 ### All-Time Best XI
 The highest-scoring legal lineup built from points these players contributed while starting for this manager across all recorded seasons.
 
-<section class="manager-best-xi" data-manager-best-xi="Luke Lockwood" data-formation="4-5-1" data-total="1429">
+<section class="manager-best-xi" data-manager-best-xi="Luke Lockwood" data-formation="4-5-1" data-total="1435">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 4-5-1</span>
-<strong>1,429 contributed points</strong>
+<strong>1,435 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 1" aria-label="FWD">
@@ -3003,7 +3003,7 @@ The highest-scoring legal lineup built from points these players contributed whi
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Kiernan Dewsbury-Hall</strong>
-<span class="manager-best-xi-points">121 pts</span>
+<span class="manager-best-xi-points">127 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -3138,12 +3138,12 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 4 | 1525.9 | +25.9 | 1544.3 | 33 | 1431.7 | 21 | 7.08 | 0 | 6 | 20 |
 | 2025-26 | 4 | 1517.2 | +17.2 | 1583.9 | 18 | 1499.2 | 2 | 2.66 | 10 | 29 | 0 |
-| 2026-27 | 6 | 1509.7 | +9.7 | 1524.7 | 10 | 1475.3 | 4 | 6.36 | 0 | 2 | 4 |
+| 2026-27 | 5 | 1523.3 | +23.3 | 1524.7 | 10 | 1475.3 | 4 | 6.25 | 0 | 2 | 4 |
 
 ### Scoring Personality
 | PF/GW | Avg Weekly Rank | Score Stdev | Top 1 | Top 3 | Top 5 | Bottom 5 | Bottom 3 | Bottom 1 | Best Week | Worst Week |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 40.77 | 5.69 | 12.06 | 8.0% | 33.3% | 48.3% | 51.7% | 35.6% | 9.2% | 2024-25 33 (76) | 2025-26 5 (21) |
+| 40.73 | 5.71 | 12.00 | 8.0% | 33.0% | 47.7% | 52.3% | 36.4% | 9.1% | 2024-25 33 (76) | 2025-26 5 (21) |
 
 ### Streaks And Belt
 | Longest Win Streak | Win Week(s) | Longest Loss Streak | Loss Week(s) | Reigns | Belt Record | Belt Win % | Longest Defense Run | Weeks Holding |
@@ -3154,7 +3154,7 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 | Opponent | Record | H2H Pts | Games | PF/GW | PA/GW | Margin/GW |
 |---|---:|---:|---:|---:|---:|---:|
 | Julius Long | 7-1-2 | 22 | 10 | 43.70 | 31.30 | +12.40 |
-| Alexander Chaban | 6-0-3 | 18 | 9 | 43.56 | 38.22 | +5.33 |
+| Alexander Chaban | 7-0-3 | 21 | 10 | 42.90 | 37.30 | +5.60 |
 | Levi Morant | 6-0-4 | 18 | 10 | 43.60 | 41.70 | +1.90 |
 | Drake Byrd | 5-1-3 | 16 | 9 | 45.44 | 37.78 | +7.67 |
 | Ethan Ellsworth | 5-1-4 | 16 | 10 | 41.30 | 38.80 | +2.50 |
@@ -3180,54 +3180,54 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 <details>
 <summary><h2>Drake Byrd</h2></summary>
 
-Live career rank #5 with a 44-2-41 record through GW11 of 2026-27.
+Live career rank #5 with a 44-2-42 record through GW12 of 2026-27.
 
 ### Snapshot
 | Metric | Value |
 |---|---:|
 | Cumulative Rank | 5 |
-| Record | 44-2-41 |
+| Record | 44-2-42 |
 | H2H Points | 134 |
-| H2H Points/GW | 1.54 |
-| Points For | 3608 |
-| Points Against | 3659 |
-| PF/GW | 41.47 |
-| PA/GW | 42.06 |
-| Avg Weekly Rank | 5.26 |
+| H2H Points/GW | 1.52 |
+| Points For | 3660 |
+| Points Against | 3715 |
+| PF/GW | 41.59 |
+| PA/GW | 42.22 |
+| Avg Weekly Rank | 5.24 |
 
 ### Season Splits
 | Season | Rank | Record | H2H Pts | PF | PA | PF/GW | Top Scores | Bottom Scores |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 7 | 16-1-21 | 49 | 1467 | 1525 | 38.6 | 3 | 1 |
 | 2025-26 | 4 | 20-1-17 | 61 | 1656 | 1672 | 43.6 | 6 | 3 |
-| 2026-27 | 2 | 8-0-3 | 24 | 485 | 462 | 44.1 | 1 | 0 |
+| 2026-27 | 1 | 8-0-4 | 24 | 537 | 518 | 44.8 | 1 | 0 |
 
 ### All-Time Best XI
 The highest-scoring legal lineup built from points these players contributed while starting for this manager across all recorded seasons.
 
-<section class="manager-best-xi" data-manager-best-xi="Drake Byrd" data-formation="4-4-2" data-total="1940">
+<section class="manager-best-xi" data-manager-best-xi="Drake Byrd" data-formation="4-4-2" data-total="1955">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 4-4-2</span>
-<strong>1,940 contributed points</strong>
+<strong>1,955 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 2" aria-label="FWD">
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
-<strong>Jørgen Strand Larsen</strong>
+<strong>Francisco Evanilson de Lima Barbosa</strong>
 <span class="manager-best-xi-points">188 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
-<strong>Francisco Evanilson de Lima Barbosa</strong>
-<span class="manager-best-xi-points">181 pts</span>
+<strong>Jørgen Strand Larsen</strong>
+<span class="manager-best-xi-points">188 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 4" aria-label="MID">
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Bruno Borges Fernandes</strong>
-<span class="manager-best-xi-points">444 pts</span>
+<span class="manager-best-xi-points">448 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -3249,7 +3249,7 @@ The highest-scoring legal lineup built from points these players contributed whi
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Daniel Muñoz Mejía</strong>
-<span class="manager-best-xi-points">281 pts</span>
+<span class="manager-best-xi-points">285 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
@@ -3367,17 +3367,17 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 7 | 1470.1 | -29.9 | 1507.3 | 22 | 1446.9 | 14 | 6.29 | 0 | 0 | 7 |
 | 2025-26 | 5 | 1516.9 | +16.9 | 1558.1 | 16 | 1470.5 | 27 | 3.82 | 6 | 17 | 1 |
-| 2026-27 | 2 | 1549.2 | +49.2 | 1549.2 | 11 | 1512.0 | 1 | 2.09 | 3 | 10 | 0 |
+| 2026-27 | 3 | 1536.6 | +36.6 | 1549.2 | 11 | 1512.0 | 1 | 2.17 | 3 | 11 | 0 |
 
 ### Scoring Personality
 | PF/GW | Avg Weekly Rank | Score Stdev | Top 1 | Top 3 | Top 5 | Bottom 5 | Bottom 3 | Bottom 1 | Best Week | Worst Week |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 41.47 | 5.26 | 11.92 | 11.5% | 31.0% | 55.2% | 44.8% | 25.3% | 4.6% | 2026-27 2 (82) | 2025-26 18 (16) |
+| 41.59 | 5.24 | 11.91 | 11.4% | 30.7% | 55.7% | 44.3% | 25.0% | 4.5% | 2026-27 2 (82) | 2025-26 18 (16) |
 
 ### Streaks And Belt
 | Longest Win Streak | Win Week(s) | Longest Loss Streak | Loss Week(s) | Reigns | Belt Record | Belt Win % | Longest Defense Run | Weeks Holding |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 4 | 2025-26 28-31, 2025-26 38 to 2026-27 3 | 5 | 2025-26 17-21 | 6 | 10-12 | 45.5% | 3 | 10 |
+| 4 | 2025-26 28-31, 2025-26 38 to 2026-27 3 | 5 | 2025-26 17-21 | 6 | 10-13 | 43.5% | 3 | 10 |
 
 ### Head-To-Head By Opponent
 | Opponent | Record | H2H Pts | Games | PF/GW | PA/GW | Margin/GW |
@@ -3390,7 +3390,7 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 | Levi Morant | 4-0-5 | 12 | 9 | 38.33 | 41.78 | -3.44 |
 | Ryan Donlan | 4-0-6 | 12 | 10 | 39.80 | 49.00 | -9.20 |
 | Luke Lockwood | 3-1-5 | 10 | 9 | 37.78 | 45.44 | -7.67 |
-| Ryan Houseman | 3-0-7 | 9 | 10 | 39.40 | 45.40 | -6.00 |
+| Ryan Houseman | 3-0-8 | 9 | 11 | 40.55 | 46.36 | -5.82 |
 
 ### Signature Games
 | Moment | Week | Opponent | Score | Opp Score | Margin |
@@ -3407,37 +3407,266 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 </details>
 
 <details>
-<summary><h2>Levi Morant</h2></summary>
+<summary><h2>Dylan Reid</h2></summary>
 
-Live career rank #6 with a 38-0-49 record through GW11 of 2026-27.
+Live career rank #6 with a 38-2-48 record through GW12 of 2026-27.
 
 ### Snapshot
 | Metric | Value |
 |---|---:|
 | Cumulative Rank | 6 |
-| Record | 38-0-49 |
+| Record | 38-2-48 |
+| H2H Points | 116 |
+| H2H Points/GW | 1.32 |
+| Points For | 3408 |
+| Points Against | 3629 |
+| PF/GW | 38.73 |
+| PA/GW | 41.24 |
+| Avg Weekly Rank | 6.14 |
+
+### Season Splits
+| Season | Rank | Record | H2H Pts | PF | PA | PF/GW | Top Scores | Bottom Scores |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2024-25 | 10 | 12-2-24 | 38 | 1303 | 1613 | 34.3 | 1 | 5 |
+| 2025-26 | 6 | 19-0-19 | 57 | 1577 | 1536 | 41.5 | 3 | 3 |
+| 2026-27 | 5 | 7-0-5 | 21 | 528 | 480 | 44.0 | 2 | 1 |
+
+### All-Time Best XI
+The highest-scoring legal lineup built from points these players contributed while starting for this manager across all recorded seasons.
+
+<section class="manager-best-xi" data-manager-best-xi="Dylan Reid" data-formation="3-4-3" data-total="1502">
+<header class="manager-best-xi-head">
+<span><strong>Best legal XI</strong> · 3-4-3</span>
+<strong>1,502 contributed points</strong>
+</header>
+<div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
+<div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 3" aria-label="FWD">
+<article class="manager-best-xi-player manager-best-xi-pos-fwd">
+<span>FWD</span>
+<strong>João Pedro Junqueira de Jesus</strong>
+<span class="manager-best-xi-points">224 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-fwd">
+<span>FWD</span>
+<strong>Igor Thiago Nascimento Rodrigues</strong>
+<span class="manager-best-xi-points">205 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-fwd">
+<span>FWD</span>
+<strong>Jarrod Bowen</strong>
+<span class="manager-best-xi-points">187 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 4" aria-label="MID">
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Antoine Semenyo</strong>
+<span class="manager-best-xi-points">200 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Anthony Gordon</strong>
+<span class="manager-best-xi-points">121 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Amad Diallo</strong>
+<span class="manager-best-xi-points">90 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Dominik Szoboszlai</strong>
+<span class="manager-best-xi-points">79 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 3" aria-label="DEF">
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Dan Burn</strong>
+<span class="manager-best-xi-points">100 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Pedro Porro</strong>
+<span class="manager-best-xi-points">82 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Jan Paul van Hecke</strong>
+<span class="manager-best-xi-points">69 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
+<article class="manager-best-xi-player manager-best-xi-pos-gkp">
+<span>GKP</span>
+<strong>Nick Pope</strong>
+<span class="manager-best-xi-points">145 pts</span>
+</article>
+</div>
+</div>
+</section>
+
+### Drafted Team
+Choose a season to see this manager's complete draft-day roster, grouped by position.
+
+<div class="manager-draft-view" data-manager-draft-view>
+<div class="manager-draft-tabs" role="tablist" aria-label="Draft season">
+<button type="button" class="manager-draft-button" data-manager-draft-year="2024-2025" aria-selected="false">24/25</button>
+<button type="button" class="manager-draft-button" data-manager-draft-year="2025-2026" aria-selected="false">25/26</button>
+<button type="button" class="manager-draft-button is-active" data-manager-draft-year="2026-2027" aria-selected="true">26/27</button>
+</div>
+<section class="manager-draft-panel" data-manager-draft-panel="2024-2025" hidden>
+<article class="current-roster-card manager-draft-card">
+<header class="current-roster-card-head"><strong>24/25 Draft</strong><span>2024–25 Draft Roster</span></header>
+<div class="table-wrap"><table>
+<thead><tr><th>Pos</th><th>Player</th><th>Club</th></tr></thead>
+<tbody>
+<tr class="current-roster-pos-gkp"><td data-label="Pos">GKP</td><td data-label="Player"><strong>Ederson Santana de Moraes</strong></td><td data-label="Club">MCI</td></tr>
+<tr class="current-roster-pos-gkp"><td data-label="Pos">GKP</td><td data-label="Player"><strong>Filip Jørgensen</strong></td><td data-label="Club">CHE</td></tr>
+<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Pedro Porro</strong></td><td data-label="Club">TOT</td></tr>
+<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Kyle Walker</strong></td><td data-label="Club">MCI</td></tr>
+<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>James Tarkowski</strong></td><td data-label="Club">EVE</td></tr>
+<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Dan Burn</strong></td><td data-label="Club">NEW</td></tr>
+<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Joe Gomez</strong></td><td data-label="Club">LIV</td></tr>
+<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Son Heung-min</strong></td><td data-label="Club">TOT</td></tr>
+<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Anthony Gordon</strong></td><td data-label="Club">NEW</td></tr>
+<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Christopher Nkunku</strong></td><td data-label="Club">CHE</td></tr>
+<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>John McGinn</strong></td><td data-label="Club">AVL</td></tr>
+<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Jack Harrison</strong></td><td data-label="Club">EVE</td></tr>
+<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>Nicolas Jackson</strong></td><td data-label="Club">CHE</td></tr>
+<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>Rodrigo Muniz Carvalho</strong></td><td data-label="Club">FUL</td></tr>
+<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>Adam Armstrong</strong></td><td data-label="Club">SOU</td></tr>
+</tbody></table></div>
+</article>
+</section>
+<section class="manager-draft-panel" data-manager-draft-panel="2025-2026" hidden>
+<article class="current-roster-card manager-draft-card">
+<header class="current-roster-card-head"><strong>25/26 Draft</strong><span>Bowen Arrows</span></header>
+<div class="table-wrap"><table>
+<thead><tr><th>Pos</th><th>Player</th><th>Club</th></tr></thead>
+<tbody>
+<tr class="current-roster-pos-gkp"><td data-label="Pos">GKP</td><td data-label="Player"><strong>Nick Pope</strong></td><td data-label="Club">NEW</td></tr>
+<tr class="current-roster-pos-gkp"><td data-label="Pos">GKP</td><td data-label="Player"><strong>Robert Lynch Sánchez</strong></td><td data-label="Club">CHE</td></tr>
+<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Jeremie Frimpong</strong></td><td data-label="Club">LIV</td></tr>
+<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Rayan Aït-Nouri</strong></td><td data-label="Club">MCI</td></tr>
+<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Antonee Robinson</strong></td><td data-label="Club">FUL</td></tr>
+<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Lewis Hall</strong></td><td data-label="Club">NEW</td></tr>
+<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Aaron Wan-Bissaka</strong></td><td data-label="Club">WHU</td></tr>
+<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Antoine Semenyo</strong></td><td data-label="Club">MCI</td></tr>
+<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Alex Iwobi</strong></td><td data-label="Club">FUL</td></tr>
+<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Amad Diallo</strong></td><td data-label="Club">MUN</td></tr>
+<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Rayan Cherki</strong></td><td data-label="Club">MCI</td></tr>
+<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Anthony Elanga</strong></td><td data-label="Club">NEW</td></tr>
+<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>Jarrod Bowen</strong></td><td data-label="Club">WHU</td></tr>
+<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>João Pedro Junqueira de Jesus</strong></td><td data-label="Club">CHE</td></tr>
+<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>Igor Thiago Nascimento Rodrigues</strong></td><td data-label="Club">BRE</td></tr>
+</tbody></table></div>
+</article>
+</section>
+<section class="manager-draft-panel is-active" data-manager-draft-panel="2026-2027">
+<article class="current-roster-card manager-draft-card">
+<header class="current-roster-card-head"><strong>26/27 Draft</strong><span>Joao Bonito</span></header>
+<div class="table-wrap"><table>
+<thead><tr><th>Pos</th><th>Player</th><th>Club</th></tr></thead>
+<tbody>
+<tr class="current-roster-pos-gkp"><td data-label="Pos">GKP</td><td data-label="Player"><strong>Robert Lynch Sánchez</strong></td><td data-label="Club">CHE</td></tr>
+<tr class="current-roster-pos-gkp"><td data-label="Pos">GKP</td><td data-label="Player"><strong>Đorđe Petrović</strong></td><td data-label="Club">BOU</td></tr>
+<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Nico O&#x27;Reilly</strong></td><td data-label="Club">MCI</td></tr>
+<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Adrien Truffert</strong></td><td data-label="Club">BOU</td></tr>
+<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Nordi Mukiele</strong></td><td data-label="Club">SUN</td></tr>
+<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Jan Paul van Hecke</strong></td><td data-label="Club">TOT</td></tr>
+<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Maxence Lacroix</strong></td><td data-label="Club">CHE</td></tr>
+<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Marcus Rashford</strong></td><td data-label="Club">MUN</td></tr>
+<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Phil Foden</strong></td><td data-label="Club">MCI</td></tr>
+<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Ryan Gravenberch</strong></td><td data-label="Club">LIV</td></tr>
+<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Declan Rice</strong></td><td data-label="Club">ARS</td></tr>
+<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Harry Wilson</strong></td><td data-label="Club">LEE</td></tr>
+<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>João Pedro Junqueira de Jesus</strong></td><td data-label="Club">CHE</td></tr>
+<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>Igor Thiago Nascimento Rodrigues</strong></td><td data-label="Club">BRE</td></tr>
+<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>Nick Woltemade</strong></td><td data-label="Club">NEW</td></tr>
+</tbody></table></div>
+</article>
+</section>
+</div>
+
+### Power Rankings History
+Power ratings reset to 1500 at the start of each season, so these rows compare the manager's power-ranking path within each year.
+
+| Season | Final Rank | Final Rating | Net | Peak | Peak Week | Low | Low Week | Avg Power Rank | Weeks #1 | Top 3 | Bottom 3 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2024-25 | 10 | 1393.1 | -106.9 | 1518.6 | 16 | 1393.1 | 38 | 7.00 | 1 | 2 | 17 |
+| 2025-26 | 6 | 1478.8 | -21.2 | 1538.9 | 33 | 1478.8 | 38 | 4.08 | 1 | 12 | 0 |
+| 2026-27 | 4 | 1524.2 | +24.2 | 1524.2 | 12 | 1464.0 | 5 | 6.33 | 0 | 1 | 4 |
+
+### Scoring Personality
+| PF/GW | Avg Weekly Rank | Score Stdev | Top 1 | Top 3 | Top 5 | Bottom 5 | Bottom 3 | Bottom 1 | Best Week | Worst Week |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 38.73 | 6.14 | 10.58 | 6.8% | 29.5% | 37.5% | 62.5% | 44.3% | 10.2% | 2026-27 9 (71) | 2024-25 3 (20) |
+
+### Streaks And Belt
+| Longest Win Streak | Win Week(s) | Longest Loss Streak | Loss Week(s) | Reigns | Belt Record | Belt Win % | Longest Defense Run | Weeks Holding |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 4 | 2026-27 6-9 | 8 | 2024-25 24-31 | 3 | 7-8 | 46.7% | 3 | 7 |
+
+### Head-To-Head By Opponent
+| Opponent | Record | H2H Pts | Games | PF/GW | PA/GW | Margin/GW |
+|---|---:|---:|---:|---:|---:|---:|
+| Ethan Ellsworth | 9-0-0 | 27 | 9 | 45.33 | 35.00 | +10.33 |
+| Levi Morant | 7-0-4 | 21 | 11 | 40.55 | 36.45 | +4.09 |
+| Julius Long | 7-0-3 | 21 | 10 | 43.20 | 40.00 | +3.20 |
+| Luke Lockwood | 4-1-5 | 13 | 10 | 34.70 | 35.20 | -0.50 |
+| Ryan Houseman | 4-0-6 | 12 | 10 | 39.80 | 43.50 | -3.70 |
+| Ryan Donlan | 2-1-7 | 7 | 10 | 36.30 | 43.60 | -7.30 |
+| Justin Miller | 2-0-7 | 6 | 9 | 39.44 | 47.44 | -8.00 |
+| Alexander Chaban | 2-0-8 | 6 | 10 | 33.40 | 47.50 | -14.10 |
+| Drake Byrd | 1-0-8 | 3 | 9 | 36.11 | 43.11 | -7.00 |
+
+### Signature Games
+| Moment | Week | Opponent | Score | Opp Score | Margin |
+|---|---:|---:|---:|---:|---:|
+| Highest score | 2026-27 9 | Ethan Ellsworth | 71 | 46 | +25 |
+| Lowest score | 2024-25 3 | Levi Morant | 20 | 38 | -18 |
+| Biggest win | 2025-26 17 | Julius Long | 57 | 20 | +37 |
+| Worst loss | 2024-25 7 | Julius Long | 21 | 73 | -52 |
+| Closest win | 2024-25 10 | Luke Lockwood | 26 | 25 | +1 |
+| Closest loss | 2024-25 8 | Drake Byrd | 30 | 31 | -1 |
+| Best score in a loss | 2025-26 24 | Ryan Houseman | 54 | 59 | -5 |
+| Lowest score in a win | 2024-25 10 | Luke Lockwood | 26 | 25 | +1 |
+
+</details>
+
+<details>
+<summary><h2>Levi Morant</h2></summary>
+
+Live career rank #7 with a 38-0-50 record through GW12 of 2026-27.
+
+### Snapshot
+| Metric | Value |
+|---|---:|
+| Cumulative Rank | 7 |
+| Record | 38-0-50 |
 | H2H Points | 114 |
-| H2H Points/GW | 1.31 |
-| Points For | 3480 |
-| Points Against | 3665 |
-| PF/GW | 40.00 |
-| PA/GW | 42.13 |
-| Avg Weekly Rank | 5.72 |
+| H2H Points/GW | 1.30 |
+| Points For | 3506 |
+| Points Against | 3703 |
+| PF/GW | 39.84 |
+| PA/GW | 42.08 |
+| Avg Weekly Rank | 5.77 |
 
 ### Season Splits
 | Season | Rank | Record | H2H Pts | PF | PA | PF/GW | Top Scores | Bottom Scores |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 4 | 19-0-19 | 57 | 1557 | 1586 | 41.0 | 6 | 4 |
 | 2025-26 | 7 | 16-0-22 | 48 | 1495 | 1572 | 39.3 | 4 | 8 |
-| 2026-27 | 10 | 3-0-8 | 9 | 428 | 507 | 38.9 | 0 | 0 |
+| 2026-27 | 10 | 3-0-9 | 9 | 454 | 545 | 37.8 | 0 | 1 |
 
 ### All-Time Best XI
 The highest-scoring legal lineup built from points these players contributed while starting for this manager across all recorded seasons.
 
-<section class="manager-best-xi" data-manager-best-xi="Levi Morant" data-formation="3-4-3" data-total="1315">
+<section class="manager-best-xi" data-manager-best-xi="Levi Morant" data-formation="3-4-3" data-total="1325">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 3-4-3</span>
-<strong>1,315 contributed points</strong>
+<strong>1,325 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 3" aria-label="FWD">
@@ -3454,7 +3683,7 @@ The highest-scoring legal lineup built from points these players contributed whi
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Kai Havertz</strong>
-<span class="manager-best-xi-points">69 pts</span>
+<span class="manager-best-xi-points">77 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 4" aria-label="MID">
@@ -3466,7 +3695,7 @@ The highest-scoring legal lineup built from points these players contributed whi
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Cole Palmer</strong>
-<span class="manager-best-xi-points">291 pts</span>
+<span class="manager-best-xi-points">293 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -3596,17 +3825,17 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 5 | 1513.1 | +13.1 | 1576.5 | 7 | 1435.6 | 27 | 5.79 | 4 | 9 | 13 |
 | 2025-26 | 7 | 1471.8 | -28.2 | 1494.6 | 9 | 1443.3 | 36 | 7.79 | 0 | 0 | 22 |
-| 2026-27 | 10 | 1446.2 | -53.8 | 1512.0 | 1 | 1446.2 | 11 | 7.00 | 0 | 2 | 5 |
+| 2026-27 | 10 | 1436.5 | -63.5 | 1512.0 | 1 | 1436.5 | 12 | 7.25 | 0 | 2 | 6 |
 
 ### Scoring Personality
 | PF/GW | Avg Weekly Rank | Score Stdev | Top 1 | Top 3 | Top 5 | Bottom 5 | Bottom 3 | Bottom 1 | Best Week | Worst Week |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 40.00 | 5.72 | 11.47 | 11.5% | 23.0% | 47.1% | 52.9% | 27.6% | 13.8% | 2024-25 32 (75) | 2025-26 5 (20) |
+| 39.84 | 5.77 | 11.50 | 11.4% | 22.7% | 46.6% | 53.4% | 28.4% | 14.8% | 2024-25 32 (75) | 2025-26 5 (20) |
 
 ### Streaks And Belt
 | Longest Win Streak | Win Week(s) | Longest Loss Streak | Loss Week(s) | Reigns | Belt Record | Belt Win % | Longest Defense Run | Weeks Holding |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 7 | 2024-25 1-7 | 5 | 2024-25 8-12 | 4 | 4-9 | 30.8% | 1 | 4 |
+| 7 | 2024-25 1-7 | 5 | 2024-25 8-12, 2026-27 8-12 | 4 | 4-9 | 30.8% | 1 | 4 |
 
 ### Head-To-Head By Opponent
 | Opponent | Record | H2H Pts | Games | PF/GW | PA/GW | Margin/GW |
@@ -3616,7 +3845,7 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 | Drake Byrd | 5-0-4 | 15 | 9 | 41.78 | 38.33 | +3.44 |
 | Justin Miller | 4-0-6 | 12 | 10 | 40.00 | 40.90 | -0.90 |
 | Luke Lockwood | 4-0-6 | 12 | 10 | 41.70 | 43.60 | -1.90 |
-| Dylan Reid | 4-0-6 | 12 | 10 | 37.50 | 40.80 | -3.30 |
+| Dylan Reid | 4-0-7 | 12 | 11 | 36.45 | 40.55 | -4.09 |
 | Ryan Houseman | 3-0-7 | 9 | 10 | 36.60 | 42.80 | -6.20 |
 | Ryan Donlan | 3-0-6 | 9 | 9 | 45.44 | 53.89 | -8.44 |
 | Ethan Ellsworth | 3-0-6 | 9 | 9 | 36.11 | 46.11 | -10.00 |
@@ -3636,266 +3865,37 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 </details>
 
 <details>
-<summary><h2>Dylan Reid</h2></summary>
-
-Live career rank #7 with a 37-2-48 record through GW11 of 2026-27.
-
-### Snapshot
-| Metric | Value |
-|---|---:|
-| Cumulative Rank | 7 |
-| Record | 37-2-48 |
-| H2H Points | 113 |
-| H2H Points/GW | 1.30 |
-| Points For | 3370 |
-| Points Against | 3603 |
-| PF/GW | 38.74 |
-| PA/GW | 41.41 |
-| Avg Weekly Rank | 6.14 |
-
-### Season Splits
-| Season | Rank | Record | H2H Pts | PF | PA | PF/GW | Top Scores | Bottom Scores |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2024-25 | 10 | 12-2-24 | 38 | 1303 | 1613 | 34.3 | 1 | 5 |
-| 2025-26 | 6 | 19-0-19 | 57 | 1577 | 1536 | 41.5 | 3 | 3 |
-| 2026-27 | 4 | 6-0-5 | 18 | 490 | 454 | 44.5 | 2 | 1 |
-
-### All-Time Best XI
-The highest-scoring legal lineup built from points these players contributed while starting for this manager across all recorded seasons.
-
-<section class="manager-best-xi" data-manager-best-xi="Dylan Reid" data-formation="3-4-3" data-total="1496">
-<header class="manager-best-xi-head">
-<span><strong>Best legal XI</strong> · 3-4-3</span>
-<strong>1,496 contributed points</strong>
-</header>
-<div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
-<div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 3" aria-label="FWD">
-<article class="manager-best-xi-player manager-best-xi-pos-fwd">
-<span>FWD</span>
-<strong>João Pedro Junqueira de Jesus</strong>
-<span class="manager-best-xi-points">224 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-fwd">
-<span>FWD</span>
-<strong>Igor Thiago Nascimento Rodrigues</strong>
-<span class="manager-best-xi-points">205 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-fwd">
-<span>FWD</span>
-<strong>Jarrod Bowen</strong>
-<span class="manager-best-xi-points">187 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 4" aria-label="MID">
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Antoine Semenyo</strong>
-<span class="manager-best-xi-points">200 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Anthony Gordon</strong>
-<span class="manager-best-xi-points">121 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Amad Diallo</strong>
-<span class="manager-best-xi-points">90 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Dominik Szoboszlai</strong>
-<span class="manager-best-xi-points">79 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 3" aria-label="DEF">
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Dan Burn</strong>
-<span class="manager-best-xi-points">100 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Pedro Porro</strong>
-<span class="manager-best-xi-points">82 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Omar Alderete</strong>
-<span class="manager-best-xi-points">63 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
-<article class="manager-best-xi-player manager-best-xi-pos-gkp">
-<span>GKP</span>
-<strong>Nick Pope</strong>
-<span class="manager-best-xi-points">145 pts</span>
-</article>
-</div>
-</div>
-</section>
-
-### Drafted Team
-Choose a season to see this manager's complete draft-day roster, grouped by position.
-
-<div class="manager-draft-view" data-manager-draft-view>
-<div class="manager-draft-tabs" role="tablist" aria-label="Draft season">
-<button type="button" class="manager-draft-button" data-manager-draft-year="2024-2025" aria-selected="false">24/25</button>
-<button type="button" class="manager-draft-button" data-manager-draft-year="2025-2026" aria-selected="false">25/26</button>
-<button type="button" class="manager-draft-button is-active" data-manager-draft-year="2026-2027" aria-selected="true">26/27</button>
-</div>
-<section class="manager-draft-panel" data-manager-draft-panel="2024-2025" hidden>
-<article class="current-roster-card manager-draft-card">
-<header class="current-roster-card-head"><strong>24/25 Draft</strong><span>2024–25 Draft Roster</span></header>
-<div class="table-wrap"><table>
-<thead><tr><th>Pos</th><th>Player</th><th>Club</th></tr></thead>
-<tbody>
-<tr class="current-roster-pos-gkp"><td data-label="Pos">GKP</td><td data-label="Player"><strong>Ederson Santana de Moraes</strong></td><td data-label="Club">MCI</td></tr>
-<tr class="current-roster-pos-gkp"><td data-label="Pos">GKP</td><td data-label="Player"><strong>Filip Jørgensen</strong></td><td data-label="Club">CHE</td></tr>
-<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Pedro Porro</strong></td><td data-label="Club">TOT</td></tr>
-<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Kyle Walker</strong></td><td data-label="Club">MCI</td></tr>
-<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>James Tarkowski</strong></td><td data-label="Club">EVE</td></tr>
-<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Dan Burn</strong></td><td data-label="Club">NEW</td></tr>
-<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Joe Gomez</strong></td><td data-label="Club">LIV</td></tr>
-<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Son Heung-min</strong></td><td data-label="Club">TOT</td></tr>
-<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Anthony Gordon</strong></td><td data-label="Club">NEW</td></tr>
-<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Christopher Nkunku</strong></td><td data-label="Club">CHE</td></tr>
-<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>John McGinn</strong></td><td data-label="Club">AVL</td></tr>
-<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Jack Harrison</strong></td><td data-label="Club">EVE</td></tr>
-<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>Nicolas Jackson</strong></td><td data-label="Club">CHE</td></tr>
-<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>Rodrigo Muniz Carvalho</strong></td><td data-label="Club">FUL</td></tr>
-<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>Adam Armstrong</strong></td><td data-label="Club">SOU</td></tr>
-</tbody></table></div>
-</article>
-</section>
-<section class="manager-draft-panel" data-manager-draft-panel="2025-2026" hidden>
-<article class="current-roster-card manager-draft-card">
-<header class="current-roster-card-head"><strong>25/26 Draft</strong><span>Bowen Arrows</span></header>
-<div class="table-wrap"><table>
-<thead><tr><th>Pos</th><th>Player</th><th>Club</th></tr></thead>
-<tbody>
-<tr class="current-roster-pos-gkp"><td data-label="Pos">GKP</td><td data-label="Player"><strong>Nick Pope</strong></td><td data-label="Club">NEW</td></tr>
-<tr class="current-roster-pos-gkp"><td data-label="Pos">GKP</td><td data-label="Player"><strong>Robert Lynch Sánchez</strong></td><td data-label="Club">CHE</td></tr>
-<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Jeremie Frimpong</strong></td><td data-label="Club">LIV</td></tr>
-<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Rayan Aït-Nouri</strong></td><td data-label="Club">MCI</td></tr>
-<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Antonee Robinson</strong></td><td data-label="Club">FUL</td></tr>
-<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Lewis Hall</strong></td><td data-label="Club">NEW</td></tr>
-<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Aaron Wan-Bissaka</strong></td><td data-label="Club">WHU</td></tr>
-<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Antoine Semenyo</strong></td><td data-label="Club">MCI</td></tr>
-<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Alex Iwobi</strong></td><td data-label="Club">FUL</td></tr>
-<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Amad Diallo</strong></td><td data-label="Club">MUN</td></tr>
-<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Rayan Cherki</strong></td><td data-label="Club">MCI</td></tr>
-<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Anthony Elanga</strong></td><td data-label="Club">NEW</td></tr>
-<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>Jarrod Bowen</strong></td><td data-label="Club">WHU</td></tr>
-<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>João Pedro Junqueira de Jesus</strong></td><td data-label="Club">CHE</td></tr>
-<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>Igor Thiago Nascimento Rodrigues</strong></td><td data-label="Club">BRE</td></tr>
-</tbody></table></div>
-</article>
-</section>
-<section class="manager-draft-panel is-active" data-manager-draft-panel="2026-2027">
-<article class="current-roster-card manager-draft-card">
-<header class="current-roster-card-head"><strong>26/27 Draft</strong><span>Joao Bonito</span></header>
-<div class="table-wrap"><table>
-<thead><tr><th>Pos</th><th>Player</th><th>Club</th></tr></thead>
-<tbody>
-<tr class="current-roster-pos-gkp"><td data-label="Pos">GKP</td><td data-label="Player"><strong>Robert Lynch Sánchez</strong></td><td data-label="Club">CHE</td></tr>
-<tr class="current-roster-pos-gkp"><td data-label="Pos">GKP</td><td data-label="Player"><strong>Đorđe Petrović</strong></td><td data-label="Club">BOU</td></tr>
-<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Nico O&#x27;Reilly</strong></td><td data-label="Club">MCI</td></tr>
-<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Adrien Truffert</strong></td><td data-label="Club">BOU</td></tr>
-<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Nordi Mukiele</strong></td><td data-label="Club">SUN</td></tr>
-<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Jan Paul van Hecke</strong></td><td data-label="Club">TOT</td></tr>
-<tr class="current-roster-pos-def"><td data-label="Pos">DEF</td><td data-label="Player"><strong>Maxence Lacroix</strong></td><td data-label="Club">CHE</td></tr>
-<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Marcus Rashford</strong></td><td data-label="Club">MUN</td></tr>
-<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Phil Foden</strong></td><td data-label="Club">MCI</td></tr>
-<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Ryan Gravenberch</strong></td><td data-label="Club">LIV</td></tr>
-<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Declan Rice</strong></td><td data-label="Club">ARS</td></tr>
-<tr class="current-roster-pos-mid"><td data-label="Pos">MID</td><td data-label="Player"><strong>Harry Wilson</strong></td><td data-label="Club">LEE</td></tr>
-<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>João Pedro Junqueira de Jesus</strong></td><td data-label="Club">CHE</td></tr>
-<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>Igor Thiago Nascimento Rodrigues</strong></td><td data-label="Club">BRE</td></tr>
-<tr class="current-roster-pos-fwd"><td data-label="Pos">FWD</td><td data-label="Player"><strong>Nick Woltemade</strong></td><td data-label="Club">NEW</td></tr>
-</tbody></table></div>
-</article>
-</section>
-</div>
-
-### Power Rankings History
-Power ratings reset to 1500 at the start of each season, so these rows compare the manager's power-ranking path within each year.
-
-| Season | Final Rank | Final Rating | Net | Peak | Peak Week | Low | Low Week | Avg Power Rank | Weeks #1 | Top 3 | Bottom 3 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2024-25 | 10 | 1393.1 | -106.9 | 1518.6 | 16 | 1393.1 | 38 | 7.00 | 1 | 2 | 17 |
-| 2025-26 | 6 | 1478.8 | -21.2 | 1538.9 | 33 | 1478.8 | 38 | 4.08 | 1 | 12 | 0 |
-| 2026-27 | 4 | 1514.6 | +14.6 | 1516.2 | 9 | 1464.0 | 5 | 6.55 | 0 | 1 | 4 |
-
-### Scoring Personality
-| PF/GW | Avg Weekly Rank | Score Stdev | Top 1 | Top 3 | Top 5 | Bottom 5 | Bottom 3 | Bottom 1 | Best Week | Worst Week |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 38.74 | 6.14 | 10.64 | 6.9% | 29.9% | 37.9% | 62.1% | 44.8% | 10.3% | 2026-27 9 (71) | 2024-25 3 (20) |
-
-### Streaks And Belt
-| Longest Win Streak | Win Week(s) | Longest Loss Streak | Loss Week(s) | Reigns | Belt Record | Belt Win % | Longest Defense Run | Weeks Holding |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 4 | 2026-27 6-9 | 8 | 2024-25 24-31 | 3 | 7-8 | 46.7% | 3 | 7 |
-
-### Head-To-Head By Opponent
-| Opponent | Record | H2H Pts | Games | PF/GW | PA/GW | Margin/GW |
-|---|---:|---:|---:|---:|---:|---:|
-| Ethan Ellsworth | 9-0-0 | 27 | 9 | 45.33 | 35.00 | +10.33 |
-| Julius Long | 7-0-3 | 21 | 10 | 43.20 | 40.00 | +3.20 |
-| Levi Morant | 6-0-4 | 18 | 10 | 40.80 | 37.50 | +3.30 |
-| Luke Lockwood | 4-1-5 | 13 | 10 | 34.70 | 35.20 | -0.50 |
-| Ryan Houseman | 4-0-6 | 12 | 10 | 39.80 | 43.50 | -3.70 |
-| Ryan Donlan | 2-1-7 | 7 | 10 | 36.30 | 43.60 | -7.30 |
-| Justin Miller | 2-0-7 | 6 | 9 | 39.44 | 47.44 | -8.00 |
-| Alexander Chaban | 2-0-8 | 6 | 10 | 33.40 | 47.50 | -14.10 |
-| Drake Byrd | 1-0-8 | 3 | 9 | 36.11 | 43.11 | -7.00 |
-
-### Signature Games
-| Moment | Week | Opponent | Score | Opp Score | Margin |
-|---|---:|---:|---:|---:|---:|
-| Highest score | 2026-27 9 | Ethan Ellsworth | 71 | 46 | +25 |
-| Lowest score | 2024-25 3 | Levi Morant | 20 | 38 | -18 |
-| Biggest win | 2025-26 17 | Julius Long | 57 | 20 | +37 |
-| Worst loss | 2024-25 7 | Julius Long | 21 | 73 | -52 |
-| Closest win | 2024-25 10 | Luke Lockwood | 26 | 25 | +1 |
-| Closest loss | 2024-25 8 | Drake Byrd | 30 | 31 | -1 |
-| Best score in a loss | 2025-26 24 | Ryan Houseman | 54 | 59 | -5 |
-| Lowest score in a win | 2024-25 10 | Luke Lockwood | 26 | 25 | +1 |
-
-</details>
-
-<details>
 <summary><h2>Alexander Chaban</h2></summary>
 
-Live career rank #8 with a 36-0-51 record through GW11 of 2026-27.
+Live career rank #8 with a 36-0-52 record through GW12 of 2026-27.
 
 ### Snapshot
 | Metric | Value |
 |---|---:|
 | Cumulative Rank | 8 |
-| Record | 36-0-51 |
+| Record | 36-0-52 |
 | H2H Points | 108 |
-| H2H Points/GW | 1.24 |
-| Points For | 3470 |
-| Points Against | 3708 |
-| PF/GW | 39.89 |
-| PA/GW | 42.62 |
-| Avg Weekly Rank | 5.79 |
+| H2H Points/GW | 1.23 |
+| Points For | 3499 |
+| Points Against | 3745 |
+| PF/GW | 39.76 |
+| PA/GW | 42.56 |
+| Avg Weekly Rank | 5.82 |
 
 ### Season Splits
 | Season | Rank | Record | H2H Pts | PF | PA | PF/GW | Top Scores | Bottom Scores |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 9 | 14-0-24 | 42 | 1494 | 1585 | 39.3 | 4 | 8 |
 | 2025-26 | 8 | 14-0-24 | 42 | 1485 | 1692 | 39.1 | 3 | 5 |
-| 2026-27 | 1 | 8-0-3 | 24 | 491 | 431 | 44.6 | 1 | 2 |
+| 2026-27 | 2 | 8-0-4 | 24 | 520 | 468 | 43.3 | 1 | 2 |
 
 ### All-Time Best XI
 The highest-scoring legal lineup built from points these players contributed while starting for this manager across all recorded seasons.
 
-<section class="manager-best-xi" data-manager-best-xi="Alexander Chaban" data-formation="3-4-3" data-total="1448">
+<section class="manager-best-xi" data-manager-best-xi="Alexander Chaban" data-formation="3-4-3" data-total="1450">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 3-4-3</span>
-<strong>1,448 contributed points</strong>
+<strong>1,450 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 3" aria-label="FWD">
@@ -3919,7 +3919,7 @@ The highest-scoring legal lineup built from points these players contributed whi
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Morgan Rogers</strong>
-<span class="manager-best-xi-points">226 pts</span>
+<span class="manager-best-xi-points">228 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -4054,12 +4054,12 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 8 | 1448.4 | -51.6 | 1500.8 | 2 | 1420.0 | 33 | 8.87 | 0 | 0 | 34 |
 | 2025-26 | 10 | 1395.0 | -105.0 | 1537.5 | 25 | 1395.0 | 38 | 6.37 | 3 | 6 | 13 |
-| 2026-27 | 1 | 1556.2 | +56.1 | 1556.2 | 11 | 1476.8 | 2 | 3.64 | 4 | 5 | 1 |
+| 2026-27 | 2 | 1542.6 | +42.6 | 1556.2 | 11 | 1476.8 | 2 | 3.50 | 4 | 6 | 1 |
 
 ### Scoring Personality
 | PF/GW | Avg Weekly Rank | Score Stdev | Top 1 | Top 3 | Top 5 | Bottom 5 | Bottom 3 | Bottom 1 | Best Week | Worst Week |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 39.89 | 5.79 | 12.03 | 9.2% | 28.7% | 48.3% | 51.7% | 34.5% | 17.2% | 2024-25 2 (69) | 2024-25 15 (17) |
+| 39.76 | 5.82 | 12.02 | 9.1% | 28.4% | 47.7% | 52.3% | 35.2% | 17.0% | 2024-25 2 (69) | 2024-25 15 (17) |
 
 ### Streaks And Belt
 | Longest Win Streak | Win Week(s) | Longest Loss Streak | Loss Week(s) | Reigns | Belt Record | Belt Win % | Longest Defense Run | Weeks Holding |
@@ -4075,7 +4075,7 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 | Ethan Ellsworth | 4-0-5 | 12 | 9 | 39.56 | 43.56 | -4.00 |
 | Ryan Donlan | 4-0-6 | 12 | 10 | 36.70 | 49.70 | -13.00 |
 | Julius Long | 3-0-6 | 9 | 9 | 40.44 | 40.44 | +0.00 |
-| Luke Lockwood | 3-0-6 | 9 | 9 | 38.22 | 43.56 | -5.33 |
+| Luke Lockwood | 3-0-7 | 9 | 10 | 37.30 | 42.90 | -5.60 |
 | Justin Miller | 2-0-8 | 6 | 10 | 39.70 | 46.40 | -6.70 |
 | Ryan Houseman | 2-0-7 | 6 | 9 | 36.78 | 49.56 | -12.78 |
 
@@ -4096,27 +4096,27 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 <details>
 <summary><h2>Julius Long</h2></summary>
 
-Live career rank #9 with a 34-2-51 record through GW11 of 2026-27.
+Live career rank #9 with a 34-2-52 record through GW12 of 2026-27.
 
 ### Snapshot
 | Metric | Value |
 |---|---:|
 | Cumulative Rank | 9 |
-| Record | 34-2-51 |
+| Record | 34-2-52 |
 | H2H Points | 104 |
-| H2H Points/GW | 1.20 |
-| Points For | 3416 |
-| Points Against | 3721 |
-| PF/GW | 39.26 |
+| H2H Points/GW | 1.18 |
+| Points For | 3453 |
+| Points Against | 3764 |
+| PF/GW | 39.24 |
 | PA/GW | 42.77 |
-| Avg Weekly Rank | 6.18 |
+| Avg Weekly Rank | 6.19 |
 
 ### Season Splits
 | Season | Rank | Record | H2H Pts | PF | PA | PF/GW | Top Scores | Bottom Scores |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 6 | 18-1-19 | 55 | 1533 | 1522 | 40.3 | 5 | 1 |
 | 2025-26 | 10 | 13-1-24 | 40 | 1453 | 1645 | 38.2 | 3 | 9 |
-| 2026-27 | 9 | 3-0-8 | 9 | 430 | 554 | 39.1 | 1 | 2 |
+| 2026-27 | 9 | 3-0-9 | 9 | 467 | 597 | 38.9 | 1 | 2 |
 
 ### All-Time Best XI
 The highest-scoring legal lineup built from points these players contributed while starting for this manager across all recorded seasons.
@@ -4283,12 +4283,12 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 6 | 1472.3 | -27.7 | 1554.6 | 7 | 1445.7 | 36 | 3.89 | 3 | 17 | 1 |
 | 2025-26 | 9 | 1419.0 | -81.0 | 1500.0 | 2 | 1412.8 | 34 | 8.63 | 0 | 0 | 34 |
-| 2026-27 | 9 | 1451.2 | -48.8 | 1488.0 | 1 | 1451.2 | 11 | 8.64 | 0 | 0 | 9 |
+| 2026-27 | 8 | 1441.2 | -58.8 | 1488.0 | 1 | 1441.2 | 12 | 8.58 | 0 | 0 | 10 |
 
 ### Scoring Personality
 | PF/GW | Avg Weekly Rank | Score Stdev | Top 1 | Top 3 | Top 5 | Bottom 5 | Bottom 3 | Bottom 1 | Best Week | Worst Week |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 39.26 | 6.18 | 12.04 | 10.3% | 20.7% | 39.1% | 60.9% | 40.2% | 13.8% | 2025-26 19 (75) | 2025-26 34 (18) |
+| 39.24 | 6.19 | 11.98 | 10.2% | 20.5% | 38.6% | 61.4% | 40.9% | 13.6% | 2025-26 19 (75) | 2025-26 34 (18) |
 
 ### Streaks And Belt
 | Longest Win Streak | Win Week(s) | Longest Loss Streak | Loss Week(s) | Reigns | Belt Record | Belt Win % | Longest Defense Run | Weeks Holding |
@@ -4305,7 +4305,7 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 | Levi Morant | 4-0-5 | 12 | 9 | 33.44 | 40.11 | -6.67 |
 | Dylan Reid | 3-0-7 | 9 | 10 | 40.00 | 43.20 | -3.20 |
 | Luke Lockwood | 2-1-7 | 7 | 10 | 31.30 | 43.70 | -12.40 |
-| Justin Miller | 2-0-7 | 6 | 9 | 41.22 | 53.56 | -12.33 |
+| Justin Miller | 2-0-8 | 6 | 10 | 40.80 | 52.50 | -11.70 |
 | Ryan Donlan | 1-0-8 | 3 | 9 | 37.44 | 44.00 | -6.56 |
 
 ### Signature Games
@@ -4325,35 +4325,35 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 <details>
 <summary><h2>Ethan Ellsworth</h2></summary>
 
-Live career rank #10 with a 31-2-54 record through GW11 of 2026-27.
+Live career rank #10 with a 31-2-55 record through GW12 of 2026-27.
 
 ### Snapshot
 | Metric | Value |
 |---|---:|
 | Cumulative Rank | 10 |
-| Record | 31-2-54 |
+| Record | 31-2-55 |
 | H2H Points | 95 |
-| H2H Points/GW | 1.09 |
-| Points For | 3403 |
-| Points Against | 3686 |
-| PF/GW | 39.11 |
-| PA/GW | 42.37 |
-| Avg Weekly Rank | 5.84 |
+| H2H Points/GW | 1.08 |
+| Points For | 3460 |
+| Points Against | 3749 |
+| PF/GW | 39.32 |
+| PA/GW | 42.60 |
+| Avg Weekly Rank | 5.80 |
 
 ### Season Splits
 | Season | Rank | Record | H2H Pts | PF | PA | PF/GW | Top Scores | Bottom Scores |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 8 | 15-0-23 | 45 | 1450 | 1570 | 38.2 | 3 | 7 |
 | 2025-26 | 9 | 13-2-23 | 41 | 1506 | 1566 | 39.6 | 3 | 3 |
-| 2026-27 | 8 | 3-0-8 | 9 | 447 | 550 | 40.6 | 2 | 1 |
+| 2026-27 | 8 | 3-0-9 | 9 | 504 | 613 | 42.0 | 2 | 1 |
 
 ### All-Time Best XI
 The highest-scoring legal lineup built from points these players contributed while starting for this manager across all recorded seasons.
 
-<section class="manager-best-xi" data-manager-best-xi="Ethan Ellsworth" data-formation="4-5-1" data-total="1480">
+<section class="manager-best-xi" data-manager-best-xi="Ethan Ellsworth" data-formation="4-5-1" data-total="1494">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 4-5-1</span>
-<strong>1,480 contributed points</strong>
+<strong>1,494 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 1" aria-label="FWD">
@@ -4398,18 +4398,18 @@ The highest-scoring legal lineup built from points these players contributed whi
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
+<strong>Andrew Robertson</strong>
+<span class="manager-best-xi-points">112 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
 <strong>Jurriën Timber</strong>
 <span class="manager-best-xi-points">110 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Milos Kerkez</strong>
-<span class="manager-best-xi-points">105 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Andrew Robertson</strong>
-<span class="manager-best-xi-points">101 pts</span>
+<span class="manager-best-xi-points">108 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
@@ -4512,12 +4512,12 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2024-25 | 9 | 1441.3 | -58.6 | 1505.3 | 19 | 1421.2 | 35 | 7.39 | 0 | 0 | 19 |
 | 2025-26 | 8 | 1437.2 | -62.8 | 1534.4 | 3 | 1396.4 | 32 | 8.18 | 0 | 4 | 29 |
-| 2026-27 | 8 | 1451.5 | -48.5 | 1500.8 | 2 | 1436.5 | 10 | 8.00 | 0 | 0 | 8 |
+| 2026-27 | 9 | 1440.5 | -59.5 | 1500.8 | 2 | 1436.5 | 10 | 8.08 | 0 | 0 | 9 |
 
 ### Scoring Personality
 | PF/GW | Avg Weekly Rank | Score Stdev | Top 1 | Top 3 | Top 5 | Bottom 5 | Bottom 3 | Bottom 1 | Best Week | Worst Week |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 39.11 | 5.84 | 10.39 | 9.2% | 25.3% | 48.3% | 51.7% | 34.5% | 12.6% | 2024-25 26 (76) | 2024-25 29 (13) |
+| 39.32 | 5.80 | 10.51 | 9.1% | 26.1% | 48.9% | 51.1% | 34.1% | 12.5% | 2024-25 26 (76) | 2024-25 29 (13) |
 
 ### Streaks And Belt
 | Longest Win Streak | Win Week(s) | Longest Loss Streak | Loss Week(s) | Reigns | Belt Record | Belt Win % | Longest Defense Run | Weeks Holding |
@@ -4531,7 +4531,7 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 | Julius Long | 5-1-5 | 16 | 11 | 38.18 | 46.27 | -8.09 |
 | Alexander Chaban | 5-0-4 | 15 | 9 | 43.56 | 39.56 | +4.00 |
 | Luke Lockwood | 4-1-5 | 13 | 10 | 38.80 | 41.30 | -2.50 |
-| Ryan Donlan | 3-0-7 | 9 | 10 | 36.30 | 39.50 | -3.20 |
+| Ryan Donlan | 3-0-8 | 9 | 11 | 38.18 | 41.64 | -3.45 |
 | Justin Miller | 3-0-6 | 9 | 9 | 40.56 | 45.00 | -4.44 |
 | Drake Byrd | 3-0-8 | 9 | 11 | 35.18 | 44.18 | -9.00 |
 | Ryan Houseman | 2-0-7 | 6 | 9 | 39.78 | 43.22 | -3.44 |
@@ -4546,7 +4546,7 @@ Power ratings reset to 1500 at the start of each season, so these rows compare t
 | Worst loss | 2024-25 29 | Drake Byrd | 13 | 69 | -56 |
 | Closest win | 2024-25 28 | Julius Long | 34 | 33 | +1 |
 | Closest loss | 2024-25 2 | Drake Byrd | 39 | 40 | -1 |
-| Best score in a loss | 2025-26 16 | Alexander Chaban | 52 | 57 | -5 |
+| Best score in a loss | 2026-27 12 | Ryan Donlan | 57 | 63 | -6 |
 | Lowest score in a win | 2025-26 34 | Alexander Chaban | 30 | 18 | +12 |
 
 </details>
