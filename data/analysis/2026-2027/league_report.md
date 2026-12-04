@@ -1,14 +1,14 @@
 # BMS FPL Draft 26/27 League
 
-Official FPL Draft data last refreshed November 30, 2026 at 09:21 AM Eastern Standard Time.
+Official FPL Draft data last refreshed December 03, 2026 at 07:04 PM Eastern Standard Time.
 
 This page uses the same season-analysis layout as 2025–26 and 2024–25. Statistics update from completed official gameweeks.
 
 ## Best Quick Hits
 
-- 12 gameweeks are complete.
-- Top GW12 score: Ryan Donlan with 63 points.
-- The current lineal belt holder is Ryan Houseman.
+- 13 gameweeks are complete.
+- Top GW13 score: Ryan Donlan with 63 points.
+- The current lineal belt holder is Luke Lockwood.
 
 <details open>
 <summary><h2>Standings</h2></summary>
@@ -24,23 +24,23 @@ Record, H2H points, points for/against, weekly average, and top/bottom score cou
 
 | Rank | Team | Record | H2H Pts | PF | PA | Avg | Top Scores | Bottom Scores |
 |---|---|---|---|---|---|---|---|---|
-| 1 | `Bruno’s Balebas` | 8-0-4 | 24 | 537 | 518 | 44.8 | 1 | 0 |
-| 2 | `ChabosSpurs@Law` | 8-0-4 | 24 | 520 | 468 | 43.3 | 1 | 2 |
-| 3 | `Szoboszlickin good` | 8-0-4 | 24 | 508 | 445 | 42.3 | 1 | 2 |
-| 4 | `Sue-nited FC**` | 7-0-5 | 21 | 531 | 525 | 44.2 | 1 | 0 |
-| 5 | `Joao Bonito` | 7-0-5 | 21 | 528 | 480 | 44.0 | 2 | 1 |
-| 6 | `Into the WOODwork*` | 7-0-5 | 21 | 523 | 453 | 43.6 | 2 | 1 |
-| 7 | `***NoHaalandNoParty` | 6-0-6 | 18 | 563 | 491 | 46.9 | 4 | 2 |
-| 8 | `Thanksgiving Cherki` | 3-0-9 | 9 | 504 | 613 | 42.0 | 2 | 1 |
-| 9 | `Amorim de mi vida` | 3-0-9 | 9 | 467 | 597 | 38.9 | 1 | 2 |
-| 10 | `*Saka It To Me Baby` | 3-0-9 | 9 | 454 | 545 | 37.8 | 0 | 1 |
+| 1 | `ChabosSpurs@Law` | 9-0-4 | 27 | 546 | 488 | 42.0 | 1 | 2 |
+| 2 | `Into the WOODwork*` | 8-0-5 | 24 | 573 | 492 | 44.1 | 2 | 1 |
+| 3 | `Bruno’s Balebas` | 8-0-5 | 24 | 568 | 554 | 43.7 | 1 | 0 |
+| 4 | `Szoboszlickin good` | 8-0-5 | 24 | 547 | 495 | 42.1 | 1 | 2 |
+| 5 | `***NoHaalandNoParty` | 7-0-6 | 21 | 626 | 538 | 48.2 | 5 | 2 |
+| 6 | `Sue-nited FC**` | 7-0-6 | 21 | 565 | 565 | 43.5 | 1 | 0 |
+| 7 | `Joao Bonito` | 7-0-6 | 21 | 548 | 506 | 42.2 | 2 | 2 |
+| 8 | `Thanksgiving Cherki` | 4-0-9 | 12 | 544 | 647 | 41.8 | 2 | 1 |
+| 9 | `Amorim de mi vida` | 4-0-9 | 12 | 503 | 628 | 38.7 | 1 | 2 |
+| 10 | `*Saka It To Me Baby` | 3-0-10 | 9 | 501 | 608 | 38.5 | 0 | 1 |
 
 </details>
 
 <details>
 <summary><h2>Global Rankings</h2></summary>
 
-**Verified against official FPL:** All ten team totals and the league total match official FPL.
+**Verified against official FPL:** All ten team totals and the league total match official FPL through GW12. The latest completed gameweek is GW13; DraftFPL.live has not published that ranking snapshot yet.
 
 Ranking snapshot through GW12. League rank compares total points-for with other 10-team official FPL Draft leagues. Individual rank compares each manager with all teams in those leagues, using points-for only.
 
@@ -818,20 +818,20 @@ Reigns, defenses, fight records, and the weekly belt path follow the same rules 
 
 </details>
 
-Current holder: Ryan Houseman.
+Current holder: Luke Lockwood.
 
 ### Holder Summary
 
 | Team | Manager | Number of Reigns | Longest Defense Run | Current Holder |
 |---|---|---|---|---|
-| `Szoboszlickin good` | Ryan Houseman | 1 | 2 | Yes |
+| `Into the WOODwork*` | Luke Lockwood | 1 | 0 | Yes |
 | `***NoHaalandNoParty` | Ryan Donlan | 1 | 5 |  |
 | `Joao Bonito` | Dylan Reid | 1 | 3 |  |
+| `Szoboszlickin good` | Ryan Houseman | 1 | 2 |  |
 | `*Saka It To Me Baby` | Levi Morant | 0 | 0 |  |
 | `Amorim de mi vida` | Julius Long | 0 | 0 |  |
 | `Bruno’s Balebas` | Drake Byrd | 0 | 0 |  |
 | `ChabosSpurs@Law` | Alexander Chaban | 0 | 0 |  |
-| `Into the WOODwork*` | Luke Lockwood | 0 | 0 |  |
 | `Sue-nited FC**` | Justin Miller | 0 | 0 |  |
 | `Thanksgiving Cherki` | Ethan Ellsworth | 0 | 0 |  |
 
@@ -839,16 +839,16 @@ Current holder: Ryan Houseman.
 
 | Team | Manager | Belt Fight Record | Avg Score in Belt Fights | Diff vs Non-Belt Avg |
 |---|---|---|---|---|
-| `***NoHaalandNoParty` | Ryan Donlan | 5-1 | 57.0 | +20.2 |
-| `Amorim de mi vida` | Julius Long | 0-1 | 55.0 | +17.5 |
-| `Joao Bonito` | Dylan Reid | 4-1 | 54.0 | +17.1 |
-| `Szoboszlickin good` | Ryan Houseman | 3-0 | 47.7 | +7.1 |
-| `Sue-nited FC**` | Justin Miller | 0-2 | 46.5 | +2.7 |
-| `Bruno’s Balebas` | Drake Byrd | 0-2 | 45.5 | +0.9 |
-| `*Saka It To Me Baby` | Levi Morant | 0-2 | 42.5 | +5.6 |
-| `Thanksgiving Cherki` | Ethan Ellsworth | 0-2 | 35.0 | -8.4 |
-| `ChabosSpurs@Law` | Alexander Chaban | 0-1 | 23.0 | -22.2 |
-| `Into the WOODwork*` | Luke Lockwood | 0-0 | — | — |
+| `***NoHaalandNoParty` | Ryan Donlan | 5-1 | 57.0 | +16.4 |
+| `Amorim de mi vida` | Julius Long | 0-1 | 55.0 | +17.7 |
+| `Joao Bonito` | Dylan Reid | 4-1 | 54.0 | +19.2 |
+| `Into the WOODwork*` | Luke Lockwood | 1-0 | 50.0 | +6.4 |
+| `Sue-nited FC**` | Justin Miller | 0-2 | 46.5 | +3.6 |
+| `Bruno’s Balebas` | Drake Byrd | 0-2 | 45.5 | +2.1 |
+| `Szoboszlickin good` | Ryan Houseman | 3-1 | 45.5 | +4.9 |
+| `*Saka It To Me Baby` | Levi Morant | 0-2 | 42.5 | +4.7 |
+| `Thanksgiving Cherki` | Ethan Ellsworth | 0-2 | 35.0 | -8.1 |
+| `ChabosSpurs@Law` | Alexander Chaban | 0-1 | 23.0 | -20.6 |
 
 ### Week-By-Week Belt Path
 
@@ -866,7 +866,8 @@ Current holder: Ryan Houseman.
 | 10 | Dylan Reid | Ryan Houseman | 32-37 | Ryan Houseman |
 | 11 | Ryan Houseman | Levi Morant | 50-42 | Ryan Houseman |
 | 12 | Ryan Houseman | Drake Byrd | 56-52 | Ryan Houseman |
-| 13 | Ryan Houseman | Luke Lockwood | — | Pending |
+| 13 | Ryan Houseman | Luke Lockwood | 39-50 | Luke Lockwood |
+| 14 | Luke Lockwood | Dylan Reid | — | Pending |
 
 </details>
 
@@ -1103,7 +1104,7 @@ Each manager's complete 15-player roster, grouped by position.
 <details>
 <summary><h2>Winning And Losing Streaks</h2></summary>
 
-Calculated through GW12.
+Calculated through GW13.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1118,19 +1119,19 @@ This section uses the same definitions and calculations as the prior season page
 | `***NoHaalandNoParty` | 5 | 1-5 | 6 | 6-11 |
 | `Sue-nited FC**` | 4 | 3-6 | 2 | 1-2 |
 | `Joao Bonito` | 4 | 6-9 | 3 | 3-5 |
-| `Bruno’s Balebas` | 3 | 1-3, 9-11 | 1 | 4, 6, 8, 12 |
+| `Bruno’s Balebas` | 3 | 1-3, 9-11 | 2 | 12-13 |
 | `Szoboszlickin good` | 3 | 10-12 | 2 | 5-6 |
 | `Into the WOODwork*` | 3 | 8-10 | 3 | 2-4 |
-| `Amorim de mi vida` | 1 | 4, 6, 9 | 3 | 1-3, 10-12 |
-| `*Saka It To Me Baby` | 1 | 1, 3, 7 | 5 | 8-12 |
-| `Thanksgiving Cherki` | 1 | 2, 5, 11 | 5 | 6-10 |
+| `Amorim de mi vida` | 1 | 4, 6, 9, 13 | 3 | 1-3, 10-12 |
+| `Thanksgiving Cherki` | 1 | 2, 5, 11, 13 | 5 | 6-10 |
+| `*Saka It To Me Baby` | 1 | 1, 3, 7 | 6 | 8-13 |
 
 </details>
 
 <details>
 <summary><h2>Score Bands</h2></summary>
 
-Calculated through GW12.
+Calculated through GW13.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1141,23 +1142,23 @@ Cutoff ties are included in the higher band. A score can never count in both Top
 
 | Team | Top 1 | Top 3 | Top 5 | Bottom 5 | Bottom 3 | Bottom 1 |
 |---|---|---|---|---|---|---|
-| `***NoHaalandNoParty` | 33% | 42% | 58% | 42% | 33% | 17% |
-| `Joao Bonito` | 17% | 50% | 50% | 50% | 42% | 8% |
-| `Thanksgiving Cherki` | 17% | 42% | 58% | 42% | 17% | 8% |
-| `Into the WOODwork*` | 17% | 33% | 42% | 58% | 50% | 8% |
-| `Bruno’s Balebas` | 8% | 33% | 75% | 25% | 25% | 0% |
-| `ChabosSpurs@Law` | 8% | 33% | 67% | 33% | 33% | 17% |
-| `Sue-nited FC**` | 8% | 25% | 67% | 33% | 17% | 0% |
-| `Szoboszlickin good` | 8% | 25% | 42% | 58% | 17% | 17% |
-| `Amorim de mi vida` | 8% | 25% | 25% | 75% | 50% | 17% |
-| `*Saka It To Me Baby` | 0% | 8% | 33% | 67% | 25% | 8% |
+| `***NoHaalandNoParty` | 38% | 46% | 62% | 38% | 31% | 15% |
+| `Joao Bonito` | 15% | 46% | 46% | 54% | 46% | 15% |
+| `Thanksgiving Cherki` | 15% | 38% | 62% | 38% | 15% | 8% |
+| `Into the WOODwork*` | 15% | 38% | 46% | 54% | 46% | 8% |
+| `Bruno’s Balebas` | 8% | 31% | 69% | 31% | 31% | 0% |
+| `ChabosSpurs@Law` | 8% | 31% | 62% | 38% | 38% | 15% |
+| `Sue-nited FC**` | 8% | 23% | 62% | 38% | 15% | 0% |
+| `Szoboszlickin good` | 8% | 23% | 46% | 54% | 15% | 15% |
+| `Amorim de mi vida` | 8% | 23% | 23% | 77% | 46% | 15% |
+| `*Saka It To Me Baby` | 0% | 15% | 38% | 62% | 23% | 8% |
 
 </details>
 
 <details>
 <summary><h2>True Table / All-Play xPts</h2></summary>
 
-Calculated through GW12.
+Calculated through GW13.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1168,23 +1169,23 @@ This section uses the same definitions and calculations as the prior season page
 
 | True Rank | Team | xPts | Real H2H Pts | PF | Avg Weekly Rank |
 |---|---|---|---|---|---|
-| 1 | `Bruno’s Balebas` | 20.3 | 24 | 537 | 4.75 |
-| 2 | `Sue-nited FC**` | 20.1 | 21 | 531 | 4.92 |
-| 3 | `Thanksgiving Cherki` | 19.8 | 9 | 504 | 4.83 |
-| 4 | `***NoHaalandNoParty` | 19.0 | 18 | 563 | 5.08 |
-| 5 | `Joao Bonito` | 18.9 | 21 | 528 | 5.17 |
-| 6 | `ChabosSpurs@Law` | 18.6 | 24 | 520 | 5.25 |
-| 7 | `Szoboszlickin good` | 17.2 | 24 | 508 | 5.58 |
-| 8 | `Into the WOODwork*` | 16.4 | 21 | 523 | 5.67 |
-| 9 | `*Saka It To Me Baby` | 14.6 | 9 | 454 | 6.25 |
-| 10 | `Amorim de mi vida` | 13.8 | 9 | 467 | 6.50 |
+| 1 | `***NoHaalandNoParty` | 22.0 | 21 | 626 | 4.77 |
+| 2 | `Thanksgiving Cherki` | 21.8 | 12 | 544 | 4.77 |
+| 3 | `Sue-nited FC**` | 21.1 | 21 | 565 | 5.08 |
+| 4 | `Bruno’s Balebas` | 21.0 | 24 | 568 | 5.00 |
+| 5 | `Into the WOODwork*` | 19.1 | 24 | 573 | 5.38 |
+| 6 | `Joao Bonito` | 18.9 | 21 | 548 | 5.54 |
+| 7 | `Szoboszlickin good` | 18.9 | 24 | 547 | 5.54 |
+| 8 | `ChabosSpurs@Law` | 18.9 | 27 | 546 | 5.54 |
+| 9 | `*Saka It To Me Baby` | 16.9 | 9 | 501 | 6.00 |
+| 10 | `Amorim de mi vida` | 15.1 | 12 | 503 | 6.46 |
 
 </details>
 
 <details>
 <summary><h2>Schedule Luck</h2></summary>
 
-Calculated through GW12.
+Calculated through GW13.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1195,23 +1196,23 @@ This section uses the same definitions and calculations as the prior season page
 
 | Team | Actual H2H Pts | xPts | Luck | PA |
 |---|---|---|---|---|
-| `Szoboszlickin good` | 24 | 17.2 | +6.8 | 445 |
-| `ChabosSpurs@Law` | 24 | 18.6 | +5.4 | 468 |
-| `Into the WOODwork*` | 21 | 16.4 | +4.6 | 453 |
-| `Bruno’s Balebas` | 24 | 20.3 | +3.7 | 518 |
-| `Joao Bonito` | 21 | 18.9 | +2.1 | 480 |
-| `Sue-nited FC**` | 21 | 20.1 | +0.9 | 525 |
-| `***NoHaalandNoParty` | 18 | 19.0 | -1.0 | 491 |
-| `Amorim de mi vida` | 9 | 13.8 | -4.8 | 597 |
-| `*Saka It To Me Baby` | 9 | 14.6 | -5.6 | 545 |
-| `Thanksgiving Cherki` | 9 | 19.8 | -10.8 | 613 |
+| `ChabosSpurs@Law` | 27 | 18.9 | +8.1 | 488 |
+| `Szoboszlickin good` | 24 | 18.9 | +5.1 | 495 |
+| `Into the WOODwork*` | 24 | 19.1 | +4.9 | 492 |
+| `Bruno’s Balebas` | 24 | 21.0 | +3.0 | 554 |
+| `Joao Bonito` | 21 | 18.9 | +2.1 | 506 |
+| `Sue-nited FC**` | 21 | 21.1 | -0.1 | 565 |
+| `***NoHaalandNoParty` | 21 | 22.0 | -1.0 | 538 |
+| `Amorim de mi vida` | 12 | 15.1 | -3.1 | 628 |
+| `*Saka It To Me Baby` | 9 | 16.9 | -7.9 | 608 |
+| `Thanksgiving Cherki` | 12 | 21.8 | -9.8 | 647 |
 
 </details>
 
 <details>
 <summary><h2>Bad Beats And Soft Wins</h2></summary>
 
-Calculated through GW12.
+Calculated through GW13.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1223,15 +1224,15 @@ Bad beats are losses from the tie-aware top half; soft wins are wins from the bo
 | Team | Bad Beats | Soft Wins | Timing Balance |
 |---|---|---|---|
 | `Thanksgiving Cherki` | 4 | 0 | -4 |
-| `*Saka It To Me Baby` | 2 | 1 | -1 |
+| `*Saka It To Me Baby` | 3 | 1 | -2 |
 | `Bruno’s Balebas` | 2 | 1 | -1 |
 | `Sue-nited FC**` | 2 | 1 | -1 |
 | `***NoHaalandNoParty` | 1 | 0 | -1 |
-| `Amorim de mi vida` | 1 | 1 | 0 |
-| `ChabosSpurs@Law` | 1 | 1 | 0 |
+| `Amorim de mi vida` | 1 | 2 | 1 |
+| `ChabosSpurs@Law` | 1 | 2 | 1 |
 | `Into the WOODwork*` | 1 | 3 | 2 |
+| `Szoboszlickin good` | 1 | 3 | 2 |
 | `Joao Bonito` | 0 | 1 | 1 |
-| `Szoboszlickin good` | 0 | 3 | 3 |
 
 ### Manager Timing Details
 
@@ -1263,13 +1264,17 @@ Bad beats are losses from the tie-aware top half; soft wins are wins from the bo
 | 12 | Ryan Houseman | 56 | Drake Byrd | 52 | 40.5 | Bad Beat |
 | 12 | Luke Lockwood | 37 | Alexander Chaban | 29 | 40.5 | Soft Win |
 | 12 | Dylan Reid | 38 | Levi Morant | 26 | 40.5 | Soft Win |
+| 13 | Ryan Donlan | 63 | Levi Morant | 47 | 37.5 | Bad Beat |
+| 13 | Alexander Chaban | 26 | Dylan Reid | 20 | 37.5 | Soft Win |
+| 13 | Luke Lockwood | 50 | Ryan Houseman | 39 | 37.5 | Bad Beat |
+| 13 | Julius Long | 36 | Drake Byrd | 31 | 37.5 | Soft Win |
 
 </details>
 
 <details>
 <summary><h2>Weekly Scoring And Boom/Bust</h2></summary>
 
-Calculated through GW12.
+Calculated through GW13.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1280,16 +1285,16 @@ Average, median, standard deviation, best/worst scores, and weekly extremes matc
 
 | Team | Avg | Median | Stdev | Best | Worst | Top Scores | Bottom Scores |
 |---|---|---|---|---|---|---|---|
-| `***NoHaalandNoParty` | 46.9 | 39.0 | 18.9 | 83 | 25 | 4 | 2 |
-| `Bruno’s Balebas` | 44.8 | 42.0 | 14.2 | 82 | 26 | 1 | 0 |
-| `Into the WOODwork*` | 43.6 | 38.5 | 13.8 | 75 | 27 | 2 | 1 |
-| `Amorim de mi vida` | 38.9 | 36.5 | 13.3 | 65 | 24 | 1 | 2 |
-| `Joao Bonito` | 44.0 | 41.5 | 13.1 | 71 | 28 | 2 | 1 |
-| `Szoboszlickin good` | 42.3 | 38.5 | 12.4 | 68 | 24 | 1 | 2 |
-| `ChabosSpurs@Law` | 43.3 | 44.0 | 12.0 | 62 | 23 | 1 | 2 |
-| `Thanksgiving Cherki` | 42.0 | 44.5 | 10.2 | 57 | 24 | 2 | 1 |
-| `Sue-nited FC**` | 44.2 | 42.5 | 9.3 | 57 | 25 | 1 | 0 |
-| `*Saka It To Me Baby` | 37.8 | 37.0 | 5.7 | 48 | 26 | 0 | 1 |
+| `***NoHaalandNoParty` | 48.2 | 42.0 | 18.6 | 83 | 25 | 5 | 2 |
+| `Bruno’s Balebas` | 43.7 | 40.0 | 14.1 | 82 | 26 | 1 | 0 |
+| `Joao Bonito` | 42.2 | 38.0 | 14.1 | 71 | 20 | 2 | 2 |
+| `Into the WOODwork*` | 44.1 | 40.0 | 13.4 | 75 | 27 | 2 | 1 |
+| `Amorim de mi vida` | 38.7 | 36.0 | 12.8 | 65 | 24 | 1 | 2 |
+| `ChabosSpurs@Law` | 42.0 | 44.0 | 12.4 | 62 | 23 | 1 | 2 |
+| `Szoboszlickin good` | 42.1 | 39.0 | 12.0 | 68 | 24 | 1 | 2 |
+| `Thanksgiving Cherki` | 41.8 | 43.0 | 9.8 | 57 | 24 | 2 | 1 |
+| `Sue-nited FC**` | 43.5 | 42.0 | 9.3 | 57 | 25 | 1 | 0 |
+| `*Saka It To Me Baby` | 38.5 | 37.0 | 6.0 | 48 | 26 | 0 | 1 |
 
 ### Biggest Single-Week Scores
 
@@ -1304,6 +1309,7 @@ Average, median, standard deviation, best/worst scores, and weekly extremes matc
 | 6 | `Amorim de mi vida` | 65 | 2 | 0 |
 | 8 | `Joao Bonito` | 64 | 3 | 0 |
 | 12 | `***NoHaalandNoParty` | 63 | 1 | 0 |
+| 13 | `***NoHaalandNoParty` | 63 | 1 | 0 |
 | 4 | `ChabosSpurs@Law` | 62 | 1 | 0 |
 | 6 | `Into the WOODwork*` | 60 | 1 | 1 |
 | 4 | `Amorim de mi vida` | 59 | 2 | 0 |
@@ -1314,14 +1320,13 @@ Average, median, standard deviation, best/worst scores, and weekly extremes matc
 | 5 | `Thanksgiving Cherki` | 57 | 1 | 1 |
 | 8 | `Sue-nited FC**` | 57 | 1 | 0 |
 | 12 | `Thanksgiving Cherki` | 57 | 2 | 0 |
-| 12 | `Szoboszlickin good` | 56 | 1 | 0 |
 
 </details>
 
 <details>
 <summary><h2>Lineup Efficiency</h2></summary>
 
-Official lineup decisions through GW12, compared with each squad's highest-scoring legal XI.
+Official lineup decisions through GW13, compared with each squad's highest-scoring legal XI.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1339,16 +1344,16 @@ Official lineup decisions through GW12, compared with each squad's highest-scori
 
 | Rank | Team | Actual | Optimal | Missed | Efficiency | Perfect GWs | Recoverable Results | Worst Miss |
 |---|---|---|---|---|---|---|---|---|
-| 1 | `***NoHaalandNoParty` | 563 | 583 | 20 | 96.6% | 6/12 | 1 | GW4 (+6) |
-| 2 | `ChabosSpurs@Law` | 520 | 550 | 30 | 94.5% | 5/12 | 0 | GW9 (+9) |
-| 3 | `Amorim de mi vida` | 467 | 496 | 29 | 94.2% | 7/12 | 1 | GW11 (+9) |
-| 4 | `Szoboszlickin good` | 508 | 539 | 31 | 94.2% | 3/12 | 1 | GW10 (+13) |
-| 5 | `Thanksgiving Cherki` | 504 | 541 | 37 | 93.2% | 1/12 | 1 | GW8 (+10) |
-| 6 | `Joao Bonito` | 528 | 573 | 45 | 92.1% | 5/12 | 2 | GW10 (+12) |
-| 7 | `Sue-nited FC**` | 531 | 578 | 47 | 91.9% | 1/12 | 1 | GW7 (+9) |
-| 8 | `Bruno’s Balebas` | 537 | 589 | 52 | 91.2% | 4/12 | 0 | GW3 (+15) |
-| 9 | `*Saka It To Me Baby` | 454 | 509 | 55 | 89.2% | 1/12 | 5 | GW12 (+14) |
-| 10 | `Into the WOODwork*` | 523 | 614 | 91 | 85.2% | 0/12 | 1 | GW6 (+15) |
+| 1 | `***NoHaalandNoParty` | 626 | 648 | 22 | 96.6% | 6/13 | 1 | GW4 (+6) |
+| 2 | `ChabosSpurs@Law` | 546 | 576 | 30 | 94.8% | 6/13 | 0 | GW9 (+9) |
+| 3 | `Amorim de mi vida` | 503 | 536 | 33 | 93.8% | 7/13 | 1 | GW11 (+9) |
+| 4 | `Szoboszlickin good` | 547 | 587 | 40 | 93.2% | 3/13 | 1 | GW10 (+13) |
+| 5 | `Thanksgiving Cherki` | 544 | 588 | 44 | 92.5% | 1/13 | 1 | GW8 (+10) |
+| 6 | `Joao Bonito` | 548 | 593 | 45 | 92.4% | 6/13 | 2 | GW10 (+12) |
+| 7 | `Bruno’s Balebas` | 568 | 621 | 53 | 91.5% | 4/13 | 0 | GW3 (+15) |
+| 8 | `Sue-nited FC**` | 565 | 619 | 54 | 91.3% | 1/13 | 2 | GW7 (+9) |
+| 9 | `*Saka It To Me Baby` | 501 | 557 | 56 | 89.9% | 1/13 | 5 | GW12 (+14) |
+| 10 | `Into the WOODwork*` | 573 | 668 | 95 | 85.8% | 0/13 | 1 | GW6 (+15) |
 
 ### Result-Changing Decisions
 
@@ -1367,11 +1372,12 @@ Official lineup decisions through GW12, compared with each squad's highest-scori
 | 11 | `*Saka It To Me Baby` | 42 | 52 | Ryan Houseman | 50 | L→W vs Ryan Houseman | In: A.Becker (7), Havertz (5); Out: Horníček (1), Marmoush (1) |
 | 11 | `Amorim de mi vida` | 40 | 49 | Dylan Reid | 45 | L→W vs Dylan Reid | In: Emegha (8), Walton (3); Out: Gyökeres (0), Donnarumma (2) |
 | 12 | `*Saka It To Me Baby` | 26 | 40 | Dylan Reid | 38 | L→W vs Dylan Reid | In: Horníček (11), Bassey (3), Murillo (3); Out: Boscagli (0), Thomas-Asante (1), Rushworth (2) |
+| 13 | `Sue-nited FC**` | 34 | 41 | Ethan Ellsworth | 40 | L→W vs Ethan Ellsworth | In: Barcola (7), Iwobi (2); Out: Alysson (1), Tavernier (1) |
 
 ### Weekly Detail By Manager
 
 <details class="position-group">
-<summary>Ryan Donlan — ***NoHaalandNoParty — 20 recoverable points missed</summary>
+<summary>Ryan Donlan — ***NoHaalandNoParty — 22 recoverable points missed</summary>
 
 | GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
 |---|---|---|---|---|---|---|---|
@@ -1381,6 +1387,7 @@ Official lineup decisions through GW12, compared with each squad's highest-scori
 | 8 | 25 | 27 | 2 | 92.6% | Calvert-Lewin (2) | In: Calvert-Lewin (2); Out: Groß (0) | No change |
 | 10 | 30 | 31 | 1 | 96.8% | Kelleher (2) | In: Fernandez-Pardo (1); Out: Gvardiol (0) | No change |
 | 11 | 34 | 38 | 4 | 89.5% | Martinez (1) | In: Lindelöf (0); Out: Tarkowski (-4) | L→W vs Alexander Chaban |
+| 13 | 63 | 65 | 2 | 96.9% | Scott (3) | In: Scott (3), Saliba (3); Out: Araujo (2), Calvert-Lewin (2) | No change |
 
 </details>
 
@@ -1400,7 +1407,7 @@ Official lineup decisions through GW12, compared with each squad's highest-scori
 </details>
 
 <details class="position-group">
-<summary>Julius Long — Amorim de mi vida — 29 recoverable points missed</summary>
+<summary>Julius Long — Amorim de mi vida — 33 recoverable points missed</summary>
 
 | GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
 |---|---|---|---|---|---|---|---|
@@ -1409,11 +1416,12 @@ Official lineup decisions through GW12, compared with each squad's highest-scori
 | 9 | 40 | 43 | 3 | 93.0% | Mendy (3) | In: Mendy (3), Donnarumma (2); Out: Walton (1), Welbeck (1) | No change |
 | 10 | 24 | 31 | 7 | 77.4% | Castagne (7) | In: Castagne (7), Walton (2); Out: Donnarumma (1), Emersonn (1) | No change |
 | 11 | 40 | 49 | 9 | 81.6% | Emegha (8) | In: Emegha (8), Walton (3); Out: Gyökeres (0), Donnarumma (2) | L→W vs Dylan Reid |
+| 13 | 36 | 40 | 4 | 90.0% | Donnarumma (6) | In: Donnarumma (6), Gyökeres (2); Out: Cunha (1), Walton (3) | No change |
 
 </details>
 
 <details class="position-group">
-<summary>Ryan Houseman — Szoboszlickin good — 31 recoverable points missed</summary>
+<summary>Ryan Houseman — Szoboszlickin good — 40 recoverable points missed</summary>
 
 | GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
 |---|---|---|---|---|---|---|---|
@@ -1426,11 +1434,12 @@ Official lineup decisions through GW12, compared with each squad's highest-scori
 | 10 | 37 | 50 | 13 | 74.0% | Trafford (10) | In: Trafford (10), Ajayi (6); Out: Igor Jesus (0), Pickford (3) | No change |
 | 11 | 50 | 51 | 1 | 98.0% | Trafford (2) | In: Trafford (2); Out: Pickford (1) | No change |
 | 12 | 56 | 60 | 4 | 93.3% | Igor Jesus (6) | In: Igor Jesus (6); Out: Gomez (2) | No change |
+| 13 | 39 | 48 | 9 | 81.2% | White (8) | In: White (8), Lewis-Potter (2); Out: Strand Larsen (0), Mykolenko (1) | No change |
 
 </details>
 
 <details class="position-group">
-<summary>Ethan Ellsworth — Thanksgiving Cherki — 37 recoverable points missed</summary>
+<summary>Ethan Ellsworth — Thanksgiving Cherki — 44 recoverable points missed</summary>
 
 | GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
 |---|---|---|---|---|---|---|---|
@@ -1445,6 +1454,7 @@ Official lineup decisions through GW12, compared with each squad's highest-scori
 | 9 | 46 | 47 | 1 | 97.9% | Lammens (3) | In: Matheus N. (2); Out: Cherki (1) | No change |
 | 10 | 43 | 44 | 1 | 97.7% | Wissa (2) | In: Wissa (2); Out: Matheus N. (1) | No change |
 | 12 | 57 | 60 | 3 | 95.0% | Branthwaite (4) | In: Branthwaite (4); Out: Matheus N. (1) | No change |
+| 13 | 40 | 47 | 7 | 85.1% | Isidor (8) | In: Isidor (8); Out: Georginio (1) | No change |
 
 </details>
 
@@ -1464,7 +1474,24 @@ Official lineup decisions through GW12, compared with each squad's highest-scori
 </details>
 
 <details class="position-group">
-<summary>Justin Miller — Sue-nited FC** — 47 recoverable points missed</summary>
+<summary>Drake Byrd — Bruno’s Balebas — 53 recoverable points missed</summary>
+
+| GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
+|---|---|---|---|---|---|---|---|
+| 1 | 45 | 58 | 13 | 77.6% | Elanga (9) | In: Elanga (9), Hall (3); Out: Cash (-1), Muñoz (0) | No change |
+| 2 | 82 | 86 | 4 | 95.3% | Tielemans (4) | In: Tielemans (4), Cash (2); Out: Šeško (1), McBurnie (1) | No change |
+| 3 | 39 | 54 | 15 | 72.2% | Tzolakis (6) | In: Tzolakis (6), Cash (6), Šeško (5), Ballard (4); Out: Muñoz (1), Elanga (1), Roefs (2), McBurnie (2) | No change |
+| 5 | 38 | 39 | 1 | 97.4% | Ballard (2) | In: Ballard (2); Out: McBurnie (1) | No change |
+| 8 | 39 | 46 | 7 | 84.8% | Roefs (9) | In: Roefs (9), Elanga (1); Out: Tielemans (0), Tzolakis (3) | No change |
+| 9 | 44 | 46 | 2 | 95.7% | Elanga (2) | In: Elanga (2); Out: Muñoz (0) | No change |
+| 10 | 59 | 68 | 9 | 86.8% | Roefs (9) | In: Roefs (9), Dunk (5); Out: Davis (-1), Tzolakis (6) | No change |
+| 11 | 45 | 46 | 1 | 97.8% | Tzolakis (10) | In: Elanga (1); Out: Muñoz (0) | No change |
+| 13 | 31 | 32 | 1 | 96.9% | Tzolakis (3) | In: Tzolakis (3); Out: Roefs (2) | No change |
+
+</details>
+
+<details class="position-group">
+<summary>Justin Miller — Sue-nited FC** — 54 recoverable points missed</summary>
 
 | GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
 |---|---|---|---|---|---|---|---|
@@ -1479,27 +1506,12 @@ Official lineup decisions through GW12, compared with each squad's highest-scori
 | 10 | 42 | 43 | 1 | 97.7% | Henderson (2) | In: Egan (2); Out: Tonali (1) | No change |
 | 11 | 39 | 41 | 2 | 95.1% | Sels (2) | In: Tonali (0); Out: Costinha (-2) | No change |
 | 12 | 43 | 50 | 7 | 86.0% | Alysson (7) | In: Alysson (7); Out: Kostoulas (0) | No change |
+| 13 | 34 | 41 | 7 | 82.9% | Barcola (7) | In: Barcola (7), Iwobi (2); Out: Alysson (1), Tavernier (1) | L→W vs Ethan Ellsworth |
 
 </details>
 
 <details class="position-group">
-<summary>Drake Byrd — Bruno’s Balebas — 52 recoverable points missed</summary>
-
-| GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
-|---|---|---|---|---|---|---|---|
-| 1 | 45 | 58 | 13 | 77.6% | Elanga (9) | In: Elanga (9), Hall (3); Out: Cash (-1), Muñoz (0) | No change |
-| 2 | 82 | 86 | 4 | 95.3% | Tielemans (4) | In: Tielemans (4), Cash (2); Out: Šeško (1), McBurnie (1) | No change |
-| 3 | 39 | 54 | 15 | 72.2% | Tzolakis (6) | In: Tzolakis (6), Cash (6), Šeško (5), Ballard (4); Out: Muñoz (1), Elanga (1), Roefs (2), McBurnie (2) | No change |
-| 5 | 38 | 39 | 1 | 97.4% | Ballard (2) | In: Ballard (2); Out: McBurnie (1) | No change |
-| 8 | 39 | 46 | 7 | 84.8% | Roefs (9) | In: Roefs (9), Elanga (1); Out: Tielemans (0), Tzolakis (3) | No change |
-| 9 | 44 | 46 | 2 | 95.7% | Elanga (2) | In: Elanga (2); Out: Muñoz (0) | No change |
-| 10 | 59 | 68 | 9 | 86.8% | Roefs (9) | In: Roefs (9), Dunk (5); Out: Davis (-1), Tzolakis (6) | No change |
-| 11 | 45 | 46 | 1 | 97.8% | Tzolakis (10) | In: Elanga (1); Out: Muñoz (0) | No change |
-
-</details>
-
-<details class="position-group">
-<summary>Levi Morant — *Saka It To Me Baby — 55 recoverable points missed</summary>
+<summary>Levi Morant — *Saka It To Me Baby — 56 recoverable points missed</summary>
 
 | GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
 |---|---|---|---|---|---|---|---|
@@ -1514,11 +1526,12 @@ Official lineup decisions through GW12, compared with each squad's highest-scori
 | 10 | 40 | 41 | 1 | 97.6% | Horníček (3) | In: Kamada (2); Out: Thomas-Asante (1) | No change |
 | 11 | 42 | 52 | 10 | 80.8% | A.Becker (7) | In: A.Becker (7), Havertz (5); Out: Horníček (1), Marmoush (1) | L→W vs Ryan Houseman |
 | 12 | 26 | 40 | 14 | 65.0% | Horníček (11) | In: Horníček (11), Bassey (3), Murillo (3); Out: Boscagli (0), Thomas-Asante (1), Rushworth (2) | L→W vs Dylan Reid |
+| 13 | 47 | 48 | 1 | 97.9% | Horníček (2) | In: Bassey (2); Out: Havertz (1) | No change |
 
 </details>
 
 <details class="position-group">
-<summary>Luke Lockwood — Into the WOODwork* — 91 recoverable points missed</summary>
+<summary>Luke Lockwood — Into the WOODwork* — 95 recoverable points missed</summary>
 
 | GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
 |---|---|---|---|---|---|---|---|
@@ -1534,6 +1547,7 @@ Official lineup decisions through GW12, compared with each squad's highest-scori
 | 10 | 59 | 70 | 11 | 84.3% | E.Le Fée (11) | In: E.Le Fée (11), Giles (1); Out: Guéhi (0), Solanke (1) | No change |
 | 11 | 36 | 45 | 9 | 80.0% | Petrović (6) | In: Petrović (6), Osula (5), Fofana (2); Out: Mbeumo (1), McGinn (1), Verbruggen (2) | No change |
 | 12 | 37 | 41 | 4 | 90.2% | Petrović (2) | In: Solanke (2), Guéhi (2); Out: Fofana (-1), Ndiaye (1) | No change |
+| 13 | 50 | 54 | 4 | 92.6% | Petrović (7) | In: Mbeumo (4); Out: Justin (0) | No change |
 
 </details>
 
@@ -1542,7 +1556,7 @@ Official lineup decisions through GW12, compared with each squad's highest-scori
 <details>
 <summary><h2>Positional Scoring</h2></summary>
 
-Official starting-lineup and roster scoring through GW12. The 4+ week pool metric is provisional this early in the season.
+Official starting-lineup and roster scoring through GW13. The 4+ week pool metric is provisional this early in the season.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1555,19 +1569,19 @@ Starter, rostered, and long-term free-agent pool scoring use the same definition
 
 | Position | Starter Weekly Avg | Rostered Weekly Avg | 4+ Week Pool Weekly Avg |
 |---|---|---|---|
-| GKP | 3.71 | 3.23 | 3.18 |
-| DEF | 3.88 | 3.33 | 3.39 |
-| MID | 3.95 | 3.43 | 3.46 |
-| FWD | 3.88 | 2.96 | 2.75 |
+| GKP | 3.69 | 3.22 | 3.16 |
+| DEF | 3.85 | 3.30 | 3.30 |
+| MID | 3.92 | 3.41 | 3.41 |
+| FWD | 3.85 | 2.94 | 2.71 |
 
 ### Position Points/Start Leaders
 
 | Position | Points/Start Leader | Starter Points | Starts | Points/Start |
 |---|---|---|---|---|
-| GKP | `ChabosSpurs@Law` | 66 | 12 | 5.50 |
-| DEF | `ChabosSpurs@Law` | 236 | 51 | 4.63 |
-| MID | `Thanksgiving Cherki` | 224 | 50 | 4.48 |
-| FWD | `***NoHaalandNoParty` | 146 | 27 | 5.41 |
+| GKP | `ChabosSpurs@Law` | 68 | 13 | 5.23 |
+| DEF | `ChabosSpurs@Law` | 246 | 55 | 4.47 |
+| MID | `***NoHaalandNoParty` | 223 | 50 | 4.46 |
+| FWD | `***NoHaalandNoParty` | 163 | 30 | 5.43 |
 
 ### Team-By-Position Starter Scoring
 
@@ -1576,16 +1590,16 @@ Starter, rostered, and long-term free-agent pool scoring use the same definition
 
 | Team | Starter Points | Starts | Points/Start |
 |---|---|---|---|
-| `ChabosSpurs@Law` | 66 | 12 | 5.50 |
-| `Szoboszlickin good` | 56 | 12 | 4.67 |
-| `Into the WOODwork*` | 51 | 12 | 4.25 |
-| `***NoHaalandNoParty` | 48 | 12 | 4.00 |
-| `Bruno’s Balebas` | 44 | 12 | 3.67 |
-| `Thanksgiving Cherki` | 42 | 12 | 3.50 |
-| `Amorim de mi vida` | 39 | 12 | 3.25 |
-| `Joao Bonito` | 39 | 12 | 3.25 |
-| `*Saka It To Me Baby` | 34 | 12 | 2.83 |
-| `Sue-nited FC**` | 26 | 12 | 2.17 |
+| `ChabosSpurs@Law` | 68 | 13 | 5.23 |
+| `Into the WOODwork*` | 61 | 13 | 4.69 |
+| `Szoboszlickin good` | 57 | 13 | 4.38 |
+| `***NoHaalandNoParty` | 51 | 13 | 3.92 |
+| `Bruno’s Balebas` | 46 | 13 | 3.54 |
+| `Thanksgiving Cherki` | 45 | 13 | 3.46 |
+| `Amorim de mi vida` | 42 | 13 | 3.23 |
+| `Joao Bonito` | 41 | 13 | 3.15 |
+| `*Saka It To Me Baby` | 40 | 13 | 3.08 |
+| `Sue-nited FC**` | 29 | 13 | 2.23 |
 
 </details>
 
@@ -1594,16 +1608,16 @@ Starter, rostered, and long-term free-agent pool scoring use the same definition
 
 | Team | Starter Points | Starts | Points/Start |
 |---|---|---|---|
-| `ChabosSpurs@Law` | 236 | 51 | 4.63 |
-| `Sue-nited FC**` | 210 | 50 | 4.20 |
-| `Szoboszlickin good` | 199 | 48 | 4.15 |
-| `Joao Bonito` | 186 | 48 | 3.88 |
-| `Amorim de mi vida` | 166 | 43 | 3.86 |
-| `Thanksgiving Cherki` | 175 | 46 | 3.80 |
-| `Into the WOODwork*` | 180 | 48 | 3.75 |
-| `***NoHaalandNoParty` | 175 | 47 | 3.72 |
-| `Bruno’s Balebas` | 163 | 48 | 3.40 |
-| `*Saka It To Me Baby` | 120 | 38 | 3.16 |
+| `ChabosSpurs@Law` | 246 | 55 | 4.47 |
+| `Sue-nited FC**` | 230 | 55 | 4.18 |
+| `Szoboszlickin good` | 206 | 51 | 4.04 |
+| `Into the WOODwork*` | 201 | 52 | 3.87 |
+| `Thanksgiving Cherki` | 197 | 51 | 3.86 |
+| `Amorim de mi vida` | 177 | 46 | 3.85 |
+| `***NoHaalandNoParty` | 189 | 50 | 3.78 |
+| `Joao Bonito` | 196 | 52 | 3.77 |
+| `Bruno’s Balebas` | 171 | 52 | 3.29 |
+| `*Saka It To Me Baby` | 132 | 41 | 3.22 |
 
 </details>
 
@@ -1612,16 +1626,16 @@ Starter, rostered, and long-term free-agent pool scoring use the same definition
 
 | Team | Starter Points | Starts | Points/Start |
 |---|---|---|---|
-| `Thanksgiving Cherki` | 224 | 50 | 4.48 |
-| `Bruno’s Balebas` | 191 | 44 | 4.34 |
-| `***NoHaalandNoParty` | 194 | 46 | 4.22 |
-| `*Saka It To Me Baby` | 205 | 51 | 4.02 |
-| `Szoboszlickin good` | 219 | 55 | 3.98 |
-| `Into the WOODwork*` | 210 | 53 | 3.96 |
-| `Sue-nited FC**` | 192 | 49 | 3.92 |
-| `Amorim de mi vida` | 186 | 50 | 3.72 |
-| `Joao Bonito` | 170 | 46 | 3.70 |
-| `ChabosSpurs@Law` | 149 | 47 | 3.17 |
+| `***NoHaalandNoParty` | 223 | 50 | 4.46 |
+| `Thanksgiving Cherki` | 238 | 54 | 4.41 |
+| `Bruno’s Balebas` | 204 | 48 | 4.25 |
+| `Szoboszlickin good` | 239 | 59 | 4.05 |
+| `Into the WOODwork*` | 223 | 57 | 3.91 |
+| `*Saka It To Me Baby` | 215 | 55 | 3.91 |
+| `Sue-nited FC**` | 199 | 52 | 3.83 |
+| `Amorim de mi vida` | 204 | 55 | 3.71 |
+| `Joao Bonito` | 176 | 50 | 3.52 |
+| `ChabosSpurs@Law` | 163 | 52 | 3.13 |
 
 </details>
 
@@ -1630,16 +1644,16 @@ Starter, rostered, and long-term free-agent pool scoring use the same definition
 
 | Team | Starter Points | Starts | Points/Start |
 |---|---|---|---|
-| `***NoHaalandNoParty` | 146 | 27 | 5.41 |
-| `Joao Bonito` | 133 | 26 | 5.12 |
-| `Bruno’s Balebas` | 139 | 28 | 4.96 |
-| `Sue-nited FC**` | 103 | 21 | 4.90 |
-| `Into the WOODwork*` | 82 | 19 | 4.32 |
-| `ChabosSpurs@Law` | 69 | 22 | 3.14 |
-| `*Saka It To Me Baby` | 95 | 31 | 3.06 |
-| `Amorim de mi vida` | 76 | 27 | 2.81 |
-| `Thanksgiving Cherki` | 63 | 24 | 2.62 |
-| `Szoboszlickin good` | 34 | 17 | 2.00 |
+| `***NoHaalandNoParty` | 163 | 30 | 5.43 |
+| `Bruno’s Balebas` | 147 | 30 | 4.90 |
+| `Joao Bonito` | 135 | 28 | 4.82 |
+| `Sue-nited FC**` | 107 | 23 | 4.65 |
+| `Into the WOODwork*` | 88 | 21 | 4.19 |
+| `*Saka It To Me Baby` | 114 | 34 | 3.35 |
+| `ChabosSpurs@Law` | 69 | 23 | 3.00 |
+| `Amorim de mi vida` | 80 | 29 | 2.76 |
+| `Thanksgiving Cherki` | 64 | 25 | 2.56 |
+| `Szoboszlickin good` | 45 | 20 | 2.25 |
 
 </details>
 
@@ -1648,7 +1662,7 @@ Starter, rostered, and long-term free-agent pool scoring use the same definition
 <details>
 <summary><h2>Manager Best XIs</h2></summary>
 
-Each manager's highest-scoring legal XI using contributed starting-lineup points through GW12.
+Each manager's highest-scoring legal XI using contributed starting-lineup points through GW13.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1660,89 +1674,12 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </details>
 
 <details class="position-group season-best-xi-manager">
-<summary>Drake Byrd — 4-4-2 · 488 contributed points</summary>
+<summary>Alexander Chaban — 5-3-2 · 489 contributed points</summary>
 
-<section class="manager-best-xi" data-manager-best-xi="Drake Byrd" data-formation="4-4-2" data-total="488">
-<header class="manager-best-xi-head">
-<span><strong>Best legal XI</strong> · 4-4-2</span>
-<strong>488 contributed points</strong>
-</header>
-<div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
-<div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 2" aria-label="FWD">
-<article class="manager-best-xi-player manager-best-xi-pos-fwd">
-<span>FWD</span>
-<strong>Francisco Evanilson de Lima Barbosa</strong>
-<span class="manager-best-xi-points">74 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-fwd">
-<span>FWD</span>
-<strong>Oli McBurnie</strong>
-<span class="manager-best-xi-points">63 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 4" aria-label="MID">
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Martin Ødegaard</strong>
-<span class="manager-best-xi-points">56 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Bruno Borges Fernandes</strong>
-<span class="manager-best-xi-points">51 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Cody Gakpo</strong>
-<span class="manager-best-xi-points">40 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Youri Tielemans</strong>
-<span class="manager-best-xi-points">33 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 4" aria-label="DEF">
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Riccardo Calafiori</strong>
-<span class="manager-best-xi-points">58 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Lewis Hall</strong>
-<span class="manager-best-xi-points">54 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Daniel Muñoz Mejía</strong>
-<span class="manager-best-xi-points">21 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Leif Davis</strong>
-<span class="manager-best-xi-points">15 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
-<article class="manager-best-xi-player manager-best-xi-pos-gkp">
-<span>GKP</span>
-<strong>Konstantinos Tzolakis</strong>
-<span class="manager-best-xi-points">23 pts</span>
-</article>
-</div>
-</div>
-</section>
-
-</details>
-
-<details class="position-group season-best-xi-manager">
-<summary>Alexander Chaban — 5-3-2 · 468 contributed points</summary>
-
-<section class="manager-best-xi" data-manager-best-xi="Alexander Chaban" data-formation="5-3-2" data-total="468">
+<section class="manager-best-xi" data-manager-best-xi="Alexander Chaban" data-formation="5-3-2" data-total="489">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 5-3-2</span>
-<strong>468 contributed points</strong>
+<strong>489 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 2" aria-label="FWD">
@@ -1761,24 +1698,24 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Morgan Rogers</strong>
-<span class="manager-best-xi-points">59 pts</span>
+<span class="manager-best-xi-points">61 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Rayan Vitor Simplício Rocha</strong>
-<span class="manager-best-xi-points">35 pts</span>
+<span class="manager-best-xi-points">38 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Jérémy Doku</strong>
-<span class="manager-best-xi-points">28 pts</span>
+<span class="manager-best-xi-points">34 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 5" aria-label="DEF">
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Luka Vušković</strong>
-<span class="manager-best-xi-points">65 pts</span>
+<span class="manager-best-xi-points">70 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
@@ -1788,17 +1725,17 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Virgil van Dijk</strong>
-<span class="manager-best-xi-points">53 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Pedro Porro Sauceda</strong>
-<span class="manager-best-xi-points">27 pts</span>
+<span class="manager-best-xi-points">55 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Michael Kayode</strong>
-<span class="manager-best-xi-points">26 pts</span>
+<span class="manager-best-xi-points">28 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Pedro Porro Sauceda</strong>
+<span class="manager-best-xi-points">28 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
@@ -1814,12 +1751,166 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </details>
 
 <details class="position-group season-best-xi-manager">
-<summary>Ryan Houseman — 4-5-1 · 408 contributed points</summary>
+<summary>Luke Lockwood — 4-5-1 · 475 contributed points</summary>
 
-<section class="manager-best-xi" data-manager-best-xi="Ryan Houseman" data-formation="4-5-1" data-total="408">
+<section class="manager-best-xi" data-manager-best-xi="Luke Lockwood" data-formation="4-5-1" data-total="475">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 4-5-1</span>
-<strong>408 contributed points</strong>
+<strong>475 contributed points</strong>
+</header>
+<div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
+<div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 1" aria-label="FWD">
+<article class="manager-best-xi-player manager-best-xi-pos-fwd">
+<span>FWD</span>
+<strong>Thierno Barry</strong>
+<span class="manager-best-xi-points">64 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 5" aria-label="MID">
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Kiernan Dewsbury-Hall</strong>
+<span class="manager-best-xi-points">59 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Bryan Mbeumo</strong>
+<span class="manager-best-xi-points">47 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Iliman Ndiaye</strong>
+<span class="manager-best-xi-points">38 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Enzo Le Fée</strong>
+<span class="manager-best-xi-points">26 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Mamadou Sangaré</strong>
+<span class="manager-best-xi-points">22 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 4" aria-label="DEF">
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Kristoffer Ajer</strong>
+<span class="manager-best-xi-points">64 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>James Justin</strong>
+<span class="manager-best-xi-points">41 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Marc Guéhi</strong>
+<span class="manager-best-xi-points">36 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Benjamin White</strong>
+<span class="manager-best-xi-points">21 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
+<article class="manager-best-xi-player manager-best-xi-pos-gkp">
+<span>GKP</span>
+<strong>Bart Verbruggen</strong>
+<span class="manager-best-xi-points">57 pts</span>
+</article>
+</div>
+</div>
+</section>
+
+</details>
+
+<details class="position-group season-best-xi-manager">
+<summary>Drake Byrd — 3-5-2 · 512 contributed points</summary>
+
+<section class="manager-best-xi" data-manager-best-xi="Drake Byrd" data-formation="3-5-2" data-total="512">
+<header class="manager-best-xi-head">
+<span><strong>Best legal XI</strong> · 3-5-2</span>
+<strong>512 contributed points</strong>
+</header>
+<div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
+<div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 2" aria-label="FWD">
+<article class="manager-best-xi-player manager-best-xi-pos-fwd">
+<span>FWD</span>
+<strong>Francisco Evanilson de Lima Barbosa</strong>
+<span class="manager-best-xi-points">76 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-fwd">
+<span>FWD</span>
+<strong>Oli McBurnie</strong>
+<span class="manager-best-xi-points">69 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 5" aria-label="MID">
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Martin Ødegaard</strong>
+<span class="manager-best-xi-points">58 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Bruno Borges Fernandes</strong>
+<span class="manager-best-xi-points">52 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Cody Gakpo</strong>
+<span class="manager-best-xi-points">40 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Youri Tielemans</strong>
+<span class="manager-best-xi-points">36 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Anthony Elanga</strong>
+<span class="manager-best-xi-points">18 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 3" aria-label="DEF">
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Riccardo Calafiori</strong>
+<span class="manager-best-xi-points">58 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Lewis Hall</strong>
+<span class="manager-best-xi-points">57 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Daniel Muñoz Mejía</strong>
+<span class="manager-best-xi-points">25 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
+<article class="manager-best-xi-player manager-best-xi-pos-gkp">
+<span>GKP</span>
+<strong>Konstantinos Tzolakis</strong>
+<span class="manager-best-xi-points">23 pts</span>
+</article>
+</div>
+</div>
+</section>
+
+</details>
+
+<details class="position-group season-best-xi-manager">
+<summary>Ryan Houseman — 4-5-1 · 436 contributed points</summary>
+
+<section class="manager-best-xi" data-manager-best-xi="Ryan Houseman" data-formation="4-5-1" data-total="436">
+<header class="manager-best-xi-head">
+<span><strong>Best legal XI</strong> · 4-5-1</span>
+<strong>436 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 1" aria-label="FWD">
@@ -1833,22 +1924,22 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Diego Gómez Amarilla</strong>
-<span class="manager-best-xi-points">56 pts</span>
+<span class="manager-best-xi-points">59 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Pedro Lomba Neto</strong>
-<span class="manager-best-xi-points">51 pts</span>
+<span class="manager-best-xi-points">55 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Dominik Szoboszlai</strong>
-<span class="manager-best-xi-points">46 pts</span>
+<span class="manager-best-xi-points">48 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Enzo Fernández</strong>
-<span class="manager-best-xi-points">30 pts</span>
+<span class="manager-best-xi-points">41 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -1860,7 +1951,7 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Gabriel dos Santos Magalhães</strong>
-<span class="manager-best-xi-points">68 pts</span>
+<span class="manager-best-xi-points">70 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
@@ -1869,20 +1960,20 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
-<strong>Vitalii Mykolenko</strong>
-<span class="manager-best-xi-points">22 pts</span>
+<strong>Semi Ajayi</strong>
+<span class="manager-best-xi-points">23 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
-<strong>Semi Ajayi</strong>
-<span class="manager-best-xi-points">19 pts</span>
+<strong>Vitalii Mykolenko</strong>
+<span class="manager-best-xi-points">23 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
 <article class="manager-best-xi-player manager-best-xi-pos-gkp">
 <span>GKP</span>
 <strong>Jordan Pickford</strong>
-<span class="manager-best-xi-points">39 pts</span>
+<span class="manager-best-xi-points">40 pts</span>
 </article>
 </div>
 </div>
@@ -1891,31 +1982,108 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </details>
 
 <details class="position-group season-best-xi-manager">
-<summary>Justin Miller — 4-4-2 · 446 contributed points</summary>
+<summary>Ryan Donlan — 4-4-2 · 520 contributed points</summary>
 
-<section class="manager-best-xi" data-manager-best-xi="Justin Miller" data-formation="4-4-2" data-total="446">
+<section class="manager-best-xi" data-manager-best-xi="Ryan Donlan" data-formation="4-4-2" data-total="520">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 4-4-2</span>
-<strong>446 contributed points</strong>
+<strong>520 contributed points</strong>
+</header>
+<div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
+<div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 2" aria-label="FWD">
+<article class="manager-best-xi-player manager-best-xi-pos-fwd">
+<span>FWD</span>
+<strong>Erling Haaland</strong>
+<span class="manager-best-xi-points">89 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-fwd">
+<span>FWD</span>
+<strong>Dominic Calvert-Lewin</strong>
+<span class="manager-best-xi-points">55 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 4" aria-label="MID">
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Pascal Groß</strong>
+<span class="manager-best-xi-points">79 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Morgan Gibbs-White</strong>
+<span class="manager-best-xi-points">62 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Harvey Barnes</strong>
+<span class="manager-best-xi-points">24 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Justin Kluivert</strong>
+<span class="manager-best-xi-points">15 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 4" aria-label="DEF">
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Joško Gvardiol</strong>
+<span class="manager-best-xi-points">57 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>James Tarkowski</strong>
+<span class="manager-best-xi-points">52 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Murillo Costa dos Santos</strong>
+<span class="manager-best-xi-points">20 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Rúben dos Santos Gato Alves Dias</strong>
+<span class="manager-best-xi-points">18 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
+<article class="manager-best-xi-player manager-best-xi-pos-gkp">
+<span>GKP</span>
+<strong>Caoimhín Kelleher</strong>
+<span class="manager-best-xi-points">49 pts</span>
+</article>
+</div>
+</div>
+</section>
+
+</details>
+
+<details class="position-group season-best-xi-manager">
+<summary>Justin Miller — 4-4-2 · 468 contributed points</summary>
+
+<section class="manager-best-xi" data-manager-best-xi="Justin Miller" data-formation="4-4-2" data-total="468">
+<header class="manager-best-xi-head">
+<span><strong>Best legal XI</strong> · 4-4-2</span>
+<strong>468 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 2" aria-label="FWD">
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Alexander Isak</strong>
-<span class="manager-best-xi-points">59 pts</span>
+<span class="manager-best-xi-points">61 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Charalampos Kostoulas</strong>
-<span class="manager-best-xi-points">40 pts</span>
+<span class="manager-best-xi-points">42 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 4" aria-label="MID">
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Marcus Tavernier</strong>
-<span class="manager-best-xi-points">76 pts</span>
+<span class="manager-best-xi-points">77 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -1937,17 +2105,17 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Tarik Muharemović</strong>
-<span class="manager-best-xi-points">56 pts</span>
+<span class="manager-best-xi-points">57 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>António João Pereira de Albuquerque Tavares da Silva</strong>
-<span class="manager-best-xi-points">46 pts</span>
+<span class="manager-best-xi-points">55 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Jeremy Jacquet</strong>
-<span class="manager-best-xi-points">41 pts</span>
+<span class="manager-best-xi-points">45 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
@@ -1959,7 +2127,7 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-gkp">
 <span>GKP</span>
 <strong>Matz Sels</strong>
-<span class="manager-best-xi-points">23 pts</span>
+<span class="manager-best-xi-points">26 pts</span>
 </article>
 </div>
 </div>
@@ -1968,19 +2136,19 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </details>
 
 <details class="position-group season-best-xi-manager">
-<summary>Dylan Reid — 4-3-3 · 433 contributed points</summary>
+<summary>Dylan Reid — 4-3-3 · 449 contributed points</summary>
 
-<section class="manager-best-xi" data-manager-best-xi="Dylan Reid" data-formation="4-3-3" data-total="433">
+<section class="manager-best-xi" data-manager-best-xi="Dylan Reid" data-formation="4-3-3" data-total="449">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 4-3-3</span>
-<strong>433 contributed points</strong>
+<strong>449 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 3" aria-label="FWD">
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Nicolas Jackson</strong>
-<span class="manager-best-xi-points">56 pts</span>
+<span class="manager-best-xi-points">58 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
@@ -1997,17 +2165,17 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Declan Rice</strong>
-<span class="manager-best-xi-points">53 pts</span>
+<span class="manager-best-xi-points">54 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Julio Enciso</strong>
-<span class="manager-best-xi-points">34 pts</span>
+<span class="manager-best-xi-points">36 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Johan Manzambi</strong>
-<span class="manager-best-xi-points">31 pts</span>
+<span class="manager-best-xi-points">33 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 4" aria-label="DEF">
@@ -2019,17 +2187,17 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Adrien Truffert</strong>
-<span class="manager-best-xi-points">32 pts</span>
+<span class="manager-best-xi-points">37 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Nordi Mukiele</strong>
+<span class="manager-best-xi-points">33 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Jayden Bogle</strong>
 <span class="manager-best-xi-points">30 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Nordi Mukiele</strong>
-<span class="manager-best-xi-points">29 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
@@ -2045,166 +2213,12 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </details>
 
 <details class="position-group season-best-xi-manager">
-<summary>Luke Lockwood — 4-5-1 · 442 contributed points</summary>
+<summary>Ethan Ellsworth — 5-4-1 · 454 contributed points</summary>
 
-<section class="manager-best-xi" data-manager-best-xi="Luke Lockwood" data-formation="4-5-1" data-total="442">
-<header class="manager-best-xi-head">
-<span><strong>Best legal XI</strong> · 4-5-1</span>
-<strong>442 contributed points</strong>
-</header>
-<div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
-<div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 1" aria-label="FWD">
-<article class="manager-best-xi-player manager-best-xi-pos-fwd">
-<span>FWD</span>
-<strong>Thierno Barry</strong>
-<span class="manager-best-xi-points">59 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 5" aria-label="MID">
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Kiernan Dewsbury-Hall</strong>
-<span class="manager-best-xi-points">58 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Bryan Mbeumo</strong>
-<span class="manager-best-xi-points">47 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Iliman Ndiaye</strong>
-<span class="manager-best-xi-points">32 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Enzo Le Fée</strong>
-<span class="manager-best-xi-points">26 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Mamadou Sangaré</strong>
-<span class="manager-best-xi-points">22 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 4" aria-label="DEF">
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Kristoffer Ajer</strong>
-<span class="manager-best-xi-points">62 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>James Justin</strong>
-<span class="manager-best-xi-points">41 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Marc Guéhi</strong>
-<span class="manager-best-xi-points">27 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Benjamin White</strong>
-<span class="manager-best-xi-points">21 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
-<article class="manager-best-xi-player manager-best-xi-pos-gkp">
-<span>GKP</span>
-<strong>Bart Verbruggen</strong>
-<span class="manager-best-xi-points">47 pts</span>
-</article>
-</div>
-</div>
-</section>
-
-</details>
-
-<details class="position-group season-best-xi-manager">
-<summary>Ryan Donlan — 4-4-2 · 478 contributed points</summary>
-
-<section class="manager-best-xi" data-manager-best-xi="Ryan Donlan" data-formation="4-4-2" data-total="478">
-<header class="manager-best-xi-head">
-<span><strong>Best legal XI</strong> · 4-4-2</span>
-<strong>478 contributed points</strong>
-</header>
-<div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
-<div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 2" aria-label="FWD">
-<article class="manager-best-xi-player manager-best-xi-pos-fwd">
-<span>FWD</span>
-<strong>Erling Haaland</strong>
-<span class="manager-best-xi-points">81 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-fwd">
-<span>FWD</span>
-<strong>Dominic Calvert-Lewin</strong>
-<span class="manager-best-xi-points">53 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 4" aria-label="MID">
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Pascal Groß</strong>
-<span class="manager-best-xi-points">76 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Morgan Gibbs-White</strong>
-<span class="manager-best-xi-points">54 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Justin Kluivert</strong>
-<span class="manager-best-xi-points">15 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Josh King</strong>
-<span class="manager-best-xi-points">14 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 4" aria-label="DEF">
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>James Tarkowski</strong>
-<span class="manager-best-xi-points">52 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Joško Gvardiol</strong>
-<span class="manager-best-xi-points">49 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Murillo Costa dos Santos</strong>
-<span class="manager-best-xi-points">20 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Rúben dos Santos Gato Alves Dias</strong>
-<span class="manager-best-xi-points">18 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
-<article class="manager-best-xi-player manager-best-xi-pos-gkp">
-<span>GKP</span>
-<strong>Caoimhín Kelleher</strong>
-<span class="manager-best-xi-points">46 pts</span>
-</article>
-</div>
-</div>
-</section>
-
-</details>
-
-<details class="position-group season-best-xi-manager">
-<summary>Ethan Ellsworth — 5-4-1 · 417 contributed points</summary>
-
-<section class="manager-best-xi" data-manager-best-xi="Ethan Ellsworth" data-formation="5-4-1" data-total="417">
+<section class="manager-best-xi" data-manager-best-xi="Ethan Ellsworth" data-formation="5-4-1" data-total="454">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 5-4-1</span>
-<strong>417 contributed points</strong>
+<strong>454 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 1" aria-label="FWD">
@@ -2218,7 +2232,7 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Florian Wirtz</strong>
-<span class="manager-best-xi-points">67 pts</span>
+<span class="manager-best-xi-points">77 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -2228,7 +2242,7 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Kevin Schade</strong>
-<span class="manager-best-xi-points">52 pts</span>
+<span class="manager-best-xi-points">54 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -2240,34 +2254,34 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>James Hill</strong>
-<span class="manager-best-xi-points">46 pts</span>
+<span class="manager-best-xi-points">54 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Jarrad Branthwaite</strong>
-<span class="manager-best-xi-points">42 pts</span>
+<span class="manager-best-xi-points">45 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Milos Kerkez</strong>
-<span class="manager-best-xi-points">34 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Andrew Robertson</strong>
-<span class="manager-best-xi-points">22 pts</span>
+<span class="manager-best-xi-points">35 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Matheus Nunes</strong>
-<span class="manager-best-xi-points">20 pts</span>
+<span class="manager-best-xi-points">29 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Andrew Robertson</strong>
+<span class="manager-best-xi-points">23 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
 <article class="manager-best-xi-player manager-best-xi-pos-gkp">
 <span>GKP</span>
 <strong>Antonín Kinský</strong>
-<span class="manager-best-xi-points">30 pts</span>
+<span class="manager-best-xi-points">33 pts</span>
 </article>
 </div>
 </div>
@@ -2276,19 +2290,19 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </details>
 
 <details class="position-group season-best-xi-manager">
-<summary>Julius Long — 3-5-2 · 344 contributed points</summary>
+<summary>Julius Long — 3-5-2 · 360 contributed points</summary>
 
-<section class="manager-best-xi" data-manager-best-xi="Julius Long" data-formation="3-5-2" data-total="344">
+<section class="manager-best-xi" data-manager-best-xi="Julius Long" data-formation="3-5-2" data-total="360">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 3-5-2</span>
-<strong>344 contributed points</strong>
+<strong>360 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 2" aria-label="FWD">
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Emersonn Correia da Silva</strong>
-<span class="manager-best-xi-points">28 pts</span>
+<span class="manager-best-xi-points">30 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
@@ -2300,7 +2314,7 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Matheus Santos Carneiro da Cunha</strong>
-<span class="manager-best-xi-points">47 pts</span>
+<span class="manager-best-xi-points">48 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -2310,24 +2324,24 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Mohamed Belloumi</strong>
-<span class="manager-best-xi-points">31 pts</span>
+<span class="manager-best-xi-points">33 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Bruno Guimarães Rodriguez Moura</strong>
-<span class="manager-best-xi-points">30 pts</span>
+<span class="manager-best-xi-points">32 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
-<strong>Elliot Anderson</strong>
-<span class="manager-best-xi-points">18 pts</span>
+<strong>Jack Rudoni</strong>
+<span class="manager-best-xi-points">22 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 3" aria-label="DEF">
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Maxim De Cuyper</strong>
-<span class="manager-best-xi-points">61 pts</span>
+<span class="manager-best-xi-points">66 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
@@ -2336,7 +2350,7 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
-<strong>Michael Kayode</strong>
+<strong>Ian Maatsen</strong>
 <span class="manager-best-xi-points">17 pts</span>
 </article>
 </div>
@@ -2353,36 +2367,36 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </details>
 
 <details class="position-group season-best-xi-manager">
-<summary>Levi Morant — 3-4-3 · 355 contributed points</summary>
+<summary>Levi Morant — 3-4-3 · 379 contributed points</summary>
 
-<section class="manager-best-xi" data-manager-best-xi="Levi Morant" data-formation="3-4-3" data-total="355">
+<section class="manager-best-xi" data-manager-best-xi="Levi Morant" data-formation="3-4-3" data-total="379">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 3-4-3</span>
-<strong>355 contributed points</strong>
+<strong>379 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 3" aria-label="FWD">
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Kai Havertz</strong>
-<span class="manager-best-xi-points">43 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-fwd">
-<span>FWD</span>
-<strong>Omar Marmoush</strong>
-<span class="manager-best-xi-points">27 pts</span>
+<span class="manager-best-xi-points">44 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Brandon Thomas-Asante</strong>
-<span class="manager-best-xi-points">19 pts</span>
+<span class="manager-best-xi-points">32 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-fwd">
+<span>FWD</span>
+<strong>Omar Marmoush</strong>
+<span class="manager-best-xi-points">32 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 4" aria-label="MID">
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Cole Palmer</strong>
-<span class="manager-best-xi-points">51 pts</span>
+<span class="manager-best-xi-points">53 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -2397,7 +2411,7 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Noni Madueke</strong>
-<span class="manager-best-xi-points">23 pts</span>
+<span class="manager-best-xi-points">26 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 3" aria-label="DEF">
@@ -2434,7 +2448,7 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <details>
 <summary><h2>Waiver-Inspired Wins</h2></summary>
 
-Calculated through GW12 from accepted waiver/free-agent moves recorded for each gameweek, official lineups, and the dropped players' counterfactual scores.
+Calculated through GW13 from accepted waiver/free-agent moves recorded for each gameweek, official lineups, and the dropped players' counterfactual scores.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -2447,30 +2461,30 @@ Only players added and dropped immediately before that gameweek are attributed t
 
 | Team | Waiver-Inspired Wins | Total Wins | Share of Wins | Avg Waiver-Inspired Win Margin |
 |---|---|---|---|---|
-| `Amorim de mi vida` | 1 | 3 | 33% | 3.0 |
-| `***NoHaalandNoParty` | 1 | 6 | 17% | 2.0 |
+| `Amorim de mi vida` | 1 | 4 | 25% | 3.0 |
+| `***NoHaalandNoParty` | 1 | 7 | 14% | 2.0 |
 | `Sue-nited FC**` | 1 | 7 | 14% | 1.0 |
 | `Bruno’s Balebas` | 1 | 8 | 12% | 1.0 |
+| `Into the WOODwork*` | 1 | 8 | 12% | 11.0 |
 | `*Saka It To Me Baby` | 0 | 3 | 0% | — |
-| `ChabosSpurs@Law` | 0 | 8 | 0% | — |
-| `Into the WOODwork*` | 0 | 7 | 0% | — |
+| `ChabosSpurs@Law` | 0 | 9 | 0% | — |
 | `Joao Bonito` | 0 | 7 | 0% | — |
 | `Szoboszlickin good` | 0 | 8 | 0% | — |
-| `Thanksgiving Cherki` | 0 | 3 | 0% | — |
+| `Thanksgiving Cherki` | 0 | 4 | 0% | — |
 
 ### Waiver-Inspired Losses
 
 | Team | Waiver-Inspired Losses | Total Losses | Share of Losses | Avg Waiver-Inspired Loss Margin |
 |---|---|---|---|---|
-| `*Saka It To Me Baby` | 2 | 9 | 22% | 2.0 |
-| `Szoboszlickin good` | 1 | 4 | 25% | 1.0 |
+| `Szoboszlickin good` | 2 | 5 | 40% | 6.0 |
+| `*Saka It To Me Baby` | 2 | 10 | 20% | 2.0 |
 | `Amorim de mi vida` | 1 | 9 | 11% | 2.0 |
 | `***NoHaalandNoParty` | 0 | 6 | 0% | — |
-| `Bruno’s Balebas` | 0 | 4 | 0% | — |
+| `Bruno’s Balebas` | 0 | 5 | 0% | — |
 | `ChabosSpurs@Law` | 0 | 4 | 0% | — |
 | `Into the WOODwork*` | 0 | 5 | 0% | — |
-| `Joao Bonito` | 0 | 5 | 0% | — |
-| `Sue-nited FC**` | 0 | 5 | 0% | — |
+| `Joao Bonito` | 0 | 6 | 0% | — |
+| `Sue-nited FC**` | 0 | 6 | 0% | — |
 | `Thanksgiving Cherki` | 0 | 9 | 0% | — |
 
 ### Qualifying Matchups
@@ -2481,6 +2495,7 @@ Only players added and dropped immediately before that gameweek are attributed t
 | 5 | Drake Byrd | Levi Morant | 1 | +4 | Davis 2 vs Cash -1 (+3) |
 | 6 | Justin Miller | Ryan Houseman | 1 | +8 | Botman 8 vs Aina 0 (+8) |
 | 9 | Julius Long | Levi Morant | 3 | +10 | Khusanov 4 vs Maguire 0 (+4); Anderson 4 vs Semenyo 0 (+4); Ampadu 3 vs Bobb 2 (+1); Welbeck 1 vs Strand Larsen 0 (+1) |
+| 13 | Luke Lockwood | Ryan Houseman | 11 | +11 | O'Brien 10 vs O'Nien 3 (+7); Mac Allister 4 vs E.Le Fée 0 (+4) |
 
 </details>
 

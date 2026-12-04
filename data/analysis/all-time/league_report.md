@@ -2,16 +2,16 @@
 
 Live career totals covering every recorded season through the latest completed gameweek.
 
-<div class="live-career-warning" role="alert"><strong>LIVE CAREER TOTALS — THROUGH GW12 OF 2026/27</strong><span>The active season is incomplete. Career totals, ranks, averages, streaks, head-to-head records, belt records, and power ratings will change after each refresh.</span></div>
+<div class="live-career-warning" role="alert"><strong>LIVE CAREER TOTALS — THROUGH GW13 OF 2026/27</strong><span>The active season is incomplete. Career totals, ranks, averages, streaks, head-to-head records, belt records, and power ratings will change after each refresh.</span></div>
 
 Use the dropdown sections below to open or hide each metric.
 
 ## Best Quick Hits
 
-- **Cumulative Table Leader**: Ryan Donlan (181).
-- **Most Wins**: Ryan Donlan (60).
-- **Total PF King**: Ryan Donlan (4084).
-- **Best PF/GW**: Ryan Donlan (46.41).
+- **Cumulative Table Leader**: Ryan Donlan (184).
+- **Most Wins**: Ryan Donlan (61).
+- **Total PF King**: Ryan Donlan (4147).
+- **Best PF/GW**: Ryan Donlan (46.60).
 - **Most Weekly Top Scores**: Justin Miller (20).
 
 <details open>
@@ -32,16 +32,16 @@ Use this as the live career table: total record, table points, points for, point
 
 | Rank | Manager | Seasons | Record | H2H Pts | Pts/GW | PF | PA | PF/GW | PA/GW | Avg Weekly Rank |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | Ryan Donlan | 3 | 60-1-27 | 181 | 2.06 | 4084 | 3387 | 46.41 | 38.49 | 4.52 |
-| 2 | Justin Miller | 3 | 57-1-30 | 172 | 1.95 | 4012 | 3724 | 45.59 | 42.32 | 4.31 |
-| 3 | Ryan Houseman | 3 | 49-0-39 | 147 | 1.67 | 3645 | 3456 | 41.42 | 39.27 | 5.49 |
-| 4 | Luke Lockwood | 3 | 46-4-38 | 142 | 1.61 | 3584 | 3439 | 40.73 | 39.08 | 5.71 |
-| 5 | Drake Byrd | 3 | 44-2-42 | 134 | 1.52 | 3660 | 3715 | 41.59 | 42.22 | 5.24 |
-| 6 | Dylan Reid | 3 | 38-2-48 | 116 | 1.32 | 3408 | 3629 | 38.73 | 41.24 | 6.14 |
-| 7 | Levi Morant | 3 | 38-0-50 | 114 | 1.30 | 3506 | 3703 | 39.84 | 42.08 | 5.77 |
-| 8 | Alexander Chaban | 3 | 36-0-52 | 108 | 1.23 | 3499 | 3745 | 39.76 | 42.56 | 5.82 |
-| 9 | Julius Long | 3 | 34-2-52 | 104 | 1.18 | 3453 | 3764 | 39.24 | 42.77 | 6.19 |
-| 10 | Ethan Ellsworth | 3 | 31-2-55 | 95 | 1.08 | 3460 | 3749 | 39.32 | 42.60 | 5.80 |
+| 1 | Ryan Donlan | 3 | 61-1-27 | 184 | 2.07 | 4147 | 3434 | 46.60 | 38.58 | 4.48 |
+| 2 | Justin Miller | 3 | 57-1-31 | 172 | 1.93 | 4046 | 3764 | 45.46 | 42.29 | 4.34 |
+| 3 | Ryan Houseman | 3 | 49-0-40 | 147 | 1.65 | 3684 | 3506 | 41.39 | 39.39 | 5.48 |
+| 4 | Luke Lockwood | 3 | 47-4-38 | 145 | 1.63 | 3634 | 3478 | 40.83 | 39.08 | 5.67 |
+| 5 | Drake Byrd | 3 | 44-2-43 | 134 | 1.51 | 3691 | 3751 | 41.47 | 42.15 | 5.28 |
+| 6 | Dylan Reid | 3 | 38-2-49 | 116 | 1.30 | 3428 | 3655 | 38.52 | 41.07 | 6.18 |
+| 7 | Levi Morant | 3 | 38-0-51 | 114 | 1.28 | 3553 | 3766 | 39.92 | 42.31 | 5.74 |
+| 8 | Alexander Chaban | 3 | 37-0-52 | 111 | 1.25 | 3525 | 3765 | 39.61 | 42.30 | 5.86 |
+| 9 | Julius Long | 3 | 35-2-52 | 107 | 1.20 | 3489 | 3795 | 39.20 | 42.64 | 6.19 |
+| 10 | Ethan Ellsworth | 3 | 32-2-55 | 98 | 1.10 | 3500 | 3783 | 39.33 | 42.51 | 5.78 |
 
 </details>
 
@@ -57,7 +57,7 @@ Use this as the live combined belt record book: total reigns, fight records, def
 - **Reigns** sums each manager's distinct career belt reigns.
 - **Belt Fight Record** is wins-losses across every matchup where that manager appeared in a belt fight.
 - **Weeks Holding** counts gameweeks where the manager finished the week holding the belt.
-- **Current Holder** refers to the latest holder through GW12 of 2026-27.
+- **Current Holder** refers to the latest holder through GW13 of 2026-27.
 - In the Week-By-Week Belt Path table, each row is tinted by the manager holding the belt after that gameweek.
 
 </details>
@@ -67,12 +67,12 @@ Use this as the live combined belt record book: total reigns, fight records, def
 | Ryan Donlan | 7 | 27-7 | 79.4% | 8 | 27 | 48.53 |  |
 | Drake Byrd | 6 | 10-13 | 43.5% | 3 | 10 | 40.30 |  |
 | Justin Miller | 4 | 14-9 | 60.9% | 6 | 14 | 48.52 |  |
-| Ryan Houseman | 4 | 11-6 | 64.7% | 3 | 11 | 47.06 | Yes |
+| Ryan Houseman | 4 | 11-7 | 61.1% | 3 | 11 | 46.61 |  |
 | Ethan Ellsworth | 4 | 6-16 | 27.3% | 2 | 6 | 37.91 |  |
 | Levi Morant | 4 | 4-9 | 30.8% | 1 | 4 | 38.38 |  |
 | Dylan Reid | 3 | 7-8 | 46.7% | 3 | 7 | 41.07 |  |
+| Luke Lockwood | 3 | 4-6 | 40.0% | 1 | 4 | 38.90 | Yes |
 | Alexander Chaban | 2 | 4-7 | 36.4% | 2 | 4 | 35.45 |  |
-| Luke Lockwood | 2 | 3-6 | 33.3% | 1 | 3 | 37.67 |  |
 | Julius Long | 2 | 2-7 | 22.2% | 0 | 2 | 44.11 |  |
 
 ### Week-By-Week Belt Path
@@ -167,6 +167,7 @@ Use this as the live combined belt record book: total reigns, fight records, def
 | 10 | 2026-27 | Dylan Reid | Ryan Houseman | 32-37 | Ryan Houseman |
 | 11 | 2026-27 | Ryan Houseman | Levi Morant | 50-42 | Ryan Houseman |
 | 12 | 2026-27 | Ryan Houseman | Drake Byrd | 56-52 | Ryan Houseman |
+| 13 | 2026-27 | Ryan Houseman | Luke Lockwood | 39-50 | Luke Lockwood |
 
 </details>
 
@@ -189,16 +190,16 @@ Use this table as the career power-rankings view: it aggregates the season-reset
 
 | Power Rank | Manager | Avg Final Rating | Latest Rating | Latest Rank | Best Peak | Best Peak Week | Avg Power Rank | Weeks #1 | Top 3 Weeks | Bottom 3 Weeks | Total Net |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | Justin Miller | 1579.3 | 1520.0 | 6 | 1637.4 | 2024-25 37 | 3.90 | 4 | 50 | 8 | +237.8 |
-| 2 | Ryan Donlan | 1573.0 | 1490.8 | 7 | 1645.6 | 2024-25 33 | 2.51 | 47 | 65 | 4 | +218.9 |
-| 3 | Ryan Houseman | 1532.8 | 1544.4 | 1 | 1551.4 | 2024-25 36 | 4.91 | 2 | 25 | 8 | +98.3 |
-| 4 | Luke Lockwood | 1522.1 | 1523.3 | 5 | 1583.9 | 2025-26 18 | 5.06 | 10 | 37 | 24 | +66.4 |
-| 5 | Drake Byrd | 1507.9 | 1536.6 | 3 | 1558.1 | 2025-26 16 | 4.66 | 9 | 28 | 8 | +23.6 |
-| 6 | Levi Morant | 1473.8 | 1436.5 | 10 | 1576.5 | 2024-25 7 | 6.85 | 4 | 11 | 41 | -78.6 |
-| 7 | Dylan Reid | 1465.4 | 1524.2 | 4 | 1538.9 | 2025-26 33 | 5.65 | 2 | 15 | 21 | -103.9 |
-| 8 | Alexander Chaban | 1462.0 | 1542.6 | 2 | 1556.2 | 2026-27 11 | 7.06 | 7 | 12 | 48 | -114.1 |
-| 9 | Julius Long | 1444.2 | 1441.2 | 8 | 1554.6 | 2024-25 7 | 6.58 | 3 | 17 | 45 | -167.5 |
-| 10 | Ethan Ellsworth | 1439.7 | 1440.5 | 9 | 1534.4 | 2025-26 3 | 7.83 | 0 | 4 | 57 | -181.0 |
+| 1 | Ryan Donlan | 1576.3 | 1500.9 | 7 | 1645.6 | 2024-25 33 | 2.56 | 47 | 65 | 4 | +229.1 |
+| 2 | Justin Miller | 1574.4 | 1505.3 | 6 | 1637.4 | 2024-25 37 | 3.92 | 4 | 50 | 8 | +223.1 |
+| 3 | Ryan Houseman | 1528.5 | 1531.6 | 3 | 1551.4 | 2024-25 36 | 4.89 | 2 | 26 | 8 | +85.6 |
+| 4 | Luke Lockwood | 1526.4 | 1536.0 | 2 | 1583.9 | 2025-26 18 | 5.02 | 10 | 38 | 24 | +79.2 |
+| 5 | Drake Byrd | 1502.8 | 1521.4 | 4 | 1558.1 | 2025-26 16 | 4.65 | 9 | 28 | 8 | +8.4 |
+| 6 | Levi Morant | 1470.4 | 1426.4 | 10 | 1576.5 | 2024-25 7 | 6.89 | 4 | 11 | 42 | -88.7 |
+| 7 | Alexander Chaban | 1465.8 | 1553.9 | 1 | 1556.2 | 2026-27 11 | 6.99 | 8 | 13 | 48 | -102.7 |
+| 8 | Dylan Reid | 1461.6 | 1512.9 | 5 | 1538.9 | 2025-26 33 | 5.64 | 2 | 15 | 21 | -115.2 |
+| 9 | Julius Long | 1449.2 | 1456.4 | 8 | 1554.6 | 2024-25 7 | 6.59 | 3 | 17 | 46 | -152.2 |
+| 10 | Ethan Ellsworth | 1444.5 | 1455.2 | 9 | 1534.4 | 2025-26 3 | 7.84 | 0 | 4 | 58 | -166.3 |
 
 </details>
 
@@ -212,22 +213,22 @@ Use this as the live career matchup grid: each cell shows the row manager's reco
 
 - Records are shown as `wins-draws-losses` from the row manager's perspective.
 - The diagonal is shown as `-` because a manager cannot play themselves.
-- This combines the complete 2024-25 and 2025-26 schedules with 2026-27 through GW12.
+- This combines the complete 2024-25 and 2025-26 schedules with 2026-27 through GW13.
 
 </details>
 
 | Manager | Ryan Donlan | Justin Miller | Ryan Houseman | Luke Lockwood | Drake Byrd | Dylan Reid | Levi Morant | Alexander Chaban | Julius Long | Ethan Ellsworth |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Ryan Donlan | - | 9-0-1 | 4-0-5 | 6-0-4 | 6-0-4 | 7-1-2 | 6-0-3 | 6-0-4 | 8-0-1 | 8-0-3 |
-| Justin Miller | 1-0-9 | - | 10-0-0 | 7-0-3 | 4-1-5 | 7-0-2 | 6-0-4 | 8-0-2 | 8-0-2 | 6-0-3 |
-| Ryan Houseman | 5-0-4 | 0-0-10 | - | 5-0-4 | 8-0-3 | 6-0-4 | 7-0-3 | 7-0-2 | 4-0-7 | 7-0-2 |
-| Luke Lockwood | 4-0-6 | 3-0-7 | 4-0-5 | - | 5-1-3 | 5-1-4 | 6-0-4 | 7-0-3 | 7-1-2 | 5-1-4 |
-| Drake Byrd | 4-0-6 | 5-1-4 | 3-0-8 | 3-1-5 | - | 8-0-1 | 4-0-5 | 4-0-6 | 5-0-4 | 8-0-3 |
-| Dylan Reid | 2-1-7 | 2-0-7 | 4-0-6 | 4-1-5 | 1-0-8 | - | 7-0-4 | 2-0-8 | 7-0-3 | 9-0-0 |
-| Levi Morant | 3-0-6 | 4-0-6 | 3-0-7 | 4-0-6 | 5-0-4 | 4-0-7 | - | 7-0-4 | 5-0-4 | 3-0-6 |
-| Alexander Chaban | 4-0-6 | 2-0-8 | 2-0-7 | 3-0-7 | 6-0-4 | 8-0-2 | 4-0-7 | - | 3-0-6 | 4-0-5 |
-| Julius Long | 1-0-8 | 2-0-8 | 7-0-4 | 2-1-7 | 4-0-5 | 3-0-7 | 4-0-5 | 6-0-3 | - | 5-1-5 |
-| Ethan Ellsworth | 3-0-8 | 3-0-6 | 2-0-7 | 4-1-5 | 3-0-8 | 0-0-9 | 6-0-3 | 5-0-4 | 5-1-5 | - |
+| Ryan Donlan | - | 9-0-1 | 4-0-5 | 6-0-4 | 6-0-4 | 7-1-2 | 7-0-3 | 6-0-4 | 8-0-1 | 8-0-3 |
+| Justin Miller | 1-0-9 | - | 10-0-0 | 7-0-3 | 4-1-5 | 7-0-2 | 6-0-4 | 8-0-2 | 8-0-2 | 6-0-4 |
+| Ryan Houseman | 5-0-4 | 0-0-10 | - | 5-0-5 | 8-0-3 | 6-0-4 | 7-0-3 | 7-0-2 | 4-0-7 | 7-0-2 |
+| Luke Lockwood | 4-0-6 | 3-0-7 | 5-0-5 | - | 5-1-3 | 5-1-4 | 6-0-4 | 7-0-3 | 7-1-2 | 5-1-4 |
+| Drake Byrd | 4-0-6 | 5-1-4 | 3-0-8 | 3-1-5 | - | 8-0-1 | 4-0-5 | 4-0-6 | 5-0-5 | 8-0-3 |
+| Dylan Reid | 2-1-7 | 2-0-7 | 4-0-6 | 4-1-5 | 1-0-8 | - | 7-0-4 | 2-0-9 | 7-0-3 | 9-0-0 |
+| Levi Morant | 3-0-7 | 4-0-6 | 3-0-7 | 4-0-6 | 5-0-4 | 4-0-7 | - | 7-0-4 | 5-0-4 | 3-0-6 |
+| Alexander Chaban | 4-0-6 | 2-0-8 | 2-0-7 | 3-0-7 | 6-0-4 | 9-0-2 | 4-0-7 | - | 3-0-6 | 4-0-5 |
+| Julius Long | 1-0-8 | 2-0-8 | 7-0-4 | 2-1-7 | 5-0-5 | 3-0-7 | 4-0-5 | 6-0-3 | - | 5-1-5 |
+| Ethan Ellsworth | 3-0-8 | 4-0-6 | 2-0-7 | 4-1-5 | 3-0-8 | 0-0-9 | 6-0-3 | 5-0-4 | 5-1-5 | - |
 
 </details>
 
@@ -248,16 +249,16 @@ Use this table to separate raw scoring strength from the H2H table: who scored t
 
 | Manager | PF | PF/GW | Avg Weekly Rank | Top Scores | Bottom Scores | Best Week | Worst Week | Score Stdev |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Ryan Donlan | 4084 | 46.41 | 4.52 | 13 | 6 | 2025-26 33 (103) | 2024-25 8 (19) | 15.07 |
-| Justin Miller | 4012 | 45.59 | 4.31 | 20 | 5 | 2024-25 24 (80) | 2025-26 14 (22) | 11.51 |
-| Drake Byrd | 3660 | 41.59 | 5.24 | 10 | 4 | 2026-27 2 (82) | 2025-26 18 (16) | 11.91 |
-| Ryan Houseman | 3645 | 41.42 | 5.49 | 9 | 11 | 2024-25 22 (81) | 2024-25 6 (22) | 13.28 |
-| Luke Lockwood | 3584 | 40.73 | 5.71 | 7 | 8 | 2024-25 33 (76) | 2025-26 5 (21) | 12.00 |
-| Levi Morant | 3506 | 39.84 | 5.77 | 10 | 13 | 2024-25 32 (75) | 2025-26 5 (20) | 11.50 |
-| Alexander Chaban | 3499 | 39.76 | 5.82 | 8 | 15 | 2024-25 2 (69) | 2024-25 15 (17) | 12.02 |
-| Ethan Ellsworth | 3460 | 39.32 | 5.80 | 8 | 11 | 2024-25 26 (76) | 2024-25 29 (13) | 10.51 |
-| Julius Long | 3453 | 39.24 | 6.19 | 9 | 12 | 2025-26 19 (75) | 2025-26 34 (18) | 11.98 |
-| Dylan Reid | 3408 | 38.73 | 6.14 | 6 | 9 | 2026-27 9 (71) | 2024-25 3 (20) | 10.58 |
+| Ryan Donlan | 4147 | 46.60 | 4.48 | 14 | 6 | 2025-26 33 (103) | 2024-25 8 (19) | 15.09 |
+| Justin Miller | 4046 | 45.46 | 4.34 | 20 | 5 | 2024-25 24 (80) | 2025-26 14 (22) | 11.51 |
+| Drake Byrd | 3691 | 41.47 | 5.28 | 10 | 4 | 2026-27 2 (82) | 2025-26 18 (16) | 11.89 |
+| Ryan Houseman | 3684 | 41.39 | 5.48 | 9 | 11 | 2024-25 22 (81) | 2024-25 6 (22) | 13.20 |
+| Luke Lockwood | 3634 | 40.83 | 5.67 | 7 | 8 | 2024-25 33 (76) | 2025-26 5 (21) | 11.97 |
+| Levi Morant | 3553 | 39.92 | 5.74 | 10 | 13 | 2024-25 32 (75) | 2025-26 5 (20) | 11.46 |
+| Alexander Chaban | 3525 | 39.61 | 5.86 | 8 | 15 | 2024-25 2 (69) | 2024-25 15 (17) | 12.04 |
+| Ethan Ellsworth | 3500 | 39.33 | 5.78 | 8 | 11 | 2024-25 26 (76) | 2024-25 29 (13) | 10.45 |
+| Julius Long | 3489 | 39.20 | 6.19 | 9 | 12 | 2025-26 19 (75) | 2025-26 34 (18) | 11.92 |
+| Dylan Reid | 3428 | 38.52 | 6.18 | 6 | 10 | 2026-27 9 (71) | 2024-25 3 (20) | 10.70 |
 
 </details>
 
@@ -279,16 +280,16 @@ Use this table to see how often each manager landed in the top or bottom scoring
 
 | Manager | Top 1 | Top 3 | Top 5 | Bottom 5 | Bottom 3 | Bottom 1 |
 |---|---:|---:|---:|---:|---:|---:|
-| Justin Miller | 22.7% | 43.2% | 72.7% | 27.3% | 17.0% | 5.7% |
-| Ryan Donlan | 14.8% | 44.3% | 68.2% | 31.8% | 20.5% | 6.8% |
-| Drake Byrd | 11.4% | 30.7% | 55.7% | 44.3% | 25.0% | 4.5% |
-| Levi Morant | 11.4% | 22.7% | 46.6% | 53.4% | 28.4% | 14.8% |
-| Ryan Houseman | 10.2% | 31.8% | 53.4% | 46.6% | 29.5% | 12.5% |
-| Julius Long | 10.2% | 20.5% | 38.6% | 61.4% | 40.9% | 13.6% |
-| Alexander Chaban | 9.1% | 28.4% | 47.7% | 52.3% | 35.2% | 17.0% |
-| Ethan Ellsworth | 9.1% | 26.1% | 48.9% | 51.1% | 34.1% | 12.5% |
-| Luke Lockwood | 8.0% | 33.0% | 47.7% | 52.3% | 36.4% | 9.1% |
-| Dylan Reid | 6.8% | 29.5% | 37.5% | 62.5% | 44.3% | 10.2% |
+| Justin Miller | 22.5% | 42.7% | 71.9% | 28.1% | 16.9% | 5.6% |
+| Ryan Donlan | 15.7% | 44.9% | 68.5% | 31.5% | 20.2% | 6.7% |
+| Drake Byrd | 11.2% | 30.3% | 55.1% | 44.9% | 25.8% | 4.5% |
+| Levi Morant | 11.2% | 23.6% | 47.2% | 52.8% | 28.1% | 14.6% |
+| Ryan Houseman | 10.1% | 31.5% | 53.9% | 46.1% | 29.2% | 12.4% |
+| Julius Long | 10.1% | 20.2% | 38.2% | 61.8% | 40.4% | 13.5% |
+| Alexander Chaban | 9.0% | 28.1% | 47.2% | 52.8% | 36.0% | 16.9% |
+| Ethan Ellsworth | 9.0% | 25.8% | 49.4% | 50.6% | 33.7% | 12.4% |
+| Luke Lockwood | 7.9% | 33.7% | 48.3% | 51.7% | 36.0% | 9.0% |
+| Dylan Reid | 6.7% | 29.2% | 37.1% | 62.9% | 44.9% | 11.2% |
 
 </details>
 
@@ -310,8 +311,8 @@ Use this table to see the longest H2H winning and losing runs across the full li
 |---|---:|---:|---:|---:|
 | Ryan Donlan | 16 | 2025-26 28 to 2026-27 5 | 6 | 2026-27 6-11 |
 | Justin Miller | 8 | 2024-25 24-31 | 4 | 2025-26 5-8 |
-| Levi Morant | 7 | 2024-25 1-7 | 5 | 2024-25 8-12, 2026-27 8-12 |
 | Luke Lockwood | 7 | 2024-25 27-33 | 5 | 2024-25 1-5 |
+| Levi Morant | 7 | 2024-25 1-7 | 6 | 2026-27 8-13 |
 | Ryan Houseman | 6 | 2025-26 35 to 2026-27 2 | 4 | 2024-25 37 to 2025-26 2, 2025-26 13-16, 2025-26 31-34 |
 | Alexander Chaban | 6 | 2025-26 20-25, 2026-27 6-11 | 15 | 2025-26 26 to 2026-27 2 |
 | Drake Byrd | 4 | 2025-26 28-31, 2025-26 38 to 2026-27 3 | 5 | 2025-26 17-21 |
@@ -358,7 +359,7 @@ Use this table as the live career superlatives board through the active-season c
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
 
-- Awards include 2026-27 results through GW12 and will change as the season progresses.
+- Awards include 2026-27 results through GW13 and will change as the season progresses.
 - Ties are shown as multiple managers in the same row.
 - Raw totals and rate statistics include every completed career gameweek currently available.
 
@@ -366,15 +367,15 @@ Use this table as the live career superlatives board through the active-season c
 
 | Award | Manager | Value | Notes |
 |---|---:|---:|---:|
-| Cumulative Table Leader | Ryan Donlan | 181 | Most combined H2H table points. |
-| Most Wins | Ryan Donlan | 60 | Most combined H2H wins. |
-| Total PF King | Ryan Donlan | 4084 | Most total starter points scored. |
-| Best PF/GW | Ryan Donlan | 46.41 | Best live career scoring average. |
+| Cumulative Table Leader | Ryan Donlan | 184 | Most combined H2H table points. |
+| Most Wins | Ryan Donlan | 61 | Most combined H2H wins. |
+| Total PF King | Ryan Donlan | 4147 | Most total starter points scored. |
+| Best PF/GW | Ryan Donlan | 46.60 | Best live career scoring average. |
 | Most Weekly Top Scores | Justin Miller | 20 | Most weeks finishing as the league's top scorer. |
-| Most Top-5 Weeks | Justin Miller | 72.7% (64/88) | Best broad week-to-week scoring band. |
+| Most Top-5 Weeks | Justin Miller | 71.9% (64/89) | Best broad week-to-week scoring band. |
 | Longest Win Streak | Ryan Donlan | 16 | Longest run of consecutive H2H wins, allowing streaks to span seasons. |
 | Lineal Belt Reigns | Ryan Donlan | 7 | Most distinct career lineal belt reigns. |
-| Boom/Bust Scorer | Ryan Donlan | 15.07 | Highest weekly scoring standard deviation. |
+| Boom/Bust Scorer | Ryan Donlan | 15.09 | Highest weekly scoring standard deviation. |
 | Most Improved PF/GW | Dylan Reid | +7.2 | Largest scoring-average gain from 2024-25 to 2025-26. |
 | Biggest Rank Jump | Dylan Reid | +4 | Positive means the 2025-26 rank is better than the 2024-25 rank. |
 
