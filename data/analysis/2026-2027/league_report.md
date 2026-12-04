@@ -63,7 +63,7 @@ Ranking snapshot through GW13. League rank compares total points-for with other 
 
 ### Global ranking history
 
-Ranks and percentiles are cumulative through each gameweek; changes compare with the previous GW. Percentile changes are percentage points (pp). GW6 manager ranks are estimates from GW5/GW7 ranks and relative GW6/GW7 scores, marked ~ and shown as hollow points with dashed lines. Changes involving an estimate are left blank. GW3 and GW4 manager ranks were not saved. Future snapshots will be retained automatically.
+Ranks and percentiles are cumulative through each gameweek; changes compare with the previous GW. Percentile changes are percentage points (pp). GW3 and GW4 manager ranks were not saved. Future snapshots will be retained automatically.
 
 <div class="global-history" data-global-history>
 <div class="global-history-controls" role="group" aria-label="Explore ranking history">
@@ -171,30 +171,30 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 </div>
 <div data-global-week-panel="7" hidden>
 <div class="table-wrap"><table class="global-history-table"><thead><tr><th>Manager</th><th>Global rank</th><th>Rank change</th><th>Percentile</th><th>% change</th></tr></thead><tbody>
-<tr><td data-label="Manager">Ryan Donlan</td><td data-label="Global rank">426 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">98.9%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Justin Miller</td><td data-label="Global rank">8,836 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">77.9%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Luke Lockwood</td><td data-label="Global rank">10,071 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">74.8%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Alexander Chaban</td><td data-label="Global rank">13,931 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">65.2%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Drake Byrd</td><td data-label="Global rank">15,062 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">62.4%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Julius Long</td><td data-label="Global rank">16,576 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">58.6%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Dylan Reid</td><td data-label="Global rank">22,969 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">42.6%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Ethan Ellsworth</td><td data-label="Global rank">24,530 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">38.7%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Levi Morant</td><td data-label="Global rank">24,929 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">37.7%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Ryan Houseman</td><td data-label="Global rank">26,070 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">34.9%</td><td data-label="% change">—</td></tr>
+<tr><td data-label="Manager">Ryan Donlan</td><td data-label="Global rank">426 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 695</span></td><td data-label="Percentile">98.9%</td><td data-label="% change"><span class="global-history-delta">↑ 1.7 pp</span></td></tr>
+<tr><td data-label="Manager">Justin Miller</td><td data-label="Global rank">8,836 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 3,003</span></td><td data-label="Percentile">77.9%</td><td data-label="% change"><span class="global-history-delta">↑ 7.5 pp</span></td></tr>
+<tr><td data-label="Manager">Luke Lockwood</td><td data-label="Global rank">10,071 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 441</span></td><td data-label="Percentile">74.8%</td><td data-label="% change"><span class="global-history-delta">↓ 1.1 pp</span></td></tr>
+<tr><td data-label="Manager">Alexander Chaban</td><td data-label="Global rank">13,931 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 3,166</span></td><td data-label="Percentile">65.2%</td><td data-label="% change"><span class="global-history-delta">↑ 7.9 pp</span></td></tr>
+<tr><td data-label="Manager">Drake Byrd</td><td data-label="Global rank">15,062 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 466</span></td><td data-label="Percentile">62.4%</td><td data-label="% change"><span class="global-history-delta">↓ 1.2 pp</span></td></tr>
+<tr><td data-label="Manager">Julius Long</td><td data-label="Global rank">16,576 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,321</span></td><td data-label="Percentile">58.6%</td><td data-label="% change"><span class="global-history-delta">↓ 5.8 pp</span></td></tr>
+<tr><td data-label="Manager">Dylan Reid</td><td data-label="Global rank">22,969 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 5,555</span></td><td data-label="Percentile">42.6%</td><td data-label="% change"><span class="global-history-delta">↑ 13.9 pp</span></td></tr>
+<tr><td data-label="Manager">Ethan Ellsworth</td><td data-label="Global rank">24,530 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 3,149</span></td><td data-label="Percentile">38.7%</td><td data-label="% change"><span class="global-history-delta">↓ 7.9 pp</span></td></tr>
+<tr><td data-label="Manager">Levi Morant</td><td data-label="Global rank">24,929 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 569</span></td><td data-label="Percentile">37.7%</td><td data-label="% change"><span class="global-history-delta">↓ 1.4 pp</span></td></tr>
+<tr><td data-label="Manager">Ryan Houseman</td><td data-label="Global rank">26,070 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 2,741</span></td><td data-label="Percentile">34.9%</td><td data-label="% change"><span class="global-history-delta">↑ 6.8 pp</span></td></tr>
 </tbody></table></div>
 </div>
 <div data-global-week-panel="6" hidden>
 <div class="table-wrap"><table class="global-history-table"><thead><tr><th>Manager</th><th>Global rank</th><th>Rank change</th><th>Percentile</th><th>% change</th></tr></thead><tbody>
-<tr><td data-label="Manager">Ryan Donlan (est.)</td><td data-label="Global rank">~1,100 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~97.2%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Luke Lockwood (est.)</td><td data-label="Global rank">~9,600 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~75.9%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Justin Miller (est.)</td><td data-label="Global rank">~11,800 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~70.4%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Julius Long (est.)</td><td data-label="Global rank">~14,300 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~64.4%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Drake Byrd (est.)</td><td data-label="Global rank">~14,600 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~63.5%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Alexander Chaban (est.)</td><td data-label="Global rank">~17,100 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~57.3%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Ethan Ellsworth (est.)</td><td data-label="Global rank">~21,400 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~46.6%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Levi Morant (est.)</td><td data-label="Global rank">~24,400 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~39.1%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Dylan Reid (est.)</td><td data-label="Global rank">~28,500 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~28.7%</td><td data-label="% change">—</td></tr>
-<tr><td data-label="Manager">Ryan Houseman (est.)</td><td data-label="Global rank">~28,800 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~28.0%</td><td data-label="% change">—</td></tr>
+<tr><td data-label="Manager">Ryan Donlan</td><td data-label="Global rank">1,121 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,091</span></td><td data-label="Percentile">97.2%</td><td data-label="% change"><span class="global-history-delta">↓ 2.7 pp</span></td></tr>
+<tr><td data-label="Manager">Luke Lockwood</td><td data-label="Global rank">9,630 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 5,112</span></td><td data-label="Percentile">75.9%</td><td data-label="% change"><span class="global-history-delta">↑ 12.8 pp</span></td></tr>
+<tr><td data-label="Manager">Justin Miller</td><td data-label="Global rank">11,839 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 5,267</span></td><td data-label="Percentile">70.4%</td><td data-label="% change"><span class="global-history-delta">↓ 13.2 pp</span></td></tr>
+<tr><td data-label="Manager">Julius Long</td><td data-label="Global rank">14,255 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 7,253</span></td><td data-label="Percentile">64.4%</td><td data-label="% change"><span class="global-history-delta">↑ 18.1 pp</span></td></tr>
+<tr><td data-label="Manager">Drake Byrd</td><td data-label="Global rank">14,596 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 6,120</span></td><td data-label="Percentile">63.5%</td><td data-label="% change"><span class="global-history-delta">↓ 15.3 pp</span></td></tr>
+<tr><td data-label="Manager">Alexander Chaban</td><td data-label="Global rank">17,097 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,905</span></td><td data-label="Percentile">57.3%</td><td data-label="% change"><span class="global-history-delta">↑ 4.8 pp</span></td></tr>
+<tr><td data-label="Manager">Ethan Ellsworth</td><td data-label="Global rank">21,381 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,872</span></td><td data-label="Percentile">46.6%</td><td data-label="% change"><span class="global-history-delta">↓ 7.2 pp</span></td></tr>
+<tr><td data-label="Manager">Levi Morant</td><td data-label="Global rank">24,360 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,356</span></td><td data-label="Percentile">39.1%</td><td data-label="% change"><span class="global-history-delta">↓ 5.9 pp</span></td></tr>
+<tr><td data-label="Manager">Dylan Reid</td><td data-label="Global rank">28,524 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 4,691</span></td><td data-label="Percentile">28.7%</td><td data-label="% change"><span class="global-history-delta">↑ 11.7 pp</span></td></tr>
+<tr><td data-label="Manager">Ryan Houseman</td><td data-label="Global rank">28,811 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 5,825</span></td><td data-label="Percentile">28.0%</td><td data-label="% change"><span class="global-history-delta">↓ 14.6 pp</span></td></tr>
 </tbody></table></div>
 </div>
 <div data-global-week-panel="5" hidden>
@@ -238,8 +238,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">10</td><td data-label="Manager rank">7,403 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 3,246</span></td><td data-label="Percentile">81.5%</td><td data-label="% change"><span class="global-history-delta">↑ 8.1 pp</span></td></tr>
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">9</td><td data-label="Manager rank">10,649 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 341</span></td><td data-label="Percentile">73.4%</td><td data-label="% change"><span class="global-history-delta">↓ 0.9 pp</span></td></tr>
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">8</td><td data-label="Manager rank">10,308 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 3,623</span></td><td data-label="Percentile">74.3%</td><td data-label="% change"><span class="global-history-delta">↑ 9.1 pp</span></td></tr>
-<tr data-global-manager-row="Alexander Chaban"><td data-label="GW">7</td><td data-label="Manager rank">13,931 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">65.2%</td><td data-label="% change">—</td></tr>
-<tr data-global-manager-row="Alexander Chaban"><td data-label="GW">6 (est.)</td><td data-label="Manager rank">~17,100 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~57.3%</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Alexander Chaban"><td data-label="GW">7</td><td data-label="Manager rank">13,931 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 3,166</span></td><td data-label="Percentile">65.2%</td><td data-label="% change"><span class="global-history-delta">↑ 7.9 pp</span></td></tr>
+<tr data-global-manager-row="Alexander Chaban"><td data-label="GW">6</td><td data-label="Manager rank">17,097 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,905</span></td><td data-label="Percentile">57.3%</td><td data-label="% change"><span class="global-history-delta">↑ 4.8 pp</span></td></tr>
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">5</td><td data-label="Manager rank">19,002 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">52.5%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
@@ -249,8 +249,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">10</td><td data-label="Manager rank">10,755 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 4,231</span></td><td data-label="Percentile">73.1%</td><td data-label="% change"><span class="global-history-delta">↑ 10.6 pp</span></td></tr>
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">9</td><td data-label="Manager rank">14,986 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,044</span></td><td data-label="Percentile">62.6%</td><td data-label="% change"><span class="global-history-delta">↑ 2.6 pp</span></td></tr>
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">8</td><td data-label="Manager rank">16,030 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 968</span></td><td data-label="Percentile">60.0%</td><td data-label="% change"><span class="global-history-delta">↓ 2.4 pp</span></td></tr>
-<tr data-global-manager-row="Drake Byrd"><td data-label="GW">7</td><td data-label="Manager rank">15,062 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">62.4%</td><td data-label="% change">—</td></tr>
-<tr data-global-manager-row="Drake Byrd"><td data-label="GW">6 (est.)</td><td data-label="Manager rank">~14,600 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~63.5%</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Drake Byrd"><td data-label="GW">7</td><td data-label="Manager rank">15,062 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 466</span></td><td data-label="Percentile">62.4%</td><td data-label="% change"><span class="global-history-delta">↓ 1.2 pp</span></td></tr>
+<tr data-global-manager-row="Drake Byrd"><td data-label="GW">6</td><td data-label="Manager rank">14,596 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 6,120</span></td><td data-label="Percentile">63.5%</td><td data-label="% change"><span class="global-history-delta">↓ 15.3 pp</span></td></tr>
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">5</td><td data-label="Manager rank">8,476 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">78.8%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
@@ -260,8 +260,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">10</td><td data-label="Manager rank">9,513 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 3,416</span></td><td data-label="Percentile">76.2%</td><td data-label="% change"><span class="global-history-delta">↓ 8.5 pp</span></td></tr>
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">9</td><td data-label="Manager rank">6,097 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 8,113</span></td><td data-label="Percentile">84.8%</td><td data-label="% change"><span class="global-history-delta">↑ 20.3 pp</span></td></tr>
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">8</td><td data-label="Manager rank">14,210 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 8,759</span></td><td data-label="Percentile">64.5%</td><td data-label="% change"><span class="global-history-delta">↑ 21.9 pp</span></td></tr>
-<tr data-global-manager-row="Dylan Reid"><td data-label="GW">7</td><td data-label="Manager rank">22,969 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">42.6%</td><td data-label="% change">—</td></tr>
-<tr data-global-manager-row="Dylan Reid"><td data-label="GW">6 (est.)</td><td data-label="Manager rank">~28,500 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~28.7%</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Dylan Reid"><td data-label="GW">7</td><td data-label="Manager rank">22,969 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 5,555</span></td><td data-label="Percentile">42.6%</td><td data-label="% change"><span class="global-history-delta">↑ 13.9 pp</span></td></tr>
+<tr data-global-manager-row="Dylan Reid"><td data-label="GW">6</td><td data-label="Manager rank">28,524 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 4,691</span></td><td data-label="Percentile">28.7%</td><td data-label="% change"><span class="global-history-delta">↑ 11.7 pp</span></td></tr>
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">5</td><td data-label="Manager rank">33,215 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">17.0%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
@@ -271,8 +271,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">10</td><td data-label="Manager rank">23,613 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 743</span></td><td data-label="Percentile">41.0%</td><td data-label="% change"><span class="global-history-delta">↑ 1.9 pp</span></td></tr>
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">9</td><td data-label="Manager rank">24,356 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 2,563</span></td><td data-label="Percentile">39.2%</td><td data-label="% change"><span class="global-history-delta">↑ 6.4 pp</span></td></tr>
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">8</td><td data-label="Manager rank">26,919 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,389</span></td><td data-label="Percentile">32.8%</td><td data-label="% change"><span class="global-history-delta">↓ 6.0 pp</span></td></tr>
-<tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">7</td><td data-label="Manager rank">24,530 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">38.7%</td><td data-label="% change">—</td></tr>
-<tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">6 (est.)</td><td data-label="Manager rank">~21,400 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~46.6%</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">7</td><td data-label="Manager rank">24,530 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 3,149</span></td><td data-label="Percentile">38.7%</td><td data-label="% change"><span class="global-history-delta">↓ 7.9 pp</span></td></tr>
+<tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">6</td><td data-label="Manager rank">21,381 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,872</span></td><td data-label="Percentile">46.6%</td><td data-label="% change"><span class="global-history-delta">↓ 7.2 pp</span></td></tr>
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">5</td><td data-label="Manager rank">18,509 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">53.8%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
@@ -282,8 +282,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Julius Long"><td data-label="GW">10</td><td data-label="Manager rank">25,388 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 5,384</span></td><td data-label="Percentile">36.6%</td><td data-label="% change"><span class="global-history-delta">↓ 13.4 pp</span></td></tr>
 <tr data-global-manager-row="Julius Long"><td data-label="GW">9</td><td data-label="Manager rank">20,004 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 89</span></td><td data-label="Percentile">50.0%</td><td data-label="% change"><span class="global-history-delta">↑ 0.2 pp</span></td></tr>
 <tr data-global-manager-row="Julius Long"><td data-label="GW">8</td><td data-label="Manager rank">20,093 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 3,517</span></td><td data-label="Percentile">49.8%</td><td data-label="% change"><span class="global-history-delta">↓ 8.8 pp</span></td></tr>
-<tr data-global-manager-row="Julius Long"><td data-label="GW">7</td><td data-label="Manager rank">16,576 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">58.6%</td><td data-label="% change">—</td></tr>
-<tr data-global-manager-row="Julius Long"><td data-label="GW">6 (est.)</td><td data-label="Manager rank">~14,300 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~64.4%</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Julius Long"><td data-label="GW">7</td><td data-label="Manager rank">16,576 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,321</span></td><td data-label="Percentile">58.6%</td><td data-label="% change"><span class="global-history-delta">↓ 5.8 pp</span></td></tr>
+<tr data-global-manager-row="Julius Long"><td data-label="GW">6</td><td data-label="Manager rank">14,255 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 7,253</span></td><td data-label="Percentile">64.4%</td><td data-label="% change"><span class="global-history-delta">↑ 18.1 pp</span></td></tr>
 <tr data-global-manager-row="Julius Long"><td data-label="GW">5</td><td data-label="Manager rank">21,508 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">46.3%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Julius Long"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Julius Long"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
@@ -293,8 +293,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">10</td><td data-label="Manager rank">8,582 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,129</span></td><td data-label="Percentile">78.6%</td><td data-label="% change"><span class="global-history-delta">↓ 2.8 pp</span></td></tr>
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">9</td><td data-label="Manager rank">7,453 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,155</span></td><td data-label="Percentile">81.4%</td><td data-label="% change"><span class="global-history-delta">↓ 5.4 pp</span></td></tr>
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">8</td><td data-label="Manager rank">5,298 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 3,538</span></td><td data-label="Percentile">86.8%</td><td data-label="% change"><span class="global-history-delta">↑ 8.8 pp</span></td></tr>
-<tr data-global-manager-row="Justin Miller"><td data-label="GW">7</td><td data-label="Manager rank">8,836 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">77.9%</td><td data-label="% change">—</td></tr>
-<tr data-global-manager-row="Justin Miller"><td data-label="GW">6 (est.)</td><td data-label="Manager rank">~11,800 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~70.4%</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Justin Miller"><td data-label="GW">7</td><td data-label="Manager rank">8,836 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 3,003</span></td><td data-label="Percentile">77.9%</td><td data-label="% change"><span class="global-history-delta">↑ 7.5 pp</span></td></tr>
+<tr data-global-manager-row="Justin Miller"><td data-label="GW">6</td><td data-label="Manager rank">11,839 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 5,267</span></td><td data-label="Percentile">70.4%</td><td data-label="% change"><span class="global-history-delta">↓ 13.2 pp</span></td></tr>
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">5</td><td data-label="Manager rank">6,572 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">83.6%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
@@ -304,8 +304,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">10</td><td data-label="Manager rank">26,549 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 16</span></td><td data-label="Percentile">33.7%</td><td data-label="% change"><span class="global-history-delta">↑ 0.0 pp</span></td></tr>
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">9</td><td data-label="Manager rank">26,565 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 322</span></td><td data-label="Percentile">33.6%</td><td data-label="% change"><span class="global-history-delta">↓ 0.8 pp</span></td></tr>
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">8</td><td data-label="Manager rank">26,243 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,314</span></td><td data-label="Percentile">34.4%</td><td data-label="% change"><span class="global-history-delta">↓ 3.3 pp</span></td></tr>
-<tr data-global-manager-row="Levi Morant"><td data-label="GW">7</td><td data-label="Manager rank">24,929 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">37.7%</td><td data-label="% change">—</td></tr>
-<tr data-global-manager-row="Levi Morant"><td data-label="GW">6 (est.)</td><td data-label="Manager rank">~24,400 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~39.1%</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Levi Morant"><td data-label="GW">7</td><td data-label="Manager rank">24,929 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 569</span></td><td data-label="Percentile">37.7%</td><td data-label="% change"><span class="global-history-delta">↓ 1.4 pp</span></td></tr>
+<tr data-global-manager-row="Levi Morant"><td data-label="GW">6</td><td data-label="Manager rank">24,360 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,356</span></td><td data-label="Percentile">39.1%</td><td data-label="% change"><span class="global-history-delta">↓ 5.9 pp</span></td></tr>
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">5</td><td data-label="Manager rank">22,004 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">45.0%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
@@ -315,8 +315,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">10</td><td data-label="Manager rank">8,329 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 3,546</span></td><td data-label="Percentile">79.2%</td><td data-label="% change"><span class="global-history-delta">↑ 8.9 pp</span></td></tr>
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">9</td><td data-label="Manager rank">11,875 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,985</span></td><td data-label="Percentile">70.3%</td><td data-label="% change"><span class="global-history-delta">↑ 5.0 pp</span></td></tr>
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">8</td><td data-label="Manager rank">13,860 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 3,789</span></td><td data-label="Percentile">65.4%</td><td data-label="% change"><span class="global-history-delta">↓ 9.5 pp</span></td></tr>
-<tr data-global-manager-row="Luke Lockwood"><td data-label="GW">7</td><td data-label="Manager rank">10,071 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">74.8%</td><td data-label="% change">—</td></tr>
-<tr data-global-manager-row="Luke Lockwood"><td data-label="GW">6 (est.)</td><td data-label="Manager rank">~9,600 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~75.9%</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Luke Lockwood"><td data-label="GW">7</td><td data-label="Manager rank">10,071 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 441</span></td><td data-label="Percentile">74.8%</td><td data-label="% change"><span class="global-history-delta">↓ 1.1 pp</span></td></tr>
+<tr data-global-manager-row="Luke Lockwood"><td data-label="GW">6</td><td data-label="Manager rank">9,630 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 5,112</span></td><td data-label="Percentile">75.9%</td><td data-label="% change"><span class="global-history-delta">↑ 12.8 pp</span></td></tr>
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">5</td><td data-label="Manager rank">14,742 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">63.2%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
@@ -326,8 +326,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">10</td><td data-label="Manager rank">5,148 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,720</span></td><td data-label="Percentile">87.1%</td><td data-label="% change"><span class="global-history-delta">↓ 6.8 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">9</td><td data-label="Manager rank">2,428 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,078</span></td><td data-label="Percentile">93.9%</td><td data-label="% change"><span class="global-history-delta">↓ 2.7 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">8</td><td data-label="Manager rank">1,350 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 924</span></td><td data-label="Percentile">96.6%</td><td data-label="% change"><span class="global-history-delta">↓ 2.3 pp</span></td></tr>
-<tr data-global-manager-row="Ryan Donlan"><td data-label="GW">7</td><td data-label="Manager rank">426 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">98.9%</td><td data-label="% change">—</td></tr>
-<tr data-global-manager-row="Ryan Donlan"><td data-label="GW">6 (est.)</td><td data-label="Manager rank">~1,100 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~97.2%</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Ryan Donlan"><td data-label="GW">7</td><td data-label="Manager rank">426 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 695</span></td><td data-label="Percentile">98.9%</td><td data-label="% change"><span class="global-history-delta">↑ 1.7 pp</span></td></tr>
+<tr data-global-manager-row="Ryan Donlan"><td data-label="GW">6</td><td data-label="Manager rank">1,121 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,091</span></td><td data-label="Percentile">97.2%</td><td data-label="% change"><span class="global-history-delta">↓ 2.7 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">5</td><td data-label="Manager rank">30 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">99.9%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
@@ -337,8 +337,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Ryan Houseman"><td data-label="GW">10</td><td data-label="Manager rank">21,868 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,486</span></td><td data-label="Percentile">45.4%</td><td data-label="% change"><span class="global-history-delta">↓ 3.7 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Houseman"><td data-label="GW">9</td><td data-label="Manager rank">20,382 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 4,727</span></td><td data-label="Percentile">49.1%</td><td data-label="% change"><span class="global-history-delta">↓ 11.8 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Houseman"><td data-label="GW">8</td><td data-label="Manager rank">15,655 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 10,415</span></td><td data-label="Percentile">60.9%</td><td data-label="% change"><span class="global-history-delta">↑ 26.0 pp</span></td></tr>
-<tr data-global-manager-row="Ryan Houseman"><td data-label="GW">7</td><td data-label="Manager rank">26,070 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">34.9%</td><td data-label="% change">—</td></tr>
-<tr data-global-manager-row="Ryan Houseman"><td data-label="GW">6 (est.)</td><td data-label="Manager rank">~28,800 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">~28.0%</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Ryan Houseman"><td data-label="GW">7</td><td data-label="Manager rank">26,070 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 2,741</span></td><td data-label="Percentile">34.9%</td><td data-label="% change"><span class="global-history-delta">↑ 6.8 pp</span></td></tr>
+<tr data-global-manager-row="Ryan Houseman"><td data-label="GW">6</td><td data-label="Manager rank">28,811 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 5,825</span></td><td data-label="Percentile">28.0%</td><td data-label="% change"><span class="global-history-delta">↓ 14.6 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Houseman"><td data-label="GW">5</td><td data-label="Manager rank">22,986 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">42.6%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Ryan Houseman"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Ryan Houseman"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
@@ -367,8 +367,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
 <text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
 <text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="126.4" x2="232.0" y2="116.0" />
-<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="116.0" x2="294.0" y2="98.6" />
+<line class="global-chart-line" x1="170.0" y1="126.4" x2="232.0" y2="116.0" />
+<line class="global-chart-line" x1="232.0" y1="116.0" x2="294.0" y2="98.6" />
 <line class="global-chart-line" x1="294.0" y1="98.6" x2="356.0" y2="78.6" />
 <line class="global-chart-line" x1="356.0" y1="78.6" x2="418.0" y2="80.5" />
 <line class="global-chart-line" x1="418.0" y1="80.5" x2="480.0" y2="62.7" />
@@ -376,7 +376,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-line" x1="542.0" y1="67.1" x2="604.0" y2="84.0" />
 <line class="global-chart-line" x1="604.0" y1="84.0" x2="666.0" y2="99.7" />
 <circle class="global-chart-point" cx="170.0" cy="126.4" r="4"><title>GW5: 52.5%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="116.0" r="4"><title>GW6: 57.3% (estimated)</title></circle>
+<circle class="global-chart-point" cx="232.0" cy="116.0" r="4"><title>GW6: 57.3%</title></circle>
 <circle class="global-chart-point" cx="294.0" cy="98.6" r="4"><title>GW7: 65.2%</title></circle>
 <circle class="global-chart-point" cx="356.0" cy="78.6" r="4"><title>GW8: 74.3%</title></circle>
 <circle class="global-chart-point" cx="418.0" cy="80.5" r="4"><title>GW9: 73.4%</title></circle>
@@ -386,7 +386,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <circle class="global-chart-point" cx="666.0" cy="99.7" r="4"><title>GW13: 64.7%</title></circle>
 </svg>
 </div>
-<p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
+<p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
 </div>
 <div data-global-manager-chart="Drake Byrd" hidden>
 <div class="global-percentile-chart">
@@ -412,8 +412,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
 <text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
 <text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="68.6" x2="232.0" y2="102.2" />
-<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="102.2" x2="294.0" y2="104.8" />
+<line class="global-chart-line" x1="170.0" y1="68.6" x2="232.0" y2="102.2" />
+<line class="global-chart-line" x1="232.0" y1="102.2" x2="294.0" y2="104.8" />
 <line class="global-chart-line" x1="294.0" y1="104.8" x2="356.0" y2="110.1" />
 <line class="global-chart-line" x1="356.0" y1="110.1" x2="418.0" y2="104.4" />
 <line class="global-chart-line" x1="418.0" y1="104.4" x2="480.0" y2="81.1" />
@@ -421,7 +421,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-line" x1="542.0" y1="74.3" x2="604.0" y2="63.5" />
 <line class="global-chart-line" x1="604.0" y1="63.5" x2="666.0" y2="71.3" />
 <circle class="global-chart-point" cx="170.0" cy="68.6" r="4"><title>GW5: 78.8%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="102.2" r="4"><title>GW6: 63.5% (estimated)</title></circle>
+<circle class="global-chart-point" cx="232.0" cy="102.2" r="4"><title>GW6: 63.5%</title></circle>
 <circle class="global-chart-point" cx="294.0" cy="104.8" r="4"><title>GW7: 62.4%</title></circle>
 <circle class="global-chart-point" cx="356.0" cy="110.1" r="4"><title>GW8: 60.0%</title></circle>
 <circle class="global-chart-point" cx="418.0" cy="104.4" r="4"><title>GW9: 62.6%</title></circle>
@@ -431,7 +431,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <circle class="global-chart-point" cx="666.0" cy="71.3" r="4"><title>GW13: 77.6%</title></circle>
 </svg>
 </div>
-<p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
+<p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
 </div>
 <div data-global-manager-chart="Dylan Reid" hidden>
 <div class="global-percentile-chart">
@@ -457,8 +457,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
 <text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
 <text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="204.5" x2="232.0" y2="178.8" />
-<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="178.8" x2="294.0" y2="148.2" />
+<line class="global-chart-line" x1="170.0" y1="204.5" x2="232.0" y2="178.8" />
+<line class="global-chart-line" x1="232.0" y1="178.8" x2="294.0" y2="148.2" />
 <line class="global-chart-line" x1="294.0" y1="148.2" x2="356.0" y2="100.1" />
 <line class="global-chart-line" x1="356.0" y1="100.1" x2="418.0" y2="55.5" />
 <line class="global-chart-line" x1="418.0" y1="55.5" x2="480.0" y2="74.3" />
@@ -466,7 +466,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-line" x1="542.0" y1="68.1" x2="604.0" y2="73.9" />
 <line class="global-chart-line" x1="604.0" y1="73.9" x2="666.0" y2="97.1" />
 <circle class="global-chart-point" cx="170.0" cy="204.5" r="4"><title>GW5: 17.0%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="178.8" r="4"><title>GW6: 28.7% (estimated)</title></circle>
+<circle class="global-chart-point" cx="232.0" cy="178.8" r="4"><title>GW6: 28.7%</title></circle>
 <circle class="global-chart-point" cx="294.0" cy="148.2" r="4"><title>GW7: 42.6%</title></circle>
 <circle class="global-chart-point" cx="356.0" cy="100.1" r="4"><title>GW8: 64.5%</title></circle>
 <circle class="global-chart-point" cx="418.0" cy="55.5" r="4"><title>GW9: 84.8%</title></circle>
@@ -476,7 +476,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <circle class="global-chart-point" cx="666.0" cy="97.1" r="4"><title>GW13: 65.9%</title></circle>
 </svg>
 </div>
-<p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
+<p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
 </div>
 <div data-global-manager-chart="Ethan Ellsworth" hidden>
 <div class="global-percentile-chart">
@@ -502,8 +502,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
 <text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
 <text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="123.7" x2="232.0" y2="139.5" />
-<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="139.5" x2="294.0" y2="156.8" />
+<line class="global-chart-line" x1="170.0" y1="123.7" x2="232.0" y2="139.5" />
+<line class="global-chart-line" x1="232.0" y1="139.5" x2="294.0" y2="156.8" />
 <line class="global-chart-line" x1="294.0" y1="156.8" x2="356.0" y2="169.9" />
 <line class="global-chart-line" x1="356.0" y1="169.9" x2="418.0" y2="155.9" />
 <line class="global-chart-line" x1="418.0" y1="155.9" x2="480.0" y2="151.8" />
@@ -511,7 +511,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-line" x1="542.0" y1="132.5" x2="604.0" y2="106.2" />
 <line class="global-chart-line" x1="604.0" y1="106.2" x2="666.0" y2="102.3" />
 <circle class="global-chart-point" cx="170.0" cy="123.7" r="4"><title>GW5: 53.8%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="139.5" r="4"><title>GW6: 46.6% (estimated)</title></circle>
+<circle class="global-chart-point" cx="232.0" cy="139.5" r="4"><title>GW6: 46.6%</title></circle>
 <circle class="global-chart-point" cx="294.0" cy="156.8" r="4"><title>GW7: 38.7%</title></circle>
 <circle class="global-chart-point" cx="356.0" cy="169.9" r="4"><title>GW8: 32.8%</title></circle>
 <circle class="global-chart-point" cx="418.0" cy="155.9" r="4"><title>GW9: 39.2%</title></circle>
@@ -521,7 +521,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <circle class="global-chart-point" cx="666.0" cy="102.3" r="4"><title>GW13: 63.5%</title></circle>
 </svg>
 </div>
-<p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
+<p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
 </div>
 <div data-global-manager-chart="Julius Long" hidden>
 <div class="global-percentile-chart">
@@ -547,8 +547,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
 <text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
 <text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="140.2" x2="232.0" y2="100.3" />
-<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="100.3" x2="294.0" y2="113.1" />
+<line class="global-chart-line" x1="170.0" y1="140.2" x2="232.0" y2="100.3" />
+<line class="global-chart-line" x1="232.0" y1="100.3" x2="294.0" y2="113.1" />
 <line class="global-chart-line" x1="294.0" y1="113.1" x2="356.0" y2="132.4" />
 <line class="global-chart-line" x1="356.0" y1="132.4" x2="418.0" y2="131.9" />
 <line class="global-chart-line" x1="418.0" y1="131.9" x2="480.0" y2="161.5" />
@@ -556,7 +556,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-line" x1="542.0" y1="158.6" x2="604.0" y2="160.8" />
 <line class="global-chart-line" x1="604.0" y1="160.8" x2="666.0" y2="160.8" />
 <circle class="global-chart-point" cx="170.0" cy="140.2" r="4"><title>GW5: 46.3%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="100.3" r="4"><title>GW6: 64.4% (estimated)</title></circle>
+<circle class="global-chart-point" cx="232.0" cy="100.3" r="4"><title>GW6: 64.4%</title></circle>
 <circle class="global-chart-point" cx="294.0" cy="113.1" r="4"><title>GW7: 58.6%</title></circle>
 <circle class="global-chart-point" cx="356.0" cy="132.4" r="4"><title>GW8: 49.8%</title></circle>
 <circle class="global-chart-point" cx="418.0" cy="131.9" r="4"><title>GW9: 50.0%</title></circle>
@@ -566,7 +566,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <circle class="global-chart-point" cx="666.0" cy="160.8" r="4"><title>GW13: 36.9%</title></circle>
 </svg>
 </div>
-<p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
+<p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
 </div>
 <div data-global-manager-chart="Justin Miller" hidden>
 <div class="global-percentile-chart">
@@ -592,8 +592,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
 <text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
 <text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="58.1" x2="232.0" y2="87.1" />
-<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="87.1" x2="294.0" y2="70.6" />
+<line class="global-chart-line" x1="170.0" y1="58.1" x2="232.0" y2="87.1" />
+<line class="global-chart-line" x1="232.0" y1="87.1" x2="294.0" y2="70.6" />
 <line class="global-chart-line" x1="294.0" y1="70.6" x2="356.0" y2="51.1" />
 <line class="global-chart-line" x1="356.0" y1="51.1" x2="418.0" y2="63.0" />
 <line class="global-chart-line" x1="418.0" y1="63.0" x2="480.0" y2="69.2" />
@@ -601,7 +601,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-line" x1="542.0" y1="70.4" x2="604.0" y2="70.5" />
 <line class="global-chart-line" x1="604.0" y1="70.5" x2="666.0" y2="74.9" />
 <circle class="global-chart-point" cx="170.0" cy="58.1" r="4"><title>GW5: 83.6%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="87.1" r="4"><title>GW6: 70.4% (estimated)</title></circle>
+<circle class="global-chart-point" cx="232.0" cy="87.1" r="4"><title>GW6: 70.4%</title></circle>
 <circle class="global-chart-point" cx="294.0" cy="70.6" r="4"><title>GW7: 77.9%</title></circle>
 <circle class="global-chart-point" cx="356.0" cy="51.1" r="4"><title>GW8: 86.8%</title></circle>
 <circle class="global-chart-point" cx="418.0" cy="63.0" r="4"><title>GW9: 81.4%</title></circle>
@@ -611,7 +611,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <circle class="global-chart-point" cx="666.0" cy="74.9" r="4"><title>GW13: 76.0%</title></circle>
 </svg>
 </div>
-<p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
+<p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
 </div>
 <div data-global-manager-chart="Levi Morant" hidden>
 <div class="global-percentile-chart">
@@ -637,8 +637,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
 <text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
 <text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="142.9" x2="232.0" y2="155.9" />
-<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="155.9" x2="294.0" y2="159.0" />
+<line class="global-chart-line" x1="170.0" y1="142.9" x2="232.0" y2="155.9" />
+<line class="global-chart-line" x1="232.0" y1="155.9" x2="294.0" y2="159.0" />
 <line class="global-chart-line" x1="294.0" y1="159.0" x2="356.0" y2="166.2" />
 <line class="global-chart-line" x1="356.0" y1="166.2" x2="418.0" y2="168.0" />
 <line class="global-chart-line" x1="418.0" y1="168.0" x2="480.0" y2="167.9" />
@@ -646,7 +646,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-line" x1="542.0" y1="161.6" x2="604.0" y2="177.5" />
 <line class="global-chart-line" x1="604.0" y1="177.5" x2="666.0" y2="163.6" />
 <circle class="global-chart-point" cx="170.0" cy="142.9" r="4"><title>GW5: 45.0%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="155.9" r="4"><title>GW6: 39.1% (estimated)</title></circle>
+<circle class="global-chart-point" cx="232.0" cy="155.9" r="4"><title>GW6: 39.1%</title></circle>
 <circle class="global-chart-point" cx="294.0" cy="159.0" r="4"><title>GW7: 37.7%</title></circle>
 <circle class="global-chart-point" cx="356.0" cy="166.2" r="4"><title>GW8: 34.4%</title></circle>
 <circle class="global-chart-point" cx="418.0" cy="168.0" r="4"><title>GW9: 33.6%</title></circle>
@@ -656,7 +656,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <circle class="global-chart-point" cx="666.0" cy="163.6" r="4"><title>GW13: 35.6%</title></circle>
 </svg>
 </div>
-<p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
+<p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
 </div>
 <div data-global-manager-chart="Luke Lockwood" hidden>
 <div class="global-percentile-chart">
@@ -682,8 +682,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
 <text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
 <text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="103.0" x2="232.0" y2="74.9" />
-<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="74.9" x2="294.0" y2="77.3" />
+<line class="global-chart-line" x1="170.0" y1="103.0" x2="232.0" y2="74.9" />
+<line class="global-chart-line" x1="232.0" y1="74.9" x2="294.0" y2="77.3" />
 <line class="global-chart-line" x1="294.0" y1="77.3" x2="356.0" y2="98.2" />
 <line class="global-chart-line" x1="356.0" y1="98.2" x2="418.0" y2="87.3" />
 <line class="global-chart-line" x1="418.0" y1="87.3" x2="480.0" y2="67.8" />
@@ -691,7 +691,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-line" x1="542.0" y1="73.1" x2="604.0" y2="80.1" />
 <line class="global-chart-line" x1="604.0" y1="80.1" x2="666.0" y2="65.9" />
 <circle class="global-chart-point" cx="170.0" cy="103.0" r="4"><title>GW5: 63.2%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="74.9" r="4"><title>GW6: 75.9% (estimated)</title></circle>
+<circle class="global-chart-point" cx="232.0" cy="74.9" r="4"><title>GW6: 75.9%</title></circle>
 <circle class="global-chart-point" cx="294.0" cy="77.3" r="4"><title>GW7: 74.8%</title></circle>
 <circle class="global-chart-point" cx="356.0" cy="98.2" r="4"><title>GW8: 65.4%</title></circle>
 <circle class="global-chart-point" cx="418.0" cy="87.3" r="4"><title>GW9: 70.3%</title></circle>
@@ -701,7 +701,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <circle class="global-chart-point" cx="666.0" cy="65.9" r="4"><title>GW13: 80.0%</title></circle>
 </svg>
 </div>
-<p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
+<p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
 </div>
 <div data-global-manager-chart="Ryan Donlan" hidden>
 <div class="global-percentile-chart">
@@ -727,8 +727,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
 <text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
 <text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="22.2" x2="232.0" y2="28.2" />
-<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="28.2" x2="294.0" y2="24.3" />
+<line class="global-chart-line" x1="170.0" y1="22.2" x2="232.0" y2="28.2" />
+<line class="global-chart-line" x1="232.0" y1="28.2" x2="294.0" y2="24.3" />
 <line class="global-chart-line" x1="294.0" y1="24.3" x2="356.0" y2="29.4" />
 <line class="global-chart-line" x1="356.0" y1="29.4" x2="418.0" y2="35.3" />
 <line class="global-chart-line" x1="418.0" y1="35.3" x2="480.0" y2="50.3" />
@@ -736,7 +736,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-line" x1="542.0" y1="56.8" x2="604.0" y2="40.8" />
 <line class="global-chart-line" x1="604.0" y1="40.8" x2="666.0" y2="30.0" />
 <circle class="global-chart-point" cx="170.0" cy="22.2" r="4"><title>GW5: 99.9%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="28.2" r="4"><title>GW6: 97.2% (estimated)</title></circle>
+<circle class="global-chart-point" cx="232.0" cy="28.2" r="4"><title>GW6: 97.2%</title></circle>
 <circle class="global-chart-point" cx="294.0" cy="24.3" r="4"><title>GW7: 98.9%</title></circle>
 <circle class="global-chart-point" cx="356.0" cy="29.4" r="4"><title>GW8: 96.6%</title></circle>
 <circle class="global-chart-point" cx="418.0" cy="35.3" r="4"><title>GW9: 93.9%</title></circle>
@@ -746,7 +746,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <circle class="global-chart-point" cx="666.0" cy="30.0" r="4"><title>GW13: 96.4%</title></circle>
 </svg>
 </div>
-<p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
+<p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
 </div>
 <div data-global-manager-chart="Ryan Houseman" hidden>
 <div class="global-percentile-chart">
@@ -772,8 +772,8 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
 <text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
 <text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="148.3" x2="232.0" y2="180.3" />
-<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="180.3" x2="294.0" y2="165.3" />
+<line class="global-chart-line" x1="170.0" y1="148.3" x2="232.0" y2="180.3" />
+<line class="global-chart-line" x1="232.0" y1="180.3" x2="294.0" y2="165.3" />
 <line class="global-chart-line" x1="294.0" y1="165.3" x2="356.0" y2="108.0" />
 <line class="global-chart-line" x1="356.0" y1="108.0" x2="418.0" y2="134.0" />
 <line class="global-chart-line" x1="418.0" y1="134.0" x2="480.0" y2="142.2" />
@@ -781,7 +781,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-line" x1="542.0" y1="124.5" x2="604.0" y2="100.4" />
 <line class="global-chart-line" x1="604.0" y1="100.4" x2="666.0" y2="98.3" />
 <circle class="global-chart-point" cx="170.0" cy="148.3" r="4"><title>GW5: 42.6%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="180.3" r="4"><title>GW6: 28.0% (estimated)</title></circle>
+<circle class="global-chart-point" cx="232.0" cy="180.3" r="4"><title>GW6: 28.0%</title></circle>
 <circle class="global-chart-point" cx="294.0" cy="165.3" r="4"><title>GW7: 34.9%</title></circle>
 <circle class="global-chart-point" cx="356.0" cy="108.0" r="4"><title>GW8: 60.9%</title></circle>
 <circle class="global-chart-point" cx="418.0" cy="134.0" r="4"><title>GW9: 49.1%</title></circle>
@@ -791,7 +791,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <circle class="global-chart-point" cx="666.0" cy="98.3" r="4"><title>GW13: 65.3%</title></circle>
 </svg>
 </div>
-<p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
+<p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
 </div>
 </div>
 <div data-global-panel="league" hidden>
@@ -859,7 +859,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 
 Percentile is the share of the comparison population at or below that global standing, rounded to one decimal place.
 
-[Source: DraftFPL.live global index](https://api.draftfpl.live/fpl/global-rank?season=2026-27&shard=529). Official FPL is used to verify every displayed points total; DraftFPL.live supplies the cross-league comparison population and rank.
+[Source: DraftFPL.live global index](https://api.draftfpl.live/fpl/global-rank?season=2026-27&shard=529). Official FPL is used to verify displayed points totals; the ranking history uses DraftFPL.live snapshots and retained league records.
 
 </details>
 
