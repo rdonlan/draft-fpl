@@ -1,6 +1,6 @@
 # BMS FPL Draft 26/27 League
 
-Official FPL Draft data last refreshed December 03, 2026 at 07:04 PM Eastern Standard Time.
+Official FPL Draft data last refreshed December 04, 2026 at 08:51 AM Eastern Standard Time.
 
 This page uses the same season-analysis layout as 2025–26 and 2024–25. Statistics update from completed official gameweeks.
 
@@ -40,26 +40,26 @@ Record, H2H points, points for/against, weekly average, and top/bottom score cou
 <details>
 <summary><h2>Global Rankings</h2></summary>
 
-**Verified against official FPL:** All ten team totals and the league total match official FPL through GW12. The latest completed gameweek is GW13; DraftFPL.live has not published that ranking snapshot yet.
+**Verified against official FPL:** All ten team totals and the league total match official FPL.
 
-Ranking snapshot through GW12. League rank compares total points-for with other 10-team official FPL Draft leagues. Individual rank compares each manager with all teams in those leagues, using points-for only.
+Ranking snapshot through GW13. League rank compares total points-for with other 10-team official FPL Draft leagues. Individual rank compares each manager with all teams in those leagues, using points-for only.
 
 | League PF | Global League Rank | Percentile | Top League PF | Gap To Top |
 |---|---|---|---|---|
-| 5,135 | 75 of 4,003 | 98.2% | 5,318 | 183 |
+| 5,521 | 70 of 4,003 | 98.3% | 5,718 | 197 |
 
 | Global Rank (40,030 teams) | Team | Manager | PF | Percentile |
 |---|---|---|---|---|
-| 3,419 | `***NoHaalandNoParty` | Ryan Donlan | 563 | 91.5% |
-| 7,553 | `Bruno’s Balebas` | Drake Byrd | 537 | 81.1% |
-| 8,826 | `Sue-nited FC**` | Justin Miller | 531 | 78.0% |
-| 9,448 | `Joao Bonito` | Dylan Reid | 528 | 76.4% |
-| 10,571 | `Into the WOODwork*` | Luke Lockwood | 523 | 73.6% |
-| 11,275 | `ChabosSpurs@Law` | Alexander Chaban | 520 | 71.8% |
-| 14,261 | `Szoboszlickin good` | Ryan Houseman | 508 | 64.4% |
-| 15,323 | `Thanksgiving Cherki` | Ethan Ellsworth | 504 | 61.7% |
-| 25,248 | `Amorim de mi vida` | Julius Long | 467 | 36.9% |
-| 28,286 | `*Saka It To Me Baby` | Levi Morant | 454 | 29.3% |
+| 1,448 | `***NoHaalandNoParty` | Ryan Donlan | 626 | 96.4% |
+| 7,992 | `Into the WOODwork*` | Luke Lockwood | 573 | 80.0% |
+| 8,979 | `Bruno’s Balebas` | Drake Byrd | 568 | 77.6% |
+| 9,620 | `Sue-nited FC**` | Justin Miller | 565 | 76.0% |
+| 13,664 | `Joao Bonito` | Dylan Reid | 548 | 65.9% |
+| 13,893 | `Szoboszlickin good` | Ryan Houseman | 547 | 65.3% |
+| 14,132 | `ChabosSpurs@Law` | Alexander Chaban | 546 | 64.7% |
+| 14,614 | `Thanksgiving Cherki` | Ethan Ellsworth | 544 | 63.5% |
+| 25,252 | `Amorim de mi vida` | Julius Long | 503 | 36.9% |
+| 25,763 | `*Saka It To Me Baby` | Levi Morant | 501 | 35.6% |
 
 ### Global ranking history
 
@@ -73,6 +73,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 </div>
 <div data-global-panel="week">
 <label class="global-manager-label" for="global-week-select">Gameweek <select id="global-week-select" data-global-week-select>
+<option value="13">GW13</option>
 <option value="12">GW12</option>
 <option value="11">GW11</option>
 <option value="10">GW10</option>
@@ -84,7 +85,21 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <option value="4">GW4</option>
 <option value="3">GW3</option>
 </select></label>
-<div data-global-week-panel="12">
+<div data-global-week-panel="13">
+<div class="table-wrap"><table class="global-history-table"><thead><tr><th>Manager</th><th>Global rank</th><th>Rank change</th><th>Percentile</th><th>% change</th></tr></thead><tbody>
+<tr><td data-label="Manager">Ryan Donlan</td><td data-label="Global rank">1,448 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,971</span></td><td data-label="Percentile">96.4%</td><td data-label="% change"><span class="global-history-delta">↑ 4.9 pp</span></td></tr>
+<tr><td data-label="Manager">Luke Lockwood</td><td data-label="Global rank">7,992 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 2,579</span></td><td data-label="Percentile">80.0%</td><td data-label="% change"><span class="global-history-delta">↑ 6.4 pp</span></td></tr>
+<tr><td data-label="Manager">Drake Byrd</td><td data-label="Global rank">8,979 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,426</span></td><td data-label="Percentile">77.6%</td><td data-label="% change"><span class="global-history-delta">↓ 3.6 pp</span></td></tr>
+<tr><td data-label="Manager">Justin Miller</td><td data-label="Global rank">9,620 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 794</span></td><td data-label="Percentile">76.0%</td><td data-label="% change"><span class="global-history-delta">↓ 2.0 pp</span></td></tr>
+<tr><td data-label="Manager">Dylan Reid</td><td data-label="Global rank">13,664 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 4,216</span></td><td data-label="Percentile">65.9%</td><td data-label="% change"><span class="global-history-delta">↓ 10.5 pp</span></td></tr>
+<tr><td data-label="Manager">Ryan Houseman</td><td data-label="Global rank">13,893 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 368</span></td><td data-label="Percentile">65.3%</td><td data-label="% change"><span class="global-history-delta">↑ 0.9 pp</span></td></tr>
+<tr><td data-label="Manager">Alexander Chaban</td><td data-label="Global rank">14,132 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,857</span></td><td data-label="Percentile">64.7%</td><td data-label="% change"><span class="global-history-delta">↓ 7.1 pp</span></td></tr>
+<tr><td data-label="Manager">Ethan Ellsworth</td><td data-label="Global rank">14,614 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 709</span></td><td data-label="Percentile">63.5%</td><td data-label="% change"><span class="global-history-delta">↑ 1.8 pp</span></td></tr>
+<tr><td data-label="Manager">Julius Long</td><td data-label="Global rank">25,252 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 4</span></td><td data-label="Percentile">36.9%</td><td data-label="% change"><span class="global-history-delta">↓ 0.0 pp</span></td></tr>
+<tr><td data-label="Manager">Levi Morant</td><td data-label="Global rank">25,763 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 2,523</span></td><td data-label="Percentile">35.6%</td><td data-label="% change"><span class="global-history-delta">↑ 6.3 pp</span></td></tr>
+</tbody></table></div>
+</div>
+<div data-global-week-panel="12" hidden>
 <div class="table-wrap"><table class="global-history-table"><thead><tr><th>Manager</th><th>Global rank</th><th>Rank change</th><th>Percentile</th><th>% change</th></tr></thead><tbody>
 <tr><td data-label="Manager">Ryan Donlan</td><td data-label="Global rank">3,419 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 2,906</span></td><td data-label="Percentile">91.5%</td><td data-label="% change"><span class="global-history-delta">↑ 7.3 pp</span></td></tr>
 <tr><td data-label="Manager">Drake Byrd</td><td data-label="Global rank">7,553 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,971</span></td><td data-label="Percentile">81.1%</td><td data-label="% change"><span class="global-history-delta">↑ 4.9 pp</span></td></tr>
@@ -217,6 +232,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <option value="Ryan Houseman">Ryan Houseman</option>
 </select></label>
 <div class="table-wrap"><table class="global-history-table"><thead><tr><th>GW</th><th>Manager rank</th><th>Rank change</th><th>Percentile</th><th>% change</th></tr></thead><tbody>
+<tr data-global-manager-row="Alexander Chaban"><td data-label="GW">13</td><td data-label="Manager rank">14,132 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,857</span></td><td data-label="Percentile">64.7%</td><td data-label="% change"><span class="global-history-delta">↓ 7.1 pp</span></td></tr>
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">12</td><td data-label="Manager rank">11,275 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 3,075</span></td><td data-label="Percentile">71.8%</td><td data-label="% change"><span class="global-history-delta">↓ 7.7 pp</span></td></tr>
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">11</td><td data-label="Manager rank">8,200 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 797</span></td><td data-label="Percentile">79.5%</td><td data-label="% change"><span class="global-history-delta">↓ 2.0 pp</span></td></tr>
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">10</td><td data-label="Manager rank">7,403 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 3,246</span></td><td data-label="Percentile">81.5%</td><td data-label="% change"><span class="global-history-delta">↑ 8.1 pp</span></td></tr>
@@ -227,6 +243,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">5</td><td data-label="Manager rank">19,002 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">52.5%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Drake Byrd"><td data-label="GW">13</td><td data-label="Manager rank">8,979 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,426</span></td><td data-label="Percentile">77.6%</td><td data-label="% change"><span class="global-history-delta">↓ 3.6 pp</span></td></tr>
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">12</td><td data-label="Manager rank">7,553 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,971</span></td><td data-label="Percentile">81.1%</td><td data-label="% change"><span class="global-history-delta">↑ 4.9 pp</span></td></tr>
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">11</td><td data-label="Manager rank">9,524 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,231</span></td><td data-label="Percentile">76.2%</td><td data-label="% change"><span class="global-history-delta">↑ 3.1 pp</span></td></tr>
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">10</td><td data-label="Manager rank">10,755 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 4,231</span></td><td data-label="Percentile">73.1%</td><td data-label="% change"><span class="global-history-delta">↑ 10.6 pp</span></td></tr>
@@ -237,6 +254,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">5</td><td data-label="Manager rank">8,476 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">78.8%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Dylan Reid"><td data-label="GW">13</td><td data-label="Manager rank">13,664 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 4,216</span></td><td data-label="Percentile">65.9%</td><td data-label="% change"><span class="global-history-delta">↓ 10.5 pp</span></td></tr>
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">12</td><td data-label="Manager rank">9,448 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,056</span></td><td data-label="Percentile">76.4%</td><td data-label="% change"><span class="global-history-delta">↓ 2.6 pp</span></td></tr>
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">11</td><td data-label="Manager rank">8,392 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,121</span></td><td data-label="Percentile">79.0%</td><td data-label="% change"><span class="global-history-delta">↑ 2.8 pp</span></td></tr>
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">10</td><td data-label="Manager rank">9,513 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 3,416</span></td><td data-label="Percentile">76.2%</td><td data-label="% change"><span class="global-history-delta">↓ 8.5 pp</span></td></tr>
@@ -247,6 +265,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">5</td><td data-label="Manager rank">33,215 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">17.0%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">13</td><td data-label="Manager rank">14,614 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 709</span></td><td data-label="Percentile">63.5%</td><td data-label="% change"><span class="global-history-delta">↑ 1.8 pp</span></td></tr>
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">12</td><td data-label="Manager rank">15,323 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 4,782</span></td><td data-label="Percentile">61.7%</td><td data-label="% change"><span class="global-history-delta">↑ 11.9 pp</span></td></tr>
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">11</td><td data-label="Manager rank">20,105 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 3,508</span></td><td data-label="Percentile">49.8%</td><td data-label="% change"><span class="global-history-delta">↑ 8.8 pp</span></td></tr>
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">10</td><td data-label="Manager rank">23,613 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 743</span></td><td data-label="Percentile">41.0%</td><td data-label="% change"><span class="global-history-delta">↑ 1.9 pp</span></td></tr>
@@ -257,6 +276,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">5</td><td data-label="Manager rank">18,509 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">53.8%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Julius Long"><td data-label="GW">13</td><td data-label="Manager rank">25,252 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 4</span></td><td data-label="Percentile">36.9%</td><td data-label="% change"><span class="global-history-delta">↓ 0.0 pp</span></td></tr>
 <tr data-global-manager-row="Julius Long"><td data-label="GW">12</td><td data-label="Manager rank">25,248 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 395</span></td><td data-label="Percentile">36.9%</td><td data-label="% change"><span class="global-history-delta">↓ 1.0 pp</span></td></tr>
 <tr data-global-manager-row="Julius Long"><td data-label="GW">11</td><td data-label="Manager rank">24,853 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 535</span></td><td data-label="Percentile">37.9%</td><td data-label="% change"><span class="global-history-delta">↑ 1.3 pp</span></td></tr>
 <tr data-global-manager-row="Julius Long"><td data-label="GW">10</td><td data-label="Manager rank">25,388 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 5,384</span></td><td data-label="Percentile">36.6%</td><td data-label="% change"><span class="global-history-delta">↓ 13.4 pp</span></td></tr>
@@ -267,6 +287,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Julius Long"><td data-label="GW">5</td><td data-label="Manager rank">21,508 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">46.3%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Julius Long"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Julius Long"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Justin Miller"><td data-label="GW">13</td><td data-label="Manager rank">9,620 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 794</span></td><td data-label="Percentile">76.0%</td><td data-label="% change"><span class="global-history-delta">↓ 2.0 pp</span></td></tr>
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">12</td><td data-label="Manager rank">8,826 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 24</span></td><td data-label="Percentile">78.0%</td><td data-label="% change"><span class="global-history-delta">↓ 0.1 pp</span></td></tr>
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">11</td><td data-label="Manager rank">8,802 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 220</span></td><td data-label="Percentile">78.0%</td><td data-label="% change"><span class="global-history-delta">↓ 0.5 pp</span></td></tr>
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">10</td><td data-label="Manager rank">8,582 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,129</span></td><td data-label="Percentile">78.6%</td><td data-label="% change"><span class="global-history-delta">↓ 2.8 pp</span></td></tr>
@@ -277,6 +298,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">5</td><td data-label="Manager rank">6,572 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">83.6%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Levi Morant"><td data-label="GW">13</td><td data-label="Manager rank">25,763 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 2,523</span></td><td data-label="Percentile">35.6%</td><td data-label="% change"><span class="global-history-delta">↑ 6.3 pp</span></td></tr>
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">12</td><td data-label="Manager rank">28,286 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,883</span></td><td data-label="Percentile">29.3%</td><td data-label="% change"><span class="global-history-delta">↓ 7.2 pp</span></td></tr>
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">11</td><td data-label="Manager rank">25,403 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,146</span></td><td data-label="Percentile">36.5%</td><td data-label="% change"><span class="global-history-delta">↑ 2.9 pp</span></td></tr>
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">10</td><td data-label="Manager rank">26,549 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 16</span></td><td data-label="Percentile">33.7%</td><td data-label="% change"><span class="global-history-delta">↑ 0.0 pp</span></td></tr>
@@ -287,6 +309,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">5</td><td data-label="Manager rank">22,004 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">45.0%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Luke Lockwood"><td data-label="GW">13</td><td data-label="Manager rank">7,992 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 2,579</span></td><td data-label="Percentile">80.0%</td><td data-label="% change"><span class="global-history-delta">↑ 6.4 pp</span></td></tr>
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">12</td><td data-label="Manager rank">10,571 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,276</span></td><td data-label="Percentile">73.6%</td><td data-label="% change"><span class="global-history-delta">↓ 3.2 pp</span></td></tr>
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">11</td><td data-label="Manager rank">9,295 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 966</span></td><td data-label="Percentile">76.8%</td><td data-label="% change"><span class="global-history-delta">↓ 2.4 pp</span></td></tr>
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">10</td><td data-label="Manager rank">8,329 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 3,546</span></td><td data-label="Percentile">79.2%</td><td data-label="% change"><span class="global-history-delta">↑ 8.9 pp</span></td></tr>
@@ -297,6 +320,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">5</td><td data-label="Manager rank">14,742 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">63.2%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Ryan Donlan"><td data-label="GW">13</td><td data-label="Manager rank">1,448 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,971</span></td><td data-label="Percentile">96.4%</td><td data-label="% change"><span class="global-history-delta">↑ 4.9 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">12</td><td data-label="Manager rank">3,419 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 2,906</span></td><td data-label="Percentile">91.5%</td><td data-label="% change"><span class="global-history-delta">↑ 7.3 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">11</td><td data-label="Manager rank">6,325 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,177</span></td><td data-label="Percentile">84.2%</td><td data-label="% change"><span class="global-history-delta">↓ 2.9 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">10</td><td data-label="Manager rank">5,148 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,720</span></td><td data-label="Percentile">87.1%</td><td data-label="% change"><span class="global-history-delta">↓ 6.8 pp</span></td></tr>
@@ -307,6 +331,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">5</td><td data-label="Manager rank">30 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">99.9%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Ryan Houseman"><td data-label="GW">13</td><td data-label="Manager rank">13,893 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 368</span></td><td data-label="Percentile">65.3%</td><td data-label="% change"><span class="global-history-delta">↑ 0.9 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Houseman"><td data-label="GW">12</td><td data-label="Manager rank">14,261 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 4,383</span></td><td data-label="Percentile">64.4%</td><td data-label="% change"><span class="global-history-delta">↑ 10.9 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Houseman"><td data-label="GW">11</td><td data-label="Manager rank">18,644 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 3,224</span></td><td data-label="Percentile">53.4%</td><td data-label="% change"><span class="global-history-delta">↑ 8.1 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Houseman"><td data-label="GW">10</td><td data-label="Manager rank">21,868 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,486</span></td><td data-label="Percentile">45.4%</td><td data-label="% change"><span class="global-history-delta">↓ 3.7 pp</span></td></tr>
@@ -332,30 +357,33 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="114.9" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="183.8" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="252.7" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="321.6" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="390.4" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="459.3" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="528.2" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="597.1" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">12</text>
-<line class="global-chart-line global-chart-estimated-line" x1="183.8" y1="126.4" x2="252.7" y2="116.0" />
-<line class="global-chart-line global-chart-estimated-line" x1="252.7" y1="116.0" x2="321.6" y2="98.6" />
-<line class="global-chart-line" x1="321.6" y1="98.6" x2="390.4" y2="78.6" />
-<line class="global-chart-line" x1="390.4" y1="78.6" x2="459.3" y2="80.5" />
-<line class="global-chart-line" x1="459.3" y1="80.5" x2="528.2" y2="62.7" />
-<line class="global-chart-line" x1="528.2" y1="62.7" x2="597.1" y2="67.1" />
-<line class="global-chart-line" x1="597.1" y1="67.1" x2="666.0" y2="84.0" />
-<circle class="global-chart-point" cx="183.8" cy="126.4" r="4"><title>GW5: 52.5%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="252.7" cy="116.0" r="4"><title>GW6: 57.3% (estimated)</title></circle>
-<circle class="global-chart-point" cx="321.6" cy="98.6" r="4"><title>GW7: 65.2%</title></circle>
-<circle class="global-chart-point" cx="390.4" cy="78.6" r="4"><title>GW8: 74.3%</title></circle>
-<circle class="global-chart-point" cx="459.3" cy="80.5" r="4"><title>GW9: 73.4%</title></circle>
-<circle class="global-chart-point" cx="528.2" cy="62.7" r="4"><title>GW10: 81.5%</title></circle>
-<circle class="global-chart-point" cx="597.1" cy="67.1" r="4"><title>GW11: 79.5%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="84.0" r="4"><title>GW12: 71.8%</title></circle>
+<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
+<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="126.4" x2="232.0" y2="116.0" />
+<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="116.0" x2="294.0" y2="98.6" />
+<line class="global-chart-line" x1="294.0" y1="98.6" x2="356.0" y2="78.6" />
+<line class="global-chart-line" x1="356.0" y1="78.6" x2="418.0" y2="80.5" />
+<line class="global-chart-line" x1="418.0" y1="80.5" x2="480.0" y2="62.7" />
+<line class="global-chart-line" x1="480.0" y1="62.7" x2="542.0" y2="67.1" />
+<line class="global-chart-line" x1="542.0" y1="67.1" x2="604.0" y2="84.0" />
+<line class="global-chart-line" x1="604.0" y1="84.0" x2="666.0" y2="99.7" />
+<circle class="global-chart-point" cx="170.0" cy="126.4" r="4"><title>GW5: 52.5%</title></circle>
+<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="116.0" r="4"><title>GW6: 57.3% (estimated)</title></circle>
+<circle class="global-chart-point" cx="294.0" cy="98.6" r="4"><title>GW7: 65.2%</title></circle>
+<circle class="global-chart-point" cx="356.0" cy="78.6" r="4"><title>GW8: 74.3%</title></circle>
+<circle class="global-chart-point" cx="418.0" cy="80.5" r="4"><title>GW9: 73.4%</title></circle>
+<circle class="global-chart-point" cx="480.0" cy="62.7" r="4"><title>GW10: 81.5%</title></circle>
+<circle class="global-chart-point" cx="542.0" cy="67.1" r="4"><title>GW11: 79.5%</title></circle>
+<circle class="global-chart-point" cx="604.0" cy="84.0" r="4"><title>GW12: 71.8%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="99.7" r="4"><title>GW13: 64.7%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
@@ -374,30 +402,33 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="114.9" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="183.8" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="252.7" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="321.6" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="390.4" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="459.3" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="528.2" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="597.1" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">12</text>
-<line class="global-chart-line global-chart-estimated-line" x1="183.8" y1="68.6" x2="252.7" y2="102.2" />
-<line class="global-chart-line global-chart-estimated-line" x1="252.7" y1="102.2" x2="321.6" y2="104.8" />
-<line class="global-chart-line" x1="321.6" y1="104.8" x2="390.4" y2="110.1" />
-<line class="global-chart-line" x1="390.4" y1="110.1" x2="459.3" y2="104.4" />
-<line class="global-chart-line" x1="459.3" y1="104.4" x2="528.2" y2="81.1" />
-<line class="global-chart-line" x1="528.2" y1="81.1" x2="597.1" y2="74.3" />
-<line class="global-chart-line" x1="597.1" y1="74.3" x2="666.0" y2="63.5" />
-<circle class="global-chart-point" cx="183.8" cy="68.6" r="4"><title>GW5: 78.8%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="252.7" cy="102.2" r="4"><title>GW6: 63.5% (estimated)</title></circle>
-<circle class="global-chart-point" cx="321.6" cy="104.8" r="4"><title>GW7: 62.4%</title></circle>
-<circle class="global-chart-point" cx="390.4" cy="110.1" r="4"><title>GW8: 60.0%</title></circle>
-<circle class="global-chart-point" cx="459.3" cy="104.4" r="4"><title>GW9: 62.6%</title></circle>
-<circle class="global-chart-point" cx="528.2" cy="81.1" r="4"><title>GW10: 73.1%</title></circle>
-<circle class="global-chart-point" cx="597.1" cy="74.3" r="4"><title>GW11: 76.2%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="63.5" r="4"><title>GW12: 81.1%</title></circle>
+<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
+<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="68.6" x2="232.0" y2="102.2" />
+<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="102.2" x2="294.0" y2="104.8" />
+<line class="global-chart-line" x1="294.0" y1="104.8" x2="356.0" y2="110.1" />
+<line class="global-chart-line" x1="356.0" y1="110.1" x2="418.0" y2="104.4" />
+<line class="global-chart-line" x1="418.0" y1="104.4" x2="480.0" y2="81.1" />
+<line class="global-chart-line" x1="480.0" y1="81.1" x2="542.0" y2="74.3" />
+<line class="global-chart-line" x1="542.0" y1="74.3" x2="604.0" y2="63.5" />
+<line class="global-chart-line" x1="604.0" y1="63.5" x2="666.0" y2="71.3" />
+<circle class="global-chart-point" cx="170.0" cy="68.6" r="4"><title>GW5: 78.8%</title></circle>
+<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="102.2" r="4"><title>GW6: 63.5% (estimated)</title></circle>
+<circle class="global-chart-point" cx="294.0" cy="104.8" r="4"><title>GW7: 62.4%</title></circle>
+<circle class="global-chart-point" cx="356.0" cy="110.1" r="4"><title>GW8: 60.0%</title></circle>
+<circle class="global-chart-point" cx="418.0" cy="104.4" r="4"><title>GW9: 62.6%</title></circle>
+<circle class="global-chart-point" cx="480.0" cy="81.1" r="4"><title>GW10: 73.1%</title></circle>
+<circle class="global-chart-point" cx="542.0" cy="74.3" r="4"><title>GW11: 76.2%</title></circle>
+<circle class="global-chart-point" cx="604.0" cy="63.5" r="4"><title>GW12: 81.1%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="71.3" r="4"><title>GW13: 77.6%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
@@ -416,30 +447,33 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="114.9" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="183.8" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="252.7" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="321.6" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="390.4" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="459.3" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="528.2" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="597.1" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">12</text>
-<line class="global-chart-line global-chart-estimated-line" x1="183.8" y1="204.5" x2="252.7" y2="178.8" />
-<line class="global-chart-line global-chart-estimated-line" x1="252.7" y1="178.8" x2="321.6" y2="148.2" />
-<line class="global-chart-line" x1="321.6" y1="148.2" x2="390.4" y2="100.1" />
-<line class="global-chart-line" x1="390.4" y1="100.1" x2="459.3" y2="55.5" />
-<line class="global-chart-line" x1="459.3" y1="55.5" x2="528.2" y2="74.3" />
-<line class="global-chart-line" x1="528.2" y1="74.3" x2="597.1" y2="68.1" />
-<line class="global-chart-line" x1="597.1" y1="68.1" x2="666.0" y2="73.9" />
-<circle class="global-chart-point" cx="183.8" cy="204.5" r="4"><title>GW5: 17.0%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="252.7" cy="178.8" r="4"><title>GW6: 28.7% (estimated)</title></circle>
-<circle class="global-chart-point" cx="321.6" cy="148.2" r="4"><title>GW7: 42.6%</title></circle>
-<circle class="global-chart-point" cx="390.4" cy="100.1" r="4"><title>GW8: 64.5%</title></circle>
-<circle class="global-chart-point" cx="459.3" cy="55.5" r="4"><title>GW9: 84.8%</title></circle>
-<circle class="global-chart-point" cx="528.2" cy="74.3" r="4"><title>GW10: 76.2%</title></circle>
-<circle class="global-chart-point" cx="597.1" cy="68.1" r="4"><title>GW11: 79.0%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="73.9" r="4"><title>GW12: 76.4%</title></circle>
+<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
+<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="204.5" x2="232.0" y2="178.8" />
+<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="178.8" x2="294.0" y2="148.2" />
+<line class="global-chart-line" x1="294.0" y1="148.2" x2="356.0" y2="100.1" />
+<line class="global-chart-line" x1="356.0" y1="100.1" x2="418.0" y2="55.5" />
+<line class="global-chart-line" x1="418.0" y1="55.5" x2="480.0" y2="74.3" />
+<line class="global-chart-line" x1="480.0" y1="74.3" x2="542.0" y2="68.1" />
+<line class="global-chart-line" x1="542.0" y1="68.1" x2="604.0" y2="73.9" />
+<line class="global-chart-line" x1="604.0" y1="73.9" x2="666.0" y2="97.1" />
+<circle class="global-chart-point" cx="170.0" cy="204.5" r="4"><title>GW5: 17.0%</title></circle>
+<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="178.8" r="4"><title>GW6: 28.7% (estimated)</title></circle>
+<circle class="global-chart-point" cx="294.0" cy="148.2" r="4"><title>GW7: 42.6%</title></circle>
+<circle class="global-chart-point" cx="356.0" cy="100.1" r="4"><title>GW8: 64.5%</title></circle>
+<circle class="global-chart-point" cx="418.0" cy="55.5" r="4"><title>GW9: 84.8%</title></circle>
+<circle class="global-chart-point" cx="480.0" cy="74.3" r="4"><title>GW10: 76.2%</title></circle>
+<circle class="global-chart-point" cx="542.0" cy="68.1" r="4"><title>GW11: 79.0%</title></circle>
+<circle class="global-chart-point" cx="604.0" cy="73.9" r="4"><title>GW12: 76.4%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="97.1" r="4"><title>GW13: 65.9%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
@@ -458,30 +492,33 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="114.9" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="183.8" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="252.7" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="321.6" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="390.4" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="459.3" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="528.2" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="597.1" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">12</text>
-<line class="global-chart-line global-chart-estimated-line" x1="183.8" y1="123.7" x2="252.7" y2="139.5" />
-<line class="global-chart-line global-chart-estimated-line" x1="252.7" y1="139.5" x2="321.6" y2="156.8" />
-<line class="global-chart-line" x1="321.6" y1="156.8" x2="390.4" y2="169.9" />
-<line class="global-chart-line" x1="390.4" y1="169.9" x2="459.3" y2="155.9" />
-<line class="global-chart-line" x1="459.3" y1="155.9" x2="528.2" y2="151.8" />
-<line class="global-chart-line" x1="528.2" y1="151.8" x2="597.1" y2="132.5" />
-<line class="global-chart-line" x1="597.1" y1="132.5" x2="666.0" y2="106.2" />
-<circle class="global-chart-point" cx="183.8" cy="123.7" r="4"><title>GW5: 53.8%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="252.7" cy="139.5" r="4"><title>GW6: 46.6% (estimated)</title></circle>
-<circle class="global-chart-point" cx="321.6" cy="156.8" r="4"><title>GW7: 38.7%</title></circle>
-<circle class="global-chart-point" cx="390.4" cy="169.9" r="4"><title>GW8: 32.8%</title></circle>
-<circle class="global-chart-point" cx="459.3" cy="155.9" r="4"><title>GW9: 39.2%</title></circle>
-<circle class="global-chart-point" cx="528.2" cy="151.8" r="4"><title>GW10: 41.0%</title></circle>
-<circle class="global-chart-point" cx="597.1" cy="132.5" r="4"><title>GW11: 49.8%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="106.2" r="4"><title>GW12: 61.7%</title></circle>
+<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
+<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="123.7" x2="232.0" y2="139.5" />
+<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="139.5" x2="294.0" y2="156.8" />
+<line class="global-chart-line" x1="294.0" y1="156.8" x2="356.0" y2="169.9" />
+<line class="global-chart-line" x1="356.0" y1="169.9" x2="418.0" y2="155.9" />
+<line class="global-chart-line" x1="418.0" y1="155.9" x2="480.0" y2="151.8" />
+<line class="global-chart-line" x1="480.0" y1="151.8" x2="542.0" y2="132.5" />
+<line class="global-chart-line" x1="542.0" y1="132.5" x2="604.0" y2="106.2" />
+<line class="global-chart-line" x1="604.0" y1="106.2" x2="666.0" y2="102.3" />
+<circle class="global-chart-point" cx="170.0" cy="123.7" r="4"><title>GW5: 53.8%</title></circle>
+<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="139.5" r="4"><title>GW6: 46.6% (estimated)</title></circle>
+<circle class="global-chart-point" cx="294.0" cy="156.8" r="4"><title>GW7: 38.7%</title></circle>
+<circle class="global-chart-point" cx="356.0" cy="169.9" r="4"><title>GW8: 32.8%</title></circle>
+<circle class="global-chart-point" cx="418.0" cy="155.9" r="4"><title>GW9: 39.2%</title></circle>
+<circle class="global-chart-point" cx="480.0" cy="151.8" r="4"><title>GW10: 41.0%</title></circle>
+<circle class="global-chart-point" cx="542.0" cy="132.5" r="4"><title>GW11: 49.8%</title></circle>
+<circle class="global-chart-point" cx="604.0" cy="106.2" r="4"><title>GW12: 61.7%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="102.3" r="4"><title>GW13: 63.5%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
@@ -500,30 +537,33 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="114.9" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="183.8" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="252.7" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="321.6" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="390.4" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="459.3" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="528.2" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="597.1" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">12</text>
-<line class="global-chart-line global-chart-estimated-line" x1="183.8" y1="140.2" x2="252.7" y2="100.3" />
-<line class="global-chart-line global-chart-estimated-line" x1="252.7" y1="100.3" x2="321.6" y2="113.1" />
-<line class="global-chart-line" x1="321.6" y1="113.1" x2="390.4" y2="132.4" />
-<line class="global-chart-line" x1="390.4" y1="132.4" x2="459.3" y2="131.9" />
-<line class="global-chart-line" x1="459.3" y1="131.9" x2="528.2" y2="161.5" />
-<line class="global-chart-line" x1="528.2" y1="161.5" x2="597.1" y2="158.6" />
-<line class="global-chart-line" x1="597.1" y1="158.6" x2="666.0" y2="160.8" />
-<circle class="global-chart-point" cx="183.8" cy="140.2" r="4"><title>GW5: 46.3%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="252.7" cy="100.3" r="4"><title>GW6: 64.4% (estimated)</title></circle>
-<circle class="global-chart-point" cx="321.6" cy="113.1" r="4"><title>GW7: 58.6%</title></circle>
-<circle class="global-chart-point" cx="390.4" cy="132.4" r="4"><title>GW8: 49.8%</title></circle>
-<circle class="global-chart-point" cx="459.3" cy="131.9" r="4"><title>GW9: 50.0%</title></circle>
-<circle class="global-chart-point" cx="528.2" cy="161.5" r="4"><title>GW10: 36.6%</title></circle>
-<circle class="global-chart-point" cx="597.1" cy="158.6" r="4"><title>GW11: 37.9%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="160.8" r="4"><title>GW12: 36.9%</title></circle>
+<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
+<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="140.2" x2="232.0" y2="100.3" />
+<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="100.3" x2="294.0" y2="113.1" />
+<line class="global-chart-line" x1="294.0" y1="113.1" x2="356.0" y2="132.4" />
+<line class="global-chart-line" x1="356.0" y1="132.4" x2="418.0" y2="131.9" />
+<line class="global-chart-line" x1="418.0" y1="131.9" x2="480.0" y2="161.5" />
+<line class="global-chart-line" x1="480.0" y1="161.5" x2="542.0" y2="158.6" />
+<line class="global-chart-line" x1="542.0" y1="158.6" x2="604.0" y2="160.8" />
+<line class="global-chart-line" x1="604.0" y1="160.8" x2="666.0" y2="160.8" />
+<circle class="global-chart-point" cx="170.0" cy="140.2" r="4"><title>GW5: 46.3%</title></circle>
+<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="100.3" r="4"><title>GW6: 64.4% (estimated)</title></circle>
+<circle class="global-chart-point" cx="294.0" cy="113.1" r="4"><title>GW7: 58.6%</title></circle>
+<circle class="global-chart-point" cx="356.0" cy="132.4" r="4"><title>GW8: 49.8%</title></circle>
+<circle class="global-chart-point" cx="418.0" cy="131.9" r="4"><title>GW9: 50.0%</title></circle>
+<circle class="global-chart-point" cx="480.0" cy="161.5" r="4"><title>GW10: 36.6%</title></circle>
+<circle class="global-chart-point" cx="542.0" cy="158.6" r="4"><title>GW11: 37.9%</title></circle>
+<circle class="global-chart-point" cx="604.0" cy="160.8" r="4"><title>GW12: 36.9%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="160.8" r="4"><title>GW13: 36.9%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
@@ -542,30 +582,33 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="114.9" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="183.8" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="252.7" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="321.6" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="390.4" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="459.3" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="528.2" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="597.1" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">12</text>
-<line class="global-chart-line global-chart-estimated-line" x1="183.8" y1="58.1" x2="252.7" y2="87.1" />
-<line class="global-chart-line global-chart-estimated-line" x1="252.7" y1="87.1" x2="321.6" y2="70.6" />
-<line class="global-chart-line" x1="321.6" y1="70.6" x2="390.4" y2="51.1" />
-<line class="global-chart-line" x1="390.4" y1="51.1" x2="459.3" y2="63.0" />
-<line class="global-chart-line" x1="459.3" y1="63.0" x2="528.2" y2="69.2" />
-<line class="global-chart-line" x1="528.2" y1="69.2" x2="597.1" y2="70.4" />
-<line class="global-chart-line" x1="597.1" y1="70.4" x2="666.0" y2="70.5" />
-<circle class="global-chart-point" cx="183.8" cy="58.1" r="4"><title>GW5: 83.6%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="252.7" cy="87.1" r="4"><title>GW6: 70.4% (estimated)</title></circle>
-<circle class="global-chart-point" cx="321.6" cy="70.6" r="4"><title>GW7: 77.9%</title></circle>
-<circle class="global-chart-point" cx="390.4" cy="51.1" r="4"><title>GW8: 86.8%</title></circle>
-<circle class="global-chart-point" cx="459.3" cy="63.0" r="4"><title>GW9: 81.4%</title></circle>
-<circle class="global-chart-point" cx="528.2" cy="69.2" r="4"><title>GW10: 78.6%</title></circle>
-<circle class="global-chart-point" cx="597.1" cy="70.4" r="4"><title>GW11: 78.0%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="70.5" r="4"><title>GW12: 78.0%</title></circle>
+<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
+<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="58.1" x2="232.0" y2="87.1" />
+<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="87.1" x2="294.0" y2="70.6" />
+<line class="global-chart-line" x1="294.0" y1="70.6" x2="356.0" y2="51.1" />
+<line class="global-chart-line" x1="356.0" y1="51.1" x2="418.0" y2="63.0" />
+<line class="global-chart-line" x1="418.0" y1="63.0" x2="480.0" y2="69.2" />
+<line class="global-chart-line" x1="480.0" y1="69.2" x2="542.0" y2="70.4" />
+<line class="global-chart-line" x1="542.0" y1="70.4" x2="604.0" y2="70.5" />
+<line class="global-chart-line" x1="604.0" y1="70.5" x2="666.0" y2="74.9" />
+<circle class="global-chart-point" cx="170.0" cy="58.1" r="4"><title>GW5: 83.6%</title></circle>
+<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="87.1" r="4"><title>GW6: 70.4% (estimated)</title></circle>
+<circle class="global-chart-point" cx="294.0" cy="70.6" r="4"><title>GW7: 77.9%</title></circle>
+<circle class="global-chart-point" cx="356.0" cy="51.1" r="4"><title>GW8: 86.8%</title></circle>
+<circle class="global-chart-point" cx="418.0" cy="63.0" r="4"><title>GW9: 81.4%</title></circle>
+<circle class="global-chart-point" cx="480.0" cy="69.2" r="4"><title>GW10: 78.6%</title></circle>
+<circle class="global-chart-point" cx="542.0" cy="70.4" r="4"><title>GW11: 78.0%</title></circle>
+<circle class="global-chart-point" cx="604.0" cy="70.5" r="4"><title>GW12: 78.0%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="74.9" r="4"><title>GW13: 76.0%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
@@ -584,30 +627,33 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="114.9" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="183.8" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="252.7" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="321.6" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="390.4" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="459.3" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="528.2" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="597.1" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">12</text>
-<line class="global-chart-line global-chart-estimated-line" x1="183.8" y1="142.9" x2="252.7" y2="155.9" />
-<line class="global-chart-line global-chart-estimated-line" x1="252.7" y1="155.9" x2="321.6" y2="159.0" />
-<line class="global-chart-line" x1="321.6" y1="159.0" x2="390.4" y2="166.2" />
-<line class="global-chart-line" x1="390.4" y1="166.2" x2="459.3" y2="168.0" />
-<line class="global-chart-line" x1="459.3" y1="168.0" x2="528.2" y2="167.9" />
-<line class="global-chart-line" x1="528.2" y1="167.9" x2="597.1" y2="161.6" />
-<line class="global-chart-line" x1="597.1" y1="161.6" x2="666.0" y2="177.5" />
-<circle class="global-chart-point" cx="183.8" cy="142.9" r="4"><title>GW5: 45.0%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="252.7" cy="155.9" r="4"><title>GW6: 39.1% (estimated)</title></circle>
-<circle class="global-chart-point" cx="321.6" cy="159.0" r="4"><title>GW7: 37.7%</title></circle>
-<circle class="global-chart-point" cx="390.4" cy="166.2" r="4"><title>GW8: 34.4%</title></circle>
-<circle class="global-chart-point" cx="459.3" cy="168.0" r="4"><title>GW9: 33.6%</title></circle>
-<circle class="global-chart-point" cx="528.2" cy="167.9" r="4"><title>GW10: 33.7%</title></circle>
-<circle class="global-chart-point" cx="597.1" cy="161.6" r="4"><title>GW11: 36.5%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="177.5" r="4"><title>GW12: 29.3%</title></circle>
+<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
+<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="142.9" x2="232.0" y2="155.9" />
+<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="155.9" x2="294.0" y2="159.0" />
+<line class="global-chart-line" x1="294.0" y1="159.0" x2="356.0" y2="166.2" />
+<line class="global-chart-line" x1="356.0" y1="166.2" x2="418.0" y2="168.0" />
+<line class="global-chart-line" x1="418.0" y1="168.0" x2="480.0" y2="167.9" />
+<line class="global-chart-line" x1="480.0" y1="167.9" x2="542.0" y2="161.6" />
+<line class="global-chart-line" x1="542.0" y1="161.6" x2="604.0" y2="177.5" />
+<line class="global-chart-line" x1="604.0" y1="177.5" x2="666.0" y2="163.6" />
+<circle class="global-chart-point" cx="170.0" cy="142.9" r="4"><title>GW5: 45.0%</title></circle>
+<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="155.9" r="4"><title>GW6: 39.1% (estimated)</title></circle>
+<circle class="global-chart-point" cx="294.0" cy="159.0" r="4"><title>GW7: 37.7%</title></circle>
+<circle class="global-chart-point" cx="356.0" cy="166.2" r="4"><title>GW8: 34.4%</title></circle>
+<circle class="global-chart-point" cx="418.0" cy="168.0" r="4"><title>GW9: 33.6%</title></circle>
+<circle class="global-chart-point" cx="480.0" cy="167.9" r="4"><title>GW10: 33.7%</title></circle>
+<circle class="global-chart-point" cx="542.0" cy="161.6" r="4"><title>GW11: 36.5%</title></circle>
+<circle class="global-chart-point" cx="604.0" cy="177.5" r="4"><title>GW12: 29.3%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="163.6" r="4"><title>GW13: 35.6%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
@@ -626,30 +672,33 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="114.9" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="183.8" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="252.7" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="321.6" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="390.4" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="459.3" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="528.2" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="597.1" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">12</text>
-<line class="global-chart-line global-chart-estimated-line" x1="183.8" y1="103.0" x2="252.7" y2="74.9" />
-<line class="global-chart-line global-chart-estimated-line" x1="252.7" y1="74.9" x2="321.6" y2="77.3" />
-<line class="global-chart-line" x1="321.6" y1="77.3" x2="390.4" y2="98.2" />
-<line class="global-chart-line" x1="390.4" y1="98.2" x2="459.3" y2="87.3" />
-<line class="global-chart-line" x1="459.3" y1="87.3" x2="528.2" y2="67.8" />
-<line class="global-chart-line" x1="528.2" y1="67.8" x2="597.1" y2="73.1" />
-<line class="global-chart-line" x1="597.1" y1="73.1" x2="666.0" y2="80.1" />
-<circle class="global-chart-point" cx="183.8" cy="103.0" r="4"><title>GW5: 63.2%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="252.7" cy="74.9" r="4"><title>GW6: 75.9% (estimated)</title></circle>
-<circle class="global-chart-point" cx="321.6" cy="77.3" r="4"><title>GW7: 74.8%</title></circle>
-<circle class="global-chart-point" cx="390.4" cy="98.2" r="4"><title>GW8: 65.4%</title></circle>
-<circle class="global-chart-point" cx="459.3" cy="87.3" r="4"><title>GW9: 70.3%</title></circle>
-<circle class="global-chart-point" cx="528.2" cy="67.8" r="4"><title>GW10: 79.2%</title></circle>
-<circle class="global-chart-point" cx="597.1" cy="73.1" r="4"><title>GW11: 76.8%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="80.1" r="4"><title>GW12: 73.6%</title></circle>
+<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
+<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="103.0" x2="232.0" y2="74.9" />
+<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="74.9" x2="294.0" y2="77.3" />
+<line class="global-chart-line" x1="294.0" y1="77.3" x2="356.0" y2="98.2" />
+<line class="global-chart-line" x1="356.0" y1="98.2" x2="418.0" y2="87.3" />
+<line class="global-chart-line" x1="418.0" y1="87.3" x2="480.0" y2="67.8" />
+<line class="global-chart-line" x1="480.0" y1="67.8" x2="542.0" y2="73.1" />
+<line class="global-chart-line" x1="542.0" y1="73.1" x2="604.0" y2="80.1" />
+<line class="global-chart-line" x1="604.0" y1="80.1" x2="666.0" y2="65.9" />
+<circle class="global-chart-point" cx="170.0" cy="103.0" r="4"><title>GW5: 63.2%</title></circle>
+<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="74.9" r="4"><title>GW6: 75.9% (estimated)</title></circle>
+<circle class="global-chart-point" cx="294.0" cy="77.3" r="4"><title>GW7: 74.8%</title></circle>
+<circle class="global-chart-point" cx="356.0" cy="98.2" r="4"><title>GW8: 65.4%</title></circle>
+<circle class="global-chart-point" cx="418.0" cy="87.3" r="4"><title>GW9: 70.3%</title></circle>
+<circle class="global-chart-point" cx="480.0" cy="67.8" r="4"><title>GW10: 79.2%</title></circle>
+<circle class="global-chart-point" cx="542.0" cy="73.1" r="4"><title>GW11: 76.8%</title></circle>
+<circle class="global-chart-point" cx="604.0" cy="80.1" r="4"><title>GW12: 73.6%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="65.9" r="4"><title>GW13: 80.0%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
@@ -668,30 +717,33 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="114.9" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="183.8" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="252.7" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="321.6" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="390.4" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="459.3" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="528.2" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="597.1" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">12</text>
-<line class="global-chart-line global-chart-estimated-line" x1="183.8" y1="22.2" x2="252.7" y2="28.2" />
-<line class="global-chart-line global-chart-estimated-line" x1="252.7" y1="28.2" x2="321.6" y2="24.3" />
-<line class="global-chart-line" x1="321.6" y1="24.3" x2="390.4" y2="29.4" />
-<line class="global-chart-line" x1="390.4" y1="29.4" x2="459.3" y2="35.3" />
-<line class="global-chart-line" x1="459.3" y1="35.3" x2="528.2" y2="50.3" />
-<line class="global-chart-line" x1="528.2" y1="50.3" x2="597.1" y2="56.8" />
-<line class="global-chart-line" x1="597.1" y1="56.8" x2="666.0" y2="40.8" />
-<circle class="global-chart-point" cx="183.8" cy="22.2" r="4"><title>GW5: 99.9%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="252.7" cy="28.2" r="4"><title>GW6: 97.2% (estimated)</title></circle>
-<circle class="global-chart-point" cx="321.6" cy="24.3" r="4"><title>GW7: 98.9%</title></circle>
-<circle class="global-chart-point" cx="390.4" cy="29.4" r="4"><title>GW8: 96.6%</title></circle>
-<circle class="global-chart-point" cx="459.3" cy="35.3" r="4"><title>GW9: 93.9%</title></circle>
-<circle class="global-chart-point" cx="528.2" cy="50.3" r="4"><title>GW10: 87.1%</title></circle>
-<circle class="global-chart-point" cx="597.1" cy="56.8" r="4"><title>GW11: 84.2%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="40.8" r="4"><title>GW12: 91.5%</title></circle>
+<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
+<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="22.2" x2="232.0" y2="28.2" />
+<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="28.2" x2="294.0" y2="24.3" />
+<line class="global-chart-line" x1="294.0" y1="24.3" x2="356.0" y2="29.4" />
+<line class="global-chart-line" x1="356.0" y1="29.4" x2="418.0" y2="35.3" />
+<line class="global-chart-line" x1="418.0" y1="35.3" x2="480.0" y2="50.3" />
+<line class="global-chart-line" x1="480.0" y1="50.3" x2="542.0" y2="56.8" />
+<line class="global-chart-line" x1="542.0" y1="56.8" x2="604.0" y2="40.8" />
+<line class="global-chart-line" x1="604.0" y1="40.8" x2="666.0" y2="30.0" />
+<circle class="global-chart-point" cx="170.0" cy="22.2" r="4"><title>GW5: 99.9%</title></circle>
+<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="28.2" r="4"><title>GW6: 97.2% (estimated)</title></circle>
+<circle class="global-chart-point" cx="294.0" cy="24.3" r="4"><title>GW7: 98.9%</title></circle>
+<circle class="global-chart-point" cx="356.0" cy="29.4" r="4"><title>GW8: 96.6%</title></circle>
+<circle class="global-chart-point" cx="418.0" cy="35.3" r="4"><title>GW9: 93.9%</title></circle>
+<circle class="global-chart-point" cx="480.0" cy="50.3" r="4"><title>GW10: 87.1%</title></circle>
+<circle class="global-chart-point" cx="542.0" cy="56.8" r="4"><title>GW11: 84.2%</title></circle>
+<circle class="global-chart-point" cx="604.0" cy="40.8" r="4"><title>GW12: 91.5%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="30.0" r="4"><title>GW13: 96.4%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
@@ -710,30 +762,33 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="114.9" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="183.8" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="252.7" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="321.6" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="390.4" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="459.3" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="528.2" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="597.1" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">12</text>
-<line class="global-chart-line global-chart-estimated-line" x1="183.8" y1="148.3" x2="252.7" y2="180.3" />
-<line class="global-chart-line global-chart-estimated-line" x1="252.7" y1="180.3" x2="321.6" y2="165.3" />
-<line class="global-chart-line" x1="321.6" y1="165.3" x2="390.4" y2="108.0" />
-<line class="global-chart-line" x1="390.4" y1="108.0" x2="459.3" y2="134.0" />
-<line class="global-chart-line" x1="459.3" y1="134.0" x2="528.2" y2="142.2" />
-<line class="global-chart-line" x1="528.2" y1="142.2" x2="597.1" y2="124.5" />
-<line class="global-chart-line" x1="597.1" y1="124.5" x2="666.0" y2="100.4" />
-<circle class="global-chart-point" cx="183.8" cy="148.3" r="4"><title>GW5: 42.6%</title></circle>
-<circle class="global-chart-point global-chart-estimated-point" cx="252.7" cy="180.3" r="4"><title>GW6: 28.0% (estimated)</title></circle>
-<circle class="global-chart-point" cx="321.6" cy="165.3" r="4"><title>GW7: 34.9%</title></circle>
-<circle class="global-chart-point" cx="390.4" cy="108.0" r="4"><title>GW8: 60.9%</title></circle>
-<circle class="global-chart-point" cx="459.3" cy="134.0" r="4"><title>GW9: 49.1%</title></circle>
-<circle class="global-chart-point" cx="528.2" cy="142.2" r="4"><title>GW10: 45.4%</title></circle>
-<circle class="global-chart-point" cx="597.1" cy="124.5" r="4"><title>GW11: 53.4%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="100.4" r="4"><title>GW12: 64.4%</title></circle>
+<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
+<line class="global-chart-line global-chart-estimated-line" x1="170.0" y1="148.3" x2="232.0" y2="180.3" />
+<line class="global-chart-line global-chart-estimated-line" x1="232.0" y1="180.3" x2="294.0" y2="165.3" />
+<line class="global-chart-line" x1="294.0" y1="165.3" x2="356.0" y2="108.0" />
+<line class="global-chart-line" x1="356.0" y1="108.0" x2="418.0" y2="134.0" />
+<line class="global-chart-line" x1="418.0" y1="134.0" x2="480.0" y2="142.2" />
+<line class="global-chart-line" x1="480.0" y1="142.2" x2="542.0" y2="124.5" />
+<line class="global-chart-line" x1="542.0" y1="124.5" x2="604.0" y2="100.4" />
+<line class="global-chart-line" x1="604.0" y1="100.4" x2="666.0" y2="98.3" />
+<circle class="global-chart-point" cx="170.0" cy="148.3" r="4"><title>GW5: 42.6%</title></circle>
+<circle class="global-chart-point global-chart-estimated-point" cx="232.0" cy="180.3" r="4"><title>GW6: 28.0% (estimated)</title></circle>
+<circle class="global-chart-point" cx="294.0" cy="165.3" r="4"><title>GW7: 34.9%</title></circle>
+<circle class="global-chart-point" cx="356.0" cy="108.0" r="4"><title>GW8: 60.9%</title></circle>
+<circle class="global-chart-point" cx="418.0" cy="134.0" r="4"><title>GW9: 49.1%</title></circle>
+<circle class="global-chart-point" cx="480.0" cy="142.2" r="4"><title>GW10: 45.4%</title></circle>
+<circle class="global-chart-point" cx="542.0" cy="124.5" r="4"><title>GW11: 53.4%</title></circle>
+<circle class="global-chart-point" cx="604.0" cy="100.4" r="4"><title>GW12: 64.4%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="98.3" r="4"><title>GW13: 65.3%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Hollow GW6 point and dashed lines: estimate. Line breaks: no saved rank.</p>
@@ -741,6 +796,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 </div>
 <div data-global-panel="league" hidden>
 <div class="table-wrap"><table class="global-history-table"><thead><tr><th>GW</th><th>League rank</th><th>Rank change</th><th>Percentile</th><th>% change</th></tr></thead><tbody>
+<tr><td data-label="GW">13</td><td data-label="League rank">70 / 4,003</td><td data-label="Rank change"><span class="global-history-delta">↑ 5</span></td><td data-label="Percentile">98.3%</td><td data-label="% change"><span class="global-history-delta">↑ 0.1 pp</span></td></tr>
 <tr><td data-label="GW">12</td><td data-label="League rank">75 / 4,003</td><td data-label="Rank change"><span class="global-history-delta">↑ 41</span></td><td data-label="Percentile">98.2%</td><td data-label="% change"><span class="global-history-delta">↑ 1.0 pp</span></td></tr>
 <tr><td data-label="GW">11</td><td data-label="League rank">116 / 4,003</td><td data-label="Rank change"><span class="global-history-delta">↑ 92</span></td><td data-label="Percentile">97.1%</td><td data-label="% change"><span class="global-history-delta">↑ 2.3 pp</span></td></tr>
 <tr><td data-label="GW">10</td><td data-label="League rank">208 / 4,003</td><td data-label="Rank change"><span class="global-history-delta">↓ 28</span></td><td data-label="Percentile">94.8%</td><td data-label="% change"><span class="global-history-delta">↓ 0.7 pp</span></td></tr>
@@ -765,34 +821,37 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="114.9" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="183.8" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="252.7" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="321.6" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="390.4" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="459.3" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="528.2" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="597.1" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">12</text>
-<line class="global-chart-line" x1="46.0" y1="69.1" x2="114.9" y2="38.1" />
-<line class="global-chart-line" x1="114.9" y1="38.1" x2="183.8" y2="30.2" />
-<line class="global-chart-line" x1="183.8" y1="30.2" x2="252.7" y2="29.8" />
-<line class="global-chart-line" x1="252.7" y1="29.8" x2="321.6" y2="40.2" />
-<line class="global-chart-line" x1="321.6" y1="40.2" x2="390.4" y2="34.1" />
-<line class="global-chart-line" x1="390.4" y1="34.1" x2="459.3" y2="31.8" />
-<line class="global-chart-line" x1="459.3" y1="31.8" x2="528.2" y2="33.4" />
-<line class="global-chart-line" x1="528.2" y1="33.4" x2="597.1" y2="28.3" />
-<line class="global-chart-line" x1="597.1" y1="28.3" x2="666.0" y2="26.1" />
+<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
+<line class="global-chart-line" x1="46.0" y1="69.1" x2="108.0" y2="38.1" />
+<line class="global-chart-line" x1="108.0" y1="38.1" x2="170.0" y2="30.2" />
+<line class="global-chart-line" x1="170.0" y1="30.2" x2="232.0" y2="29.8" />
+<line class="global-chart-line" x1="232.0" y1="29.8" x2="294.0" y2="40.2" />
+<line class="global-chart-line" x1="294.0" y1="40.2" x2="356.0" y2="34.1" />
+<line class="global-chart-line" x1="356.0" y1="34.1" x2="418.0" y2="31.8" />
+<line class="global-chart-line" x1="418.0" y1="31.8" x2="480.0" y2="33.4" />
+<line class="global-chart-line" x1="480.0" y1="33.4" x2="542.0" y2="28.3" />
+<line class="global-chart-line" x1="542.0" y1="28.3" x2="604.0" y2="26.1" />
+<line class="global-chart-line" x1="604.0" y1="26.1" x2="666.0" y2="25.8" />
 <circle class="global-chart-point" cx="46.0" cy="69.1" r="4"><title>GW3: 78.6%</title></circle>
-<circle class="global-chart-point" cx="114.9" cy="38.1" r="4"><title>GW4: 92.7%</title></circle>
-<circle class="global-chart-point" cx="183.8" cy="30.2" r="4"><title>GW5: 96.3%</title></circle>
-<circle class="global-chart-point" cx="252.7" cy="29.8" r="4"><title>GW6: 96.5%</title></circle>
-<circle class="global-chart-point" cx="321.6" cy="40.2" r="4"><title>GW7: 91.7%</title></circle>
-<circle class="global-chart-point" cx="390.4" cy="34.1" r="4"><title>GW8: 94.5%</title></circle>
-<circle class="global-chart-point" cx="459.3" cy="31.8" r="4"><title>GW9: 95.5%</title></circle>
-<circle class="global-chart-point" cx="528.2" cy="33.4" r="4"><title>GW10: 94.8%</title></circle>
-<circle class="global-chart-point" cx="597.1" cy="28.3" r="4"><title>GW11: 97.1%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="26.1" r="4"><title>GW12: 98.2%</title></circle>
+<circle class="global-chart-point" cx="108.0" cy="38.1" r="4"><title>GW4: 92.7%</title></circle>
+<circle class="global-chart-point" cx="170.0" cy="30.2" r="4"><title>GW5: 96.3%</title></circle>
+<circle class="global-chart-point" cx="232.0" cy="29.8" r="4"><title>GW6: 96.5%</title></circle>
+<circle class="global-chart-point" cx="294.0" cy="40.2" r="4"><title>GW7: 91.7%</title></circle>
+<circle class="global-chart-point" cx="356.0" cy="34.1" r="4"><title>GW8: 94.5%</title></circle>
+<circle class="global-chart-point" cx="418.0" cy="31.8" r="4"><title>GW9: 95.5%</title></circle>
+<circle class="global-chart-point" cx="480.0" cy="33.4" r="4"><title>GW10: 94.8%</title></circle>
+<circle class="global-chart-point" cx="542.0" cy="28.3" r="4"><title>GW11: 97.1%</title></circle>
+<circle class="global-chart-point" cx="604.0" cy="26.1" r="4"><title>GW12: 98.2%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="25.8" r="4"><title>GW13: 98.3%</title></circle>
 </svg>
 </div>
 </div>
@@ -1570,8 +1629,8 @@ Starter, rostered, and long-term free-agent pool scoring use the same definition
 | Position | Starter Weekly Avg | Rostered Weekly Avg | 4+ Week Pool Weekly Avg |
 |---|---|---|---|
 | GKP | 3.69 | 3.22 | 3.16 |
-| DEF | 3.85 | 3.30 | 3.30 |
-| MID | 3.92 | 3.41 | 3.41 |
+| DEF | 3.86 | 3.30 | 3.30 |
+| MID | 3.91 | 3.41 | 3.41 |
 | FWD | 3.85 | 2.94 | 2.71 |
 
 ### Position Points/Start Leaders
@@ -1616,7 +1675,7 @@ Starter, rostered, and long-term free-agent pool scoring use the same definition
 | `Amorim de mi vida` | 177 | 46 | 3.85 |
 | `***NoHaalandNoParty` | 189 | 50 | 3.78 |
 | `Joao Bonito` | 196 | 52 | 3.77 |
-| `Bruno’s Balebas` | 171 | 52 | 3.29 |
+| `Bruno’s Balebas` | 171 | 51 | 3.35 |
 | `*Saka It To Me Baby` | 132 | 41 | 3.22 |
 
 </details>
@@ -1628,7 +1687,7 @@ Starter, rostered, and long-term free-agent pool scoring use the same definition
 |---|---|---|---|
 | `***NoHaalandNoParty` | 223 | 50 | 4.46 |
 | `Thanksgiving Cherki` | 238 | 54 | 4.41 |
-| `Bruno’s Balebas` | 204 | 48 | 4.25 |
+| `Bruno’s Balebas` | 204 | 49 | 4.16 |
 | `Szoboszlickin good` | 239 | 59 | 4.05 |
 | `Into the WOODwork*` | 223 | 57 | 3.91 |
 | `*Saka It To Me Baby` | 215 | 55 | 3.91 |

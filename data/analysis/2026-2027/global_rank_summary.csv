@@ -1,2 +1,2 @@
 season,coverage_gameweek,generated_at,league_id,league_size,start_event,league_points,official_points_for,global_rank,comparison_leagues,percentile,top_league_points,points_behind_top,verified,verification_note,source_url
-2026-27,12,2026-11-30T13:26:36.251Z,69137,10,1,5135,5135,75,4003,98.2,5318,183,True,All ten team totals and the league total match official FPL through GW12. The latest completed gameweek is GW13; DraftFPL.live has not published that ranking snapshot yet.,https://api.draftfpl.live/fpl/global-rank?season=2026-27&shard=529
+2026-27,13,2026-12-04T09:51:05.619Z,69137,10,1,5521,5521,70,4003,98.3,5718,197,True,All ten team totals and the league total match official FPL.,https://api.draftfpl.live/fpl/global-rank?season=2026-27&shard=529
