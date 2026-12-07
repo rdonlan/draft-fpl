@@ -129,3 +129,13 @@ gameweek,manager,team,actual_points,optimal_points,missed_points,efficiency_pct,
 13,Luke Lockwood,Into the WOODwork*,50,54,4,92.6,11,Petrović (7),In: Mbeumo (4); Out: Justin (0),Ryan Houseman,39,W,W,False,No change
 13,Ryan Donlan,***NoHaalandNoParty,63,65,2,96.9,9,Scott (3),"In: Scott (3), Saliba (3); Out: Araujo (2), Calvert-Lewin (2)",Levi Morant,47,W,W,False,No change
 13,Ryan Houseman,Szoboszlickin good,39,48,9,81.2,11,White (8),"In: White (8), Lewis-Potter (2); Out: Strand Larsen (0), Mykolenko (1)",Luke Lockwood,50,L,L,False,No change
+14,Alexander Chaban,ChabosSpurs@Law,27,30,3,90.0,5,Raya (3),"In: Raya (3), Pedro Porro (2); Out: Suzuki (1), Doku (1)",Justin Miller,20,W,W,False,No change
+14,Drake Byrd,Bruno’s Balebas,46,48,2,95.8,11,Tzolakis (11),In: Tzolakis (11); Out: Roefs (9),Levi Morant,31,W,W,False,No change
+14,Dylan Reid,Joao Bonito,37,49,12,75.5,16,O'Reilly (11),"In: O'Reilly (11), A.Becker (3), Van Hecke (2); Out: Manzambi (1), N.Jackson (1), Leno (2)",Luke Lockwood,32,W,W,False,No change
+14,Ethan Ellsworth,Thanksgiving Cherki,40,44,4,90.9,9,Madjo (5),In: Madjo (5); Out: Schade (1),Ryan Houseman,44,L,D,True,L→D vs Ryan Houseman
+14,Julius Long,Amorim de mi vida,43,50,7,86.0,7,Donnarumma (3),"In: Donnarumma (3), Van de Ven (2), Castagne (1); Out: Dedić (-2), Maatsen (0), Walton (1)",Ryan Donlan,72,L,L,False,No change
+14,Justin Miller,Sue-nited FC**,20,28,8,71.4,9,Alysson (6),In: Alysson (6); Out: Barcola (-2),Alexander Chaban,27,L,W,True,L→W vs Alexander Chaban
+14,Levi Morant,*Saka It To Me Baby,31,32,1,96.9,3,Rushworth (3),In: Rushworth (3); Out: Horníček (2),Drake Byrd,46,L,L,False,No change
+14,Luke Lockwood,Into the WOODwork*,32,42,10,76.2,13,Verbruggen (9),"In: Verbruggen (9), Solanke (2), Ajer (2); Out: Petrović (1), Justin (1), Ndiaye (1)",Dylan Reid,37,L,W,True,L→W vs Dylan Reid
+14,Ryan Donlan,***NoHaalandNoParty,72,72,0,100.0,7,Martinez (5),Perfect lineup,Julius Long,43,W,W,False,No change
+14,Ryan Houseman,Szoboszlickin good,44,47,3,93.6,7,Rúben (4),In: Rúben (4); Out: Mykolenko (1),Ethan Ellsworth,40,W,W,False,No change

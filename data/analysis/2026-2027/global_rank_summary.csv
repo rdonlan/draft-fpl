@@ -1,2 +1,2 @@
 season,coverage_gameweek,generated_at,league_id,league_size,start_event,league_points,official_points_for,global_rank,comparison_leagues,percentile,top_league_points,points_behind_top,verified,verification_note,source_url
-2026-27,13,2026-12-04T09:51:05.619Z,69137,10,1,5521,5521,70,4003,98.3,5718,197,True,All ten team totals and the league total match official FPL.,https://api.draftfpl.live/fpl/global-rank?season=2026-27&shard=529
+2026-27,14,2026-12-07T09:51:08.003Z,69137,10,1,5913,5913,50,4003,98.8,6070,157,True,All ten team totals and the league total match official FPL.,https://api.draftfpl.live/fpl/global-rank?season=2026-27&shard=529

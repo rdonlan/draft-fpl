@@ -1,14 +1,14 @@
 # BMS FPL Draft 26/27 League
 
-Official FPL Draft data last refreshed December 04, 2026 at 08:51 AM Eastern Standard Time.
+Official FPL Draft data last refreshed December 07, 2026 at 09:40 AM Eastern Standard Time.
 
 This page uses the same season-analysis layout as 2025–26 and 2024–25. Statistics update from completed official gameweeks.
 
 ## Best Quick Hits
 
-- 13 gameweeks are complete.
-- Top GW13 score: Ryan Donlan with 63 points.
-- The current lineal belt holder is Luke Lockwood.
+- 14 gameweeks are complete.
+- Top GW14 score: Ryan Donlan with 72 points.
+- The current lineal belt holder is Dylan Reid.
 
 <details open>
 <summary><h2>Standings</h2></summary>
@@ -24,16 +24,16 @@ Record, H2H points, points for/against, weekly average, and top/bottom score cou
 
 | Rank | Team | Record | H2H Pts | PF | PA | Avg | Top Scores | Bottom Scores |
 |---|---|---|---|---|---|---|---|---|
-| 1 | `ChabosSpurs@Law` | 9-0-4 | 27 | 546 | 488 | 42.0 | 1 | 2 |
-| 2 | `Into the WOODwork*` | 8-0-5 | 24 | 573 | 492 | 44.1 | 2 | 1 |
-| 3 | `Bruno’s Balebas` | 8-0-5 | 24 | 568 | 554 | 43.7 | 1 | 0 |
-| 4 | `Szoboszlickin good` | 8-0-5 | 24 | 547 | 495 | 42.1 | 1 | 2 |
-| 5 | `***NoHaalandNoParty` | 7-0-6 | 21 | 626 | 538 | 48.2 | 5 | 2 |
-| 6 | `Sue-nited FC**` | 7-0-6 | 21 | 565 | 565 | 43.5 | 1 | 0 |
-| 7 | `Joao Bonito` | 7-0-6 | 21 | 548 | 506 | 42.2 | 2 | 2 |
-| 8 | `Thanksgiving Cherki` | 4-0-9 | 12 | 544 | 647 | 41.8 | 2 | 1 |
-| 9 | `Amorim de mi vida` | 4-0-9 | 12 | 503 | 628 | 38.7 | 1 | 2 |
-| 10 | `*Saka It To Me Baby` | 3-0-10 | 9 | 501 | 608 | 38.5 | 0 | 1 |
+| 1 | `ChabosSpurs@Law` | 10-0-4 | 30 | 573 | 508 | 40.9 | 1 | 2 |
+| 2 | `Bruno’s Balebas` | 9-0-5 | 27 | 614 | 585 | 43.9 | 1 | 0 |
+| 3 | `Szoboszlickin good` | 9-0-5 | 27 | 591 | 535 | 42.2 | 1 | 2 |
+| 4 | `***NoHaalandNoParty` | 8-0-6 | 24 | 698 | 581 | 49.9 | 6 | 2 |
+| 5 | `Into the WOODwork*` | 8-0-6 | 24 | 605 | 529 | 43.2 | 2 | 1 |
+| 6 | `Joao Bonito` | 8-0-6 | 24 | 585 | 538 | 41.8 | 2 | 2 |
+| 7 | `Sue-nited FC**` | 7-0-7 | 21 | 585 | 592 | 41.8 | 1 | 1 |
+| 8 | `Thanksgiving Cherki` | 4-0-10 | 12 | 584 | 691 | 41.7 | 2 | 1 |
+| 9 | `Amorim de mi vida` | 4-0-10 | 12 | 546 | 700 | 39.0 | 1 | 2 |
+| 10 | `*Saka It To Me Baby` | 3-0-11 | 9 | 532 | 654 | 38.0 | 0 | 1 |
 
 </details>
 
@@ -42,24 +42,24 @@ Record, H2H points, points for/against, weekly average, and top/bottom score cou
 
 **Verified against official FPL:** All ten team totals and the league total match official FPL.
 
-Ranking snapshot through GW13. League rank compares total points-for with other 10-team official FPL Draft leagues. Individual rank compares each manager with all teams in those leagues, using points-for only.
+Ranking snapshot through GW14. League rank compares total points-for with other 10-team official FPL Draft leagues. Individual rank compares each manager with all teams in those leagues, using points-for only.
 
 | League PF | Global League Rank | Percentile | Top League PF | Gap To Top |
 |---|---|---|---|---|
-| 5,521 | 70 of 4,003 | 98.3% | 5,718 | 197 |
+| 5,913 | 50 of 4,003 | 98.8% | 6,070 | 157 |
 
 | Global Rank (40,030 teams) | Team | Manager | PF | Percentile |
 |---|---|---|---|---|
-| 1,448 | `***NoHaalandNoParty` | Ryan Donlan | 626 | 96.4% |
-| 7,992 | `Into the WOODwork*` | Luke Lockwood | 573 | 80.0% |
-| 8,979 | `Bruno’s Balebas` | Drake Byrd | 568 | 77.6% |
-| 9,620 | `Sue-nited FC**` | Justin Miller | 565 | 76.0% |
-| 13,664 | `Joao Bonito` | Dylan Reid | 548 | 65.9% |
-| 13,893 | `Szoboszlickin good` | Ryan Houseman | 547 | 65.3% |
-| 14,132 | `ChabosSpurs@Law` | Alexander Chaban | 546 | 64.7% |
-| 14,614 | `Thanksgiving Cherki` | Ethan Ellsworth | 544 | 63.5% |
-| 25,252 | `Amorim de mi vida` | Julius Long | 503 | 36.9% |
-| 25,763 | `*Saka It To Me Baby` | Levi Morant | 501 | 35.6% |
+| 392 | `***NoHaalandNoParty` | Ryan Donlan | 698 | 99.0% |
+| 7,508 | `Bruno’s Balebas` | Drake Byrd | 614 | 81.2% |
+| 9,328 | `Into the WOODwork*` | Luke Lockwood | 605 | 76.7% |
+| 12,448 | `Szoboszlickin good` | Ryan Houseman | 591 | 68.9% |
+| 13,866 | `Joao Bonito` | Dylan Reid | 585 | 65.4% |
+| 13,866 | `Sue-nited FC**` | Justin Miller | 585 | 65.4% |
+| 14,135 | `Thanksgiving Cherki` | Ethan Ellsworth | 584 | 64.7% |
+| 16,953 | `ChabosSpurs@Law` | Alexander Chaban | 573 | 57.7% |
+| 23,790 | `Amorim de mi vida` | Julius Long | 546 | 40.6% |
+| 27,150 | `*Saka It To Me Baby` | Levi Morant | 532 | 32.2% |
 
 ### Global ranking history
 
@@ -73,6 +73,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 </div>
 <div data-global-panel="week">
 <label class="global-manager-label" for="global-week-select">Gameweek <select id="global-week-select" data-global-week-select>
+<option value="14">GW14</option>
 <option value="13">GW13</option>
 <option value="12">GW12</option>
 <option value="11">GW11</option>
@@ -85,7 +86,21 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <option value="4">GW4</option>
 <option value="3">GW3</option>
 </select></label>
-<div data-global-week-panel="13">
+<div data-global-week-panel="14">
+<div class="table-wrap"><table class="global-history-table"><thead><tr><th>Manager</th><th>Global rank</th><th>Rank change</th><th>Percentile</th><th>% change</th></tr></thead><tbody>
+<tr><td data-label="Manager">Ryan Donlan</td><td data-label="Global rank">392 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,056</span></td><td data-label="Percentile">99.0%</td><td data-label="% change"><span class="global-history-delta">↑ 2.6 pp</span></td></tr>
+<tr><td data-label="Manager">Drake Byrd</td><td data-label="Global rank">7,508 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,471</span></td><td data-label="Percentile">81.2%</td><td data-label="% change"><span class="global-history-delta">↑ 3.7 pp</span></td></tr>
+<tr><td data-label="Manager">Luke Lockwood</td><td data-label="Global rank">9,328 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,336</span></td><td data-label="Percentile">76.7%</td><td data-label="% change"><span class="global-history-delta">↓ 3.3 pp</span></td></tr>
+<tr><td data-label="Manager">Ryan Houseman</td><td data-label="Global rank">12,448 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,445</span></td><td data-label="Percentile">68.9%</td><td data-label="% change"><span class="global-history-delta">↑ 3.6 pp</span></td></tr>
+<tr><td data-label="Manager">Dylan Reid</td><td data-label="Global rank">13,866 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 202</span></td><td data-label="Percentile">65.4%</td><td data-label="% change"><span class="global-history-delta">↓ 0.5 pp</span></td></tr>
+<tr><td data-label="Manager">Justin Miller</td><td data-label="Global rank">13,866 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 4,246</span></td><td data-label="Percentile">65.4%</td><td data-label="% change"><span class="global-history-delta">↓ 10.6 pp</span></td></tr>
+<tr><td data-label="Manager">Ethan Ellsworth</td><td data-label="Global rank">14,135 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 479</span></td><td data-label="Percentile">64.7%</td><td data-label="% change"><span class="global-history-delta">↑ 1.2 pp</span></td></tr>
+<tr><td data-label="Manager">Alexander Chaban</td><td data-label="Global rank">16,953 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,821</span></td><td data-label="Percentile">57.7%</td><td data-label="% change"><span class="global-history-delta">↓ 7.0 pp</span></td></tr>
+<tr><td data-label="Manager">Julius Long</td><td data-label="Global rank">23,790 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,462</span></td><td data-label="Percentile">40.6%</td><td data-label="% change"><span class="global-history-delta">↑ 3.7 pp</span></td></tr>
+<tr><td data-label="Manager">Levi Morant</td><td data-label="Global rank">27,150 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,387</span></td><td data-label="Percentile">32.2%</td><td data-label="% change"><span class="global-history-delta">↓ 3.5 pp</span></td></tr>
+</tbody></table></div>
+</div>
+<div data-global-week-panel="13" hidden>
 <div class="table-wrap"><table class="global-history-table"><thead><tr><th>Manager</th><th>Global rank</th><th>Rank change</th><th>Percentile</th><th>% change</th></tr></thead><tbody>
 <tr><td data-label="Manager">Ryan Donlan</td><td data-label="Global rank">1,448 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,971</span></td><td data-label="Percentile">96.4%</td><td data-label="% change"><span class="global-history-delta">↑ 4.9 pp</span></td></tr>
 <tr><td data-label="Manager">Luke Lockwood</td><td data-label="Global rank">7,992 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 2,579</span></td><td data-label="Percentile">80.0%</td><td data-label="% change"><span class="global-history-delta">↑ 6.4 pp</span></td></tr>
@@ -232,6 +247,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <option value="Ryan Houseman">Ryan Houseman</option>
 </select></label>
 <div class="table-wrap"><table class="global-history-table"><thead><tr><th>GW</th><th>Manager rank</th><th>Rank change</th><th>Percentile</th><th>% change</th></tr></thead><tbody>
+<tr data-global-manager-row="Alexander Chaban"><td data-label="GW">14</td><td data-label="Manager rank">16,953 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,821</span></td><td data-label="Percentile">57.7%</td><td data-label="% change"><span class="global-history-delta">↓ 7.0 pp</span></td></tr>
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">13</td><td data-label="Manager rank">14,132 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,857</span></td><td data-label="Percentile">64.7%</td><td data-label="% change"><span class="global-history-delta">↓ 7.1 pp</span></td></tr>
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">12</td><td data-label="Manager rank">11,275 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 3,075</span></td><td data-label="Percentile">71.8%</td><td data-label="% change"><span class="global-history-delta">↓ 7.7 pp</span></td></tr>
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">11</td><td data-label="Manager rank">8,200 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 797</span></td><td data-label="Percentile">79.5%</td><td data-label="% change"><span class="global-history-delta">↓ 2.0 pp</span></td></tr>
@@ -243,6 +259,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">5</td><td data-label="Manager rank">19,002 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">52.5%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Alexander Chaban"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Drake Byrd"><td data-label="GW">14</td><td data-label="Manager rank">7,508 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,471</span></td><td data-label="Percentile">81.2%</td><td data-label="% change"><span class="global-history-delta">↑ 3.7 pp</span></td></tr>
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">13</td><td data-label="Manager rank">8,979 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,426</span></td><td data-label="Percentile">77.6%</td><td data-label="% change"><span class="global-history-delta">↓ 3.6 pp</span></td></tr>
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">12</td><td data-label="Manager rank">7,553 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,971</span></td><td data-label="Percentile">81.1%</td><td data-label="% change"><span class="global-history-delta">↑ 4.9 pp</span></td></tr>
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">11</td><td data-label="Manager rank">9,524 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,231</span></td><td data-label="Percentile">76.2%</td><td data-label="% change"><span class="global-history-delta">↑ 3.1 pp</span></td></tr>
@@ -254,6 +271,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">5</td><td data-label="Manager rank">8,476 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">78.8%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Drake Byrd"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Dylan Reid"><td data-label="GW">14</td><td data-label="Manager rank">13,866 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 202</span></td><td data-label="Percentile">65.4%</td><td data-label="% change"><span class="global-history-delta">↓ 0.5 pp</span></td></tr>
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">13</td><td data-label="Manager rank">13,664 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 4,216</span></td><td data-label="Percentile">65.9%</td><td data-label="% change"><span class="global-history-delta">↓ 10.5 pp</span></td></tr>
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">12</td><td data-label="Manager rank">9,448 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,056</span></td><td data-label="Percentile">76.4%</td><td data-label="% change"><span class="global-history-delta">↓ 2.6 pp</span></td></tr>
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">11</td><td data-label="Manager rank">8,392 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,121</span></td><td data-label="Percentile">79.0%</td><td data-label="% change"><span class="global-history-delta">↑ 2.8 pp</span></td></tr>
@@ -265,6 +283,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">5</td><td data-label="Manager rank">33,215 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">17.0%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Dylan Reid"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">14</td><td data-label="Manager rank">14,135 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 479</span></td><td data-label="Percentile">64.7%</td><td data-label="% change"><span class="global-history-delta">↑ 1.2 pp</span></td></tr>
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">13</td><td data-label="Manager rank">14,614 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 709</span></td><td data-label="Percentile">63.5%</td><td data-label="% change"><span class="global-history-delta">↑ 1.8 pp</span></td></tr>
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">12</td><td data-label="Manager rank">15,323 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 4,782</span></td><td data-label="Percentile">61.7%</td><td data-label="% change"><span class="global-history-delta">↑ 11.9 pp</span></td></tr>
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">11</td><td data-label="Manager rank">20,105 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 3,508</span></td><td data-label="Percentile">49.8%</td><td data-label="% change"><span class="global-history-delta">↑ 8.8 pp</span></td></tr>
@@ -276,6 +295,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">5</td><td data-label="Manager rank">18,509 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">53.8%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Ethan Ellsworth"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Julius Long"><td data-label="GW">14</td><td data-label="Manager rank">23,790 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,462</span></td><td data-label="Percentile">40.6%</td><td data-label="% change"><span class="global-history-delta">↑ 3.7 pp</span></td></tr>
 <tr data-global-manager-row="Julius Long"><td data-label="GW">13</td><td data-label="Manager rank">25,252 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 4</span></td><td data-label="Percentile">36.9%</td><td data-label="% change"><span class="global-history-delta">↓ 0.0 pp</span></td></tr>
 <tr data-global-manager-row="Julius Long"><td data-label="GW">12</td><td data-label="Manager rank">25,248 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 395</span></td><td data-label="Percentile">36.9%</td><td data-label="% change"><span class="global-history-delta">↓ 1.0 pp</span></td></tr>
 <tr data-global-manager-row="Julius Long"><td data-label="GW">11</td><td data-label="Manager rank">24,853 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 535</span></td><td data-label="Percentile">37.9%</td><td data-label="% change"><span class="global-history-delta">↑ 1.3 pp</span></td></tr>
@@ -287,6 +307,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Julius Long"><td data-label="GW">5</td><td data-label="Manager rank">21,508 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">46.3%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Julius Long"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Julius Long"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Justin Miller"><td data-label="GW">14</td><td data-label="Manager rank">13,866 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 4,246</span></td><td data-label="Percentile">65.4%</td><td data-label="% change"><span class="global-history-delta">↓ 10.6 pp</span></td></tr>
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">13</td><td data-label="Manager rank">9,620 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 794</span></td><td data-label="Percentile">76.0%</td><td data-label="% change"><span class="global-history-delta">↓ 2.0 pp</span></td></tr>
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">12</td><td data-label="Manager rank">8,826 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 24</span></td><td data-label="Percentile">78.0%</td><td data-label="% change"><span class="global-history-delta">↓ 0.1 pp</span></td></tr>
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">11</td><td data-label="Manager rank">8,802 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 220</span></td><td data-label="Percentile">78.0%</td><td data-label="% change"><span class="global-history-delta">↓ 0.5 pp</span></td></tr>
@@ -298,6 +319,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">5</td><td data-label="Manager rank">6,572 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">83.6%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Justin Miller"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Levi Morant"><td data-label="GW">14</td><td data-label="Manager rank">27,150 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,387</span></td><td data-label="Percentile">32.2%</td><td data-label="% change"><span class="global-history-delta">↓ 3.5 pp</span></td></tr>
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">13</td><td data-label="Manager rank">25,763 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 2,523</span></td><td data-label="Percentile">35.6%</td><td data-label="% change"><span class="global-history-delta">↑ 6.3 pp</span></td></tr>
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">12</td><td data-label="Manager rank">28,286 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 2,883</span></td><td data-label="Percentile">29.3%</td><td data-label="% change"><span class="global-history-delta">↓ 7.2 pp</span></td></tr>
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">11</td><td data-label="Manager rank">25,403 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,146</span></td><td data-label="Percentile">36.5%</td><td data-label="% change"><span class="global-history-delta">↑ 2.9 pp</span></td></tr>
@@ -309,6 +331,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">5</td><td data-label="Manager rank">22,004 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">45.0%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Levi Morant"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Luke Lockwood"><td data-label="GW">14</td><td data-label="Manager rank">9,328 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,336</span></td><td data-label="Percentile">76.7%</td><td data-label="% change"><span class="global-history-delta">↓ 3.3 pp</span></td></tr>
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">13</td><td data-label="Manager rank">7,992 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 2,579</span></td><td data-label="Percentile">80.0%</td><td data-label="% change"><span class="global-history-delta">↑ 6.4 pp</span></td></tr>
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">12</td><td data-label="Manager rank">10,571 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,276</span></td><td data-label="Percentile">73.6%</td><td data-label="% change"><span class="global-history-delta">↓ 3.2 pp</span></td></tr>
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">11</td><td data-label="Manager rank">9,295 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 966</span></td><td data-label="Percentile">76.8%</td><td data-label="% change"><span class="global-history-delta">↓ 2.4 pp</span></td></tr>
@@ -320,6 +343,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">5</td><td data-label="Manager rank">14,742 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">63.2%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Luke Lockwood"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Ryan Donlan"><td data-label="GW">14</td><td data-label="Manager rank">392 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,056</span></td><td data-label="Percentile">99.0%</td><td data-label="% change"><span class="global-history-delta">↑ 2.6 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">13</td><td data-label="Manager rank">1,448 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,971</span></td><td data-label="Percentile">96.4%</td><td data-label="% change"><span class="global-history-delta">↑ 4.9 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">12</td><td data-label="Manager rank">3,419 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 2,906</span></td><td data-label="Percentile">91.5%</td><td data-label="% change"><span class="global-history-delta">↑ 7.3 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">11</td><td data-label="Manager rank">6,325 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↓ 1,177</span></td><td data-label="Percentile">84.2%</td><td data-label="% change"><span class="global-history-delta">↓ 2.9 pp</span></td></tr>
@@ -331,6 +355,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">5</td><td data-label="Manager rank">30 / 40,030</td><td data-label="Rank change">—</td><td data-label="Percentile">99.9%</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">4</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
 <tr data-global-manager-row="Ryan Donlan"><td data-label="GW">3</td><td data-label="Manager rank">Not saved</td><td data-label="Rank change">—</td><td data-label="Percentile">—</td><td data-label="% change">—</td></tr>
+<tr data-global-manager-row="Ryan Houseman"><td data-label="GW">14</td><td data-label="Manager rank">12,448 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 1,445</span></td><td data-label="Percentile">68.9%</td><td data-label="% change"><span class="global-history-delta">↑ 3.6 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Houseman"><td data-label="GW">13</td><td data-label="Manager rank">13,893 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 368</span></td><td data-label="Percentile">65.3%</td><td data-label="% change"><span class="global-history-delta">↑ 0.9 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Houseman"><td data-label="GW">12</td><td data-label="Manager rank">14,261 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 4,383</span></td><td data-label="Percentile">64.4%</td><td data-label="% change"><span class="global-history-delta">↑ 10.9 pp</span></td></tr>
 <tr data-global-manager-row="Ryan Houseman"><td data-label="GW">11</td><td data-label="Manager rank">18,644 / 40,030</td><td data-label="Rank change"><span class="global-history-delta">↑ 3,224</span></td><td data-label="Percentile">53.4%</td><td data-label="% change"><span class="global-history-delta">↑ 8.1 pp</span></td></tr>
@@ -357,33 +382,36 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line" x1="170.0" y1="126.4" x2="232.0" y2="116.0" />
-<line class="global-chart-line" x1="232.0" y1="116.0" x2="294.0" y2="98.6" />
-<line class="global-chart-line" x1="294.0" y1="98.6" x2="356.0" y2="78.6" />
-<line class="global-chart-line" x1="356.0" y1="78.6" x2="418.0" y2="80.5" />
-<line class="global-chart-line" x1="418.0" y1="80.5" x2="480.0" y2="62.7" />
-<line class="global-chart-line" x1="480.0" y1="62.7" x2="542.0" y2="67.1" />
-<line class="global-chart-line" x1="542.0" y1="67.1" x2="604.0" y2="84.0" />
-<line class="global-chart-line" x1="604.0" y1="84.0" x2="666.0" y2="99.7" />
-<circle class="global-chart-point" cx="170.0" cy="126.4" r="4"><title>GW5: 52.5%</title></circle>
-<circle class="global-chart-point" cx="232.0" cy="116.0" r="4"><title>GW6: 57.3%</title></circle>
-<circle class="global-chart-point" cx="294.0" cy="98.6" r="4"><title>GW7: 65.2%</title></circle>
-<circle class="global-chart-point" cx="356.0" cy="78.6" r="4"><title>GW8: 74.3%</title></circle>
-<circle class="global-chart-point" cx="418.0" cy="80.5" r="4"><title>GW9: 73.4%</title></circle>
-<circle class="global-chart-point" cx="480.0" cy="62.7" r="4"><title>GW10: 81.5%</title></circle>
-<circle class="global-chart-point" cx="542.0" cy="67.1" r="4"><title>GW11: 79.5%</title></circle>
-<circle class="global-chart-point" cx="604.0" cy="84.0" r="4"><title>GW12: 71.8%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="99.7" r="4"><title>GW13: 64.7%</title></circle>
+<text class="global-chart-label" x="102.4" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="158.7" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="215.1" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="271.5" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="327.8" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="384.2" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="440.5" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="496.9" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="553.3" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="609.6" y="263" text-anchor="middle">13</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">14</text>
+<line class="global-chart-line" x1="158.7" y1="126.4" x2="215.1" y2="116.0" />
+<line class="global-chart-line" x1="215.1" y1="116.0" x2="271.5" y2="98.6" />
+<line class="global-chart-line" x1="271.5" y1="98.6" x2="327.8" y2="78.6" />
+<line class="global-chart-line" x1="327.8" y1="78.6" x2="384.2" y2="80.5" />
+<line class="global-chart-line" x1="384.2" y1="80.5" x2="440.5" y2="62.7" />
+<line class="global-chart-line" x1="440.5" y1="62.7" x2="496.9" y2="67.1" />
+<line class="global-chart-line" x1="496.9" y1="67.1" x2="553.3" y2="84.0" />
+<line class="global-chart-line" x1="553.3" y1="84.0" x2="609.6" y2="99.7" />
+<line class="global-chart-line" x1="609.6" y1="99.7" x2="666.0" y2="115.2" />
+<circle class="global-chart-point" cx="158.7" cy="126.4" r="4"><title>GW5: 52.5%</title></circle>
+<circle class="global-chart-point" cx="215.1" cy="116.0" r="4"><title>GW6: 57.3%</title></circle>
+<circle class="global-chart-point" cx="271.5" cy="98.6" r="4"><title>GW7: 65.2%</title></circle>
+<circle class="global-chart-point" cx="327.8" cy="78.6" r="4"><title>GW8: 74.3%</title></circle>
+<circle class="global-chart-point" cx="384.2" cy="80.5" r="4"><title>GW9: 73.4%</title></circle>
+<circle class="global-chart-point" cx="440.5" cy="62.7" r="4"><title>GW10: 81.5%</title></circle>
+<circle class="global-chart-point" cx="496.9" cy="67.1" r="4"><title>GW11: 79.5%</title></circle>
+<circle class="global-chart-point" cx="553.3" cy="84.0" r="4"><title>GW12: 71.8%</title></circle>
+<circle class="global-chart-point" cx="609.6" cy="99.7" r="4"><title>GW13: 64.7%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="115.2" r="4"><title>GW14: 57.7%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
@@ -402,33 +430,36 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line" x1="170.0" y1="68.6" x2="232.0" y2="102.2" />
-<line class="global-chart-line" x1="232.0" y1="102.2" x2="294.0" y2="104.8" />
-<line class="global-chart-line" x1="294.0" y1="104.8" x2="356.0" y2="110.1" />
-<line class="global-chart-line" x1="356.0" y1="110.1" x2="418.0" y2="104.4" />
-<line class="global-chart-line" x1="418.0" y1="104.4" x2="480.0" y2="81.1" />
-<line class="global-chart-line" x1="480.0" y1="81.1" x2="542.0" y2="74.3" />
-<line class="global-chart-line" x1="542.0" y1="74.3" x2="604.0" y2="63.5" />
-<line class="global-chart-line" x1="604.0" y1="63.5" x2="666.0" y2="71.3" />
-<circle class="global-chart-point" cx="170.0" cy="68.6" r="4"><title>GW5: 78.8%</title></circle>
-<circle class="global-chart-point" cx="232.0" cy="102.2" r="4"><title>GW6: 63.5%</title></circle>
-<circle class="global-chart-point" cx="294.0" cy="104.8" r="4"><title>GW7: 62.4%</title></circle>
-<circle class="global-chart-point" cx="356.0" cy="110.1" r="4"><title>GW8: 60.0%</title></circle>
-<circle class="global-chart-point" cx="418.0" cy="104.4" r="4"><title>GW9: 62.6%</title></circle>
-<circle class="global-chart-point" cx="480.0" cy="81.1" r="4"><title>GW10: 73.1%</title></circle>
-<circle class="global-chart-point" cx="542.0" cy="74.3" r="4"><title>GW11: 76.2%</title></circle>
-<circle class="global-chart-point" cx="604.0" cy="63.5" r="4"><title>GW12: 81.1%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="71.3" r="4"><title>GW13: 77.6%</title></circle>
+<text class="global-chart-label" x="102.4" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="158.7" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="215.1" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="271.5" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="327.8" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="384.2" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="440.5" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="496.9" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="553.3" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="609.6" y="263" text-anchor="middle">13</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">14</text>
+<line class="global-chart-line" x1="158.7" y1="68.6" x2="215.1" y2="102.2" />
+<line class="global-chart-line" x1="215.1" y1="102.2" x2="271.5" y2="104.8" />
+<line class="global-chart-line" x1="271.5" y1="104.8" x2="327.8" y2="110.1" />
+<line class="global-chart-line" x1="327.8" y1="110.1" x2="384.2" y2="104.4" />
+<line class="global-chart-line" x1="384.2" y1="104.4" x2="440.5" y2="81.1" />
+<line class="global-chart-line" x1="440.5" y1="81.1" x2="496.9" y2="74.3" />
+<line class="global-chart-line" x1="496.9" y1="74.3" x2="553.3" y2="63.5" />
+<line class="global-chart-line" x1="553.3" y1="63.5" x2="609.6" y2="71.3" />
+<line class="global-chart-line" x1="609.6" y1="71.3" x2="666.0" y2="63.3" />
+<circle class="global-chart-point" cx="158.7" cy="68.6" r="4"><title>GW5: 78.8%</title></circle>
+<circle class="global-chart-point" cx="215.1" cy="102.2" r="4"><title>GW6: 63.5%</title></circle>
+<circle class="global-chart-point" cx="271.5" cy="104.8" r="4"><title>GW7: 62.4%</title></circle>
+<circle class="global-chart-point" cx="327.8" cy="110.1" r="4"><title>GW8: 60.0%</title></circle>
+<circle class="global-chart-point" cx="384.2" cy="104.4" r="4"><title>GW9: 62.6%</title></circle>
+<circle class="global-chart-point" cx="440.5" cy="81.1" r="4"><title>GW10: 73.1%</title></circle>
+<circle class="global-chart-point" cx="496.9" cy="74.3" r="4"><title>GW11: 76.2%</title></circle>
+<circle class="global-chart-point" cx="553.3" cy="63.5" r="4"><title>GW12: 81.1%</title></circle>
+<circle class="global-chart-point" cx="609.6" cy="71.3" r="4"><title>GW13: 77.6%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="63.3" r="4"><title>GW14: 81.2%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
@@ -447,33 +478,36 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line" x1="170.0" y1="204.5" x2="232.0" y2="178.8" />
-<line class="global-chart-line" x1="232.0" y1="178.8" x2="294.0" y2="148.2" />
-<line class="global-chart-line" x1="294.0" y1="148.2" x2="356.0" y2="100.1" />
-<line class="global-chart-line" x1="356.0" y1="100.1" x2="418.0" y2="55.5" />
-<line class="global-chart-line" x1="418.0" y1="55.5" x2="480.0" y2="74.3" />
-<line class="global-chart-line" x1="480.0" y1="74.3" x2="542.0" y2="68.1" />
-<line class="global-chart-line" x1="542.0" y1="68.1" x2="604.0" y2="73.9" />
-<line class="global-chart-line" x1="604.0" y1="73.9" x2="666.0" y2="97.1" />
-<circle class="global-chart-point" cx="170.0" cy="204.5" r="4"><title>GW5: 17.0%</title></circle>
-<circle class="global-chart-point" cx="232.0" cy="178.8" r="4"><title>GW6: 28.7%</title></circle>
-<circle class="global-chart-point" cx="294.0" cy="148.2" r="4"><title>GW7: 42.6%</title></circle>
-<circle class="global-chart-point" cx="356.0" cy="100.1" r="4"><title>GW8: 64.5%</title></circle>
-<circle class="global-chart-point" cx="418.0" cy="55.5" r="4"><title>GW9: 84.8%</title></circle>
-<circle class="global-chart-point" cx="480.0" cy="74.3" r="4"><title>GW10: 76.2%</title></circle>
-<circle class="global-chart-point" cx="542.0" cy="68.1" r="4"><title>GW11: 79.0%</title></circle>
-<circle class="global-chart-point" cx="604.0" cy="73.9" r="4"><title>GW12: 76.4%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="97.1" r="4"><title>GW13: 65.9%</title></circle>
+<text class="global-chart-label" x="102.4" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="158.7" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="215.1" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="271.5" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="327.8" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="384.2" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="440.5" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="496.9" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="553.3" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="609.6" y="263" text-anchor="middle">13</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">14</text>
+<line class="global-chart-line" x1="158.7" y1="204.5" x2="215.1" y2="178.8" />
+<line class="global-chart-line" x1="215.1" y1="178.8" x2="271.5" y2="148.2" />
+<line class="global-chart-line" x1="271.5" y1="148.2" x2="327.8" y2="100.1" />
+<line class="global-chart-line" x1="327.8" y1="100.1" x2="384.2" y2="55.5" />
+<line class="global-chart-line" x1="384.2" y1="55.5" x2="440.5" y2="74.3" />
+<line class="global-chart-line" x1="440.5" y1="74.3" x2="496.9" y2="68.1" />
+<line class="global-chart-line" x1="496.9" y1="68.1" x2="553.3" y2="73.9" />
+<line class="global-chart-line" x1="553.3" y1="73.9" x2="609.6" y2="97.1" />
+<line class="global-chart-line" x1="609.6" y1="97.1" x2="666.0" y2="98.2" />
+<circle class="global-chart-point" cx="158.7" cy="204.5" r="4"><title>GW5: 17.0%</title></circle>
+<circle class="global-chart-point" cx="215.1" cy="178.8" r="4"><title>GW6: 28.7%</title></circle>
+<circle class="global-chart-point" cx="271.5" cy="148.2" r="4"><title>GW7: 42.6%</title></circle>
+<circle class="global-chart-point" cx="327.8" cy="100.1" r="4"><title>GW8: 64.5%</title></circle>
+<circle class="global-chart-point" cx="384.2" cy="55.5" r="4"><title>GW9: 84.8%</title></circle>
+<circle class="global-chart-point" cx="440.5" cy="74.3" r="4"><title>GW10: 76.2%</title></circle>
+<circle class="global-chart-point" cx="496.9" cy="68.1" r="4"><title>GW11: 79.0%</title></circle>
+<circle class="global-chart-point" cx="553.3" cy="73.9" r="4"><title>GW12: 76.4%</title></circle>
+<circle class="global-chart-point" cx="609.6" cy="97.1" r="4"><title>GW13: 65.9%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="98.2" r="4"><title>GW14: 65.4%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
@@ -492,33 +526,36 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line" x1="170.0" y1="123.7" x2="232.0" y2="139.5" />
-<line class="global-chart-line" x1="232.0" y1="139.5" x2="294.0" y2="156.8" />
-<line class="global-chart-line" x1="294.0" y1="156.8" x2="356.0" y2="169.9" />
-<line class="global-chart-line" x1="356.0" y1="169.9" x2="418.0" y2="155.9" />
-<line class="global-chart-line" x1="418.0" y1="155.9" x2="480.0" y2="151.8" />
-<line class="global-chart-line" x1="480.0" y1="151.8" x2="542.0" y2="132.5" />
-<line class="global-chart-line" x1="542.0" y1="132.5" x2="604.0" y2="106.2" />
-<line class="global-chart-line" x1="604.0" y1="106.2" x2="666.0" y2="102.3" />
-<circle class="global-chart-point" cx="170.0" cy="123.7" r="4"><title>GW5: 53.8%</title></circle>
-<circle class="global-chart-point" cx="232.0" cy="139.5" r="4"><title>GW6: 46.6%</title></circle>
-<circle class="global-chart-point" cx="294.0" cy="156.8" r="4"><title>GW7: 38.7%</title></circle>
-<circle class="global-chart-point" cx="356.0" cy="169.9" r="4"><title>GW8: 32.8%</title></circle>
-<circle class="global-chart-point" cx="418.0" cy="155.9" r="4"><title>GW9: 39.2%</title></circle>
-<circle class="global-chart-point" cx="480.0" cy="151.8" r="4"><title>GW10: 41.0%</title></circle>
-<circle class="global-chart-point" cx="542.0" cy="132.5" r="4"><title>GW11: 49.8%</title></circle>
-<circle class="global-chart-point" cx="604.0" cy="106.2" r="4"><title>GW12: 61.7%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="102.3" r="4"><title>GW13: 63.5%</title></circle>
+<text class="global-chart-label" x="102.4" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="158.7" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="215.1" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="271.5" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="327.8" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="384.2" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="440.5" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="496.9" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="553.3" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="609.6" y="263" text-anchor="middle">13</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">14</text>
+<line class="global-chart-line" x1="158.7" y1="123.7" x2="215.1" y2="139.5" />
+<line class="global-chart-line" x1="215.1" y1="139.5" x2="271.5" y2="156.8" />
+<line class="global-chart-line" x1="271.5" y1="156.8" x2="327.8" y2="169.9" />
+<line class="global-chart-line" x1="327.8" y1="169.9" x2="384.2" y2="155.9" />
+<line class="global-chart-line" x1="384.2" y1="155.9" x2="440.5" y2="151.8" />
+<line class="global-chart-line" x1="440.5" y1="151.8" x2="496.9" y2="132.5" />
+<line class="global-chart-line" x1="496.9" y1="132.5" x2="553.3" y2="106.2" />
+<line class="global-chart-line" x1="553.3" y1="106.2" x2="609.6" y2="102.3" />
+<line class="global-chart-line" x1="609.6" y1="102.3" x2="666.0" y2="99.7" />
+<circle class="global-chart-point" cx="158.7" cy="123.7" r="4"><title>GW5: 53.8%</title></circle>
+<circle class="global-chart-point" cx="215.1" cy="139.5" r="4"><title>GW6: 46.6%</title></circle>
+<circle class="global-chart-point" cx="271.5" cy="156.8" r="4"><title>GW7: 38.7%</title></circle>
+<circle class="global-chart-point" cx="327.8" cy="169.9" r="4"><title>GW8: 32.8%</title></circle>
+<circle class="global-chart-point" cx="384.2" cy="155.9" r="4"><title>GW9: 39.2%</title></circle>
+<circle class="global-chart-point" cx="440.5" cy="151.8" r="4"><title>GW10: 41.0%</title></circle>
+<circle class="global-chart-point" cx="496.9" cy="132.5" r="4"><title>GW11: 49.8%</title></circle>
+<circle class="global-chart-point" cx="553.3" cy="106.2" r="4"><title>GW12: 61.7%</title></circle>
+<circle class="global-chart-point" cx="609.6" cy="102.3" r="4"><title>GW13: 63.5%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="99.7" r="4"><title>GW14: 64.7%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
@@ -537,33 +574,36 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line" x1="170.0" y1="140.2" x2="232.0" y2="100.3" />
-<line class="global-chart-line" x1="232.0" y1="100.3" x2="294.0" y2="113.1" />
-<line class="global-chart-line" x1="294.0" y1="113.1" x2="356.0" y2="132.4" />
-<line class="global-chart-line" x1="356.0" y1="132.4" x2="418.0" y2="131.9" />
-<line class="global-chart-line" x1="418.0" y1="131.9" x2="480.0" y2="161.5" />
-<line class="global-chart-line" x1="480.0" y1="161.5" x2="542.0" y2="158.6" />
-<line class="global-chart-line" x1="542.0" y1="158.6" x2="604.0" y2="160.8" />
-<line class="global-chart-line" x1="604.0" y1="160.8" x2="666.0" y2="160.8" />
-<circle class="global-chart-point" cx="170.0" cy="140.2" r="4"><title>GW5: 46.3%</title></circle>
-<circle class="global-chart-point" cx="232.0" cy="100.3" r="4"><title>GW6: 64.4%</title></circle>
-<circle class="global-chart-point" cx="294.0" cy="113.1" r="4"><title>GW7: 58.6%</title></circle>
-<circle class="global-chart-point" cx="356.0" cy="132.4" r="4"><title>GW8: 49.8%</title></circle>
-<circle class="global-chart-point" cx="418.0" cy="131.9" r="4"><title>GW9: 50.0%</title></circle>
-<circle class="global-chart-point" cx="480.0" cy="161.5" r="4"><title>GW10: 36.6%</title></circle>
-<circle class="global-chart-point" cx="542.0" cy="158.6" r="4"><title>GW11: 37.9%</title></circle>
-<circle class="global-chart-point" cx="604.0" cy="160.8" r="4"><title>GW12: 36.9%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="160.8" r="4"><title>GW13: 36.9%</title></circle>
+<text class="global-chart-label" x="102.4" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="158.7" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="215.1" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="271.5" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="327.8" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="384.2" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="440.5" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="496.9" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="553.3" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="609.6" y="263" text-anchor="middle">13</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">14</text>
+<line class="global-chart-line" x1="158.7" y1="140.2" x2="215.1" y2="100.3" />
+<line class="global-chart-line" x1="215.1" y1="100.3" x2="271.5" y2="113.1" />
+<line class="global-chart-line" x1="271.5" y1="113.1" x2="327.8" y2="132.4" />
+<line class="global-chart-line" x1="327.8" y1="132.4" x2="384.2" y2="131.9" />
+<line class="global-chart-line" x1="384.2" y1="131.9" x2="440.5" y2="161.5" />
+<line class="global-chart-line" x1="440.5" y1="161.5" x2="496.9" y2="158.6" />
+<line class="global-chart-line" x1="496.9" y1="158.6" x2="553.3" y2="160.8" />
+<line class="global-chart-line" x1="553.3" y1="160.8" x2="609.6" y2="160.8" />
+<line class="global-chart-line" x1="609.6" y1="160.8" x2="666.0" y2="152.7" />
+<circle class="global-chart-point" cx="158.7" cy="140.2" r="4"><title>GW5: 46.3%</title></circle>
+<circle class="global-chart-point" cx="215.1" cy="100.3" r="4"><title>GW6: 64.4%</title></circle>
+<circle class="global-chart-point" cx="271.5" cy="113.1" r="4"><title>GW7: 58.6%</title></circle>
+<circle class="global-chart-point" cx="327.8" cy="132.4" r="4"><title>GW8: 49.8%</title></circle>
+<circle class="global-chart-point" cx="384.2" cy="131.9" r="4"><title>GW9: 50.0%</title></circle>
+<circle class="global-chart-point" cx="440.5" cy="161.5" r="4"><title>GW10: 36.6%</title></circle>
+<circle class="global-chart-point" cx="496.9" cy="158.6" r="4"><title>GW11: 37.9%</title></circle>
+<circle class="global-chart-point" cx="553.3" cy="160.8" r="4"><title>GW12: 36.9%</title></circle>
+<circle class="global-chart-point" cx="609.6" cy="160.8" r="4"><title>GW13: 36.9%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="152.7" r="4"><title>GW14: 40.6%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
@@ -582,33 +622,36 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line" x1="170.0" y1="58.1" x2="232.0" y2="87.1" />
-<line class="global-chart-line" x1="232.0" y1="87.1" x2="294.0" y2="70.6" />
-<line class="global-chart-line" x1="294.0" y1="70.6" x2="356.0" y2="51.1" />
-<line class="global-chart-line" x1="356.0" y1="51.1" x2="418.0" y2="63.0" />
-<line class="global-chart-line" x1="418.0" y1="63.0" x2="480.0" y2="69.2" />
-<line class="global-chart-line" x1="480.0" y1="69.2" x2="542.0" y2="70.4" />
-<line class="global-chart-line" x1="542.0" y1="70.4" x2="604.0" y2="70.5" />
-<line class="global-chart-line" x1="604.0" y1="70.5" x2="666.0" y2="74.9" />
-<circle class="global-chart-point" cx="170.0" cy="58.1" r="4"><title>GW5: 83.6%</title></circle>
-<circle class="global-chart-point" cx="232.0" cy="87.1" r="4"><title>GW6: 70.4%</title></circle>
-<circle class="global-chart-point" cx="294.0" cy="70.6" r="4"><title>GW7: 77.9%</title></circle>
-<circle class="global-chart-point" cx="356.0" cy="51.1" r="4"><title>GW8: 86.8%</title></circle>
-<circle class="global-chart-point" cx="418.0" cy="63.0" r="4"><title>GW9: 81.4%</title></circle>
-<circle class="global-chart-point" cx="480.0" cy="69.2" r="4"><title>GW10: 78.6%</title></circle>
-<circle class="global-chart-point" cx="542.0" cy="70.4" r="4"><title>GW11: 78.0%</title></circle>
-<circle class="global-chart-point" cx="604.0" cy="70.5" r="4"><title>GW12: 78.0%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="74.9" r="4"><title>GW13: 76.0%</title></circle>
+<text class="global-chart-label" x="102.4" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="158.7" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="215.1" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="271.5" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="327.8" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="384.2" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="440.5" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="496.9" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="553.3" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="609.6" y="263" text-anchor="middle">13</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">14</text>
+<line class="global-chart-line" x1="158.7" y1="58.1" x2="215.1" y2="87.1" />
+<line class="global-chart-line" x1="215.1" y1="87.1" x2="271.5" y2="70.6" />
+<line class="global-chart-line" x1="271.5" y1="70.6" x2="327.8" y2="51.1" />
+<line class="global-chart-line" x1="327.8" y1="51.1" x2="384.2" y2="63.0" />
+<line class="global-chart-line" x1="384.2" y1="63.0" x2="440.5" y2="69.2" />
+<line class="global-chart-line" x1="440.5" y1="69.2" x2="496.9" y2="70.4" />
+<line class="global-chart-line" x1="496.9" y1="70.4" x2="553.3" y2="70.5" />
+<line class="global-chart-line" x1="553.3" y1="70.5" x2="609.6" y2="74.9" />
+<line class="global-chart-line" x1="609.6" y1="74.9" x2="666.0" y2="98.2" />
+<circle class="global-chart-point" cx="158.7" cy="58.1" r="4"><title>GW5: 83.6%</title></circle>
+<circle class="global-chart-point" cx="215.1" cy="87.1" r="4"><title>GW6: 70.4%</title></circle>
+<circle class="global-chart-point" cx="271.5" cy="70.6" r="4"><title>GW7: 77.9%</title></circle>
+<circle class="global-chart-point" cx="327.8" cy="51.1" r="4"><title>GW8: 86.8%</title></circle>
+<circle class="global-chart-point" cx="384.2" cy="63.0" r="4"><title>GW9: 81.4%</title></circle>
+<circle class="global-chart-point" cx="440.5" cy="69.2" r="4"><title>GW10: 78.6%</title></circle>
+<circle class="global-chart-point" cx="496.9" cy="70.4" r="4"><title>GW11: 78.0%</title></circle>
+<circle class="global-chart-point" cx="553.3" cy="70.5" r="4"><title>GW12: 78.0%</title></circle>
+<circle class="global-chart-point" cx="609.6" cy="74.9" r="4"><title>GW13: 76.0%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="98.2" r="4"><title>GW14: 65.4%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
@@ -627,33 +670,36 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line" x1="170.0" y1="142.9" x2="232.0" y2="155.9" />
-<line class="global-chart-line" x1="232.0" y1="155.9" x2="294.0" y2="159.0" />
-<line class="global-chart-line" x1="294.0" y1="159.0" x2="356.0" y2="166.2" />
-<line class="global-chart-line" x1="356.0" y1="166.2" x2="418.0" y2="168.0" />
-<line class="global-chart-line" x1="418.0" y1="168.0" x2="480.0" y2="167.9" />
-<line class="global-chart-line" x1="480.0" y1="167.9" x2="542.0" y2="161.6" />
-<line class="global-chart-line" x1="542.0" y1="161.6" x2="604.0" y2="177.5" />
-<line class="global-chart-line" x1="604.0" y1="177.5" x2="666.0" y2="163.6" />
-<circle class="global-chart-point" cx="170.0" cy="142.9" r="4"><title>GW5: 45.0%</title></circle>
-<circle class="global-chart-point" cx="232.0" cy="155.9" r="4"><title>GW6: 39.1%</title></circle>
-<circle class="global-chart-point" cx="294.0" cy="159.0" r="4"><title>GW7: 37.7%</title></circle>
-<circle class="global-chart-point" cx="356.0" cy="166.2" r="4"><title>GW8: 34.4%</title></circle>
-<circle class="global-chart-point" cx="418.0" cy="168.0" r="4"><title>GW9: 33.6%</title></circle>
-<circle class="global-chart-point" cx="480.0" cy="167.9" r="4"><title>GW10: 33.7%</title></circle>
-<circle class="global-chart-point" cx="542.0" cy="161.6" r="4"><title>GW11: 36.5%</title></circle>
-<circle class="global-chart-point" cx="604.0" cy="177.5" r="4"><title>GW12: 29.3%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="163.6" r="4"><title>GW13: 35.6%</title></circle>
+<text class="global-chart-label" x="102.4" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="158.7" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="215.1" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="271.5" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="327.8" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="384.2" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="440.5" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="496.9" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="553.3" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="609.6" y="263" text-anchor="middle">13</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">14</text>
+<line class="global-chart-line" x1="158.7" y1="142.9" x2="215.1" y2="155.9" />
+<line class="global-chart-line" x1="215.1" y1="155.9" x2="271.5" y2="159.0" />
+<line class="global-chart-line" x1="271.5" y1="159.0" x2="327.8" y2="166.2" />
+<line class="global-chart-line" x1="327.8" y1="166.2" x2="384.2" y2="168.0" />
+<line class="global-chart-line" x1="384.2" y1="168.0" x2="440.5" y2="167.9" />
+<line class="global-chart-line" x1="440.5" y1="167.9" x2="496.9" y2="161.6" />
+<line class="global-chart-line" x1="496.9" y1="161.6" x2="553.3" y2="177.5" />
+<line class="global-chart-line" x1="553.3" y1="177.5" x2="609.6" y2="163.6" />
+<line class="global-chart-line" x1="609.6" y1="163.6" x2="666.0" y2="171.2" />
+<circle class="global-chart-point" cx="158.7" cy="142.9" r="4"><title>GW5: 45.0%</title></circle>
+<circle class="global-chart-point" cx="215.1" cy="155.9" r="4"><title>GW6: 39.1%</title></circle>
+<circle class="global-chart-point" cx="271.5" cy="159.0" r="4"><title>GW7: 37.7%</title></circle>
+<circle class="global-chart-point" cx="327.8" cy="166.2" r="4"><title>GW8: 34.4%</title></circle>
+<circle class="global-chart-point" cx="384.2" cy="168.0" r="4"><title>GW9: 33.6%</title></circle>
+<circle class="global-chart-point" cx="440.5" cy="167.9" r="4"><title>GW10: 33.7%</title></circle>
+<circle class="global-chart-point" cx="496.9" cy="161.6" r="4"><title>GW11: 36.5%</title></circle>
+<circle class="global-chart-point" cx="553.3" cy="177.5" r="4"><title>GW12: 29.3%</title></circle>
+<circle class="global-chart-point" cx="609.6" cy="163.6" r="4"><title>GW13: 35.6%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="171.2" r="4"><title>GW14: 32.2%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
@@ -672,33 +718,36 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line" x1="170.0" y1="103.0" x2="232.0" y2="74.9" />
-<line class="global-chart-line" x1="232.0" y1="74.9" x2="294.0" y2="77.3" />
-<line class="global-chart-line" x1="294.0" y1="77.3" x2="356.0" y2="98.2" />
-<line class="global-chart-line" x1="356.0" y1="98.2" x2="418.0" y2="87.3" />
-<line class="global-chart-line" x1="418.0" y1="87.3" x2="480.0" y2="67.8" />
-<line class="global-chart-line" x1="480.0" y1="67.8" x2="542.0" y2="73.1" />
-<line class="global-chart-line" x1="542.0" y1="73.1" x2="604.0" y2="80.1" />
-<line class="global-chart-line" x1="604.0" y1="80.1" x2="666.0" y2="65.9" />
-<circle class="global-chart-point" cx="170.0" cy="103.0" r="4"><title>GW5: 63.2%</title></circle>
-<circle class="global-chart-point" cx="232.0" cy="74.9" r="4"><title>GW6: 75.9%</title></circle>
-<circle class="global-chart-point" cx="294.0" cy="77.3" r="4"><title>GW7: 74.8%</title></circle>
-<circle class="global-chart-point" cx="356.0" cy="98.2" r="4"><title>GW8: 65.4%</title></circle>
-<circle class="global-chart-point" cx="418.0" cy="87.3" r="4"><title>GW9: 70.3%</title></circle>
-<circle class="global-chart-point" cx="480.0" cy="67.8" r="4"><title>GW10: 79.2%</title></circle>
-<circle class="global-chart-point" cx="542.0" cy="73.1" r="4"><title>GW11: 76.8%</title></circle>
-<circle class="global-chart-point" cx="604.0" cy="80.1" r="4"><title>GW12: 73.6%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="65.9" r="4"><title>GW13: 80.0%</title></circle>
+<text class="global-chart-label" x="102.4" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="158.7" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="215.1" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="271.5" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="327.8" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="384.2" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="440.5" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="496.9" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="553.3" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="609.6" y="263" text-anchor="middle">13</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">14</text>
+<line class="global-chart-line" x1="158.7" y1="103.0" x2="215.1" y2="74.9" />
+<line class="global-chart-line" x1="215.1" y1="74.9" x2="271.5" y2="77.3" />
+<line class="global-chart-line" x1="271.5" y1="77.3" x2="327.8" y2="98.2" />
+<line class="global-chart-line" x1="327.8" y1="98.2" x2="384.2" y2="87.3" />
+<line class="global-chart-line" x1="384.2" y1="87.3" x2="440.5" y2="67.8" />
+<line class="global-chart-line" x1="440.5" y1="67.8" x2="496.9" y2="73.1" />
+<line class="global-chart-line" x1="496.9" y1="73.1" x2="553.3" y2="80.1" />
+<line class="global-chart-line" x1="553.3" y1="80.1" x2="609.6" y2="65.9" />
+<line class="global-chart-line" x1="609.6" y1="65.9" x2="666.0" y2="73.3" />
+<circle class="global-chart-point" cx="158.7" cy="103.0" r="4"><title>GW5: 63.2%</title></circle>
+<circle class="global-chart-point" cx="215.1" cy="74.9" r="4"><title>GW6: 75.9%</title></circle>
+<circle class="global-chart-point" cx="271.5" cy="77.3" r="4"><title>GW7: 74.8%</title></circle>
+<circle class="global-chart-point" cx="327.8" cy="98.2" r="4"><title>GW8: 65.4%</title></circle>
+<circle class="global-chart-point" cx="384.2" cy="87.3" r="4"><title>GW9: 70.3%</title></circle>
+<circle class="global-chart-point" cx="440.5" cy="67.8" r="4"><title>GW10: 79.2%</title></circle>
+<circle class="global-chart-point" cx="496.9" cy="73.1" r="4"><title>GW11: 76.8%</title></circle>
+<circle class="global-chart-point" cx="553.3" cy="80.1" r="4"><title>GW12: 73.6%</title></circle>
+<circle class="global-chart-point" cx="609.6" cy="65.9" r="4"><title>GW13: 80.0%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="73.3" r="4"><title>GW14: 76.7%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
@@ -717,33 +766,36 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line" x1="170.0" y1="22.2" x2="232.0" y2="28.2" />
-<line class="global-chart-line" x1="232.0" y1="28.2" x2="294.0" y2="24.3" />
-<line class="global-chart-line" x1="294.0" y1="24.3" x2="356.0" y2="29.4" />
-<line class="global-chart-line" x1="356.0" y1="29.4" x2="418.0" y2="35.3" />
-<line class="global-chart-line" x1="418.0" y1="35.3" x2="480.0" y2="50.3" />
-<line class="global-chart-line" x1="480.0" y1="50.3" x2="542.0" y2="56.8" />
-<line class="global-chart-line" x1="542.0" y1="56.8" x2="604.0" y2="40.8" />
-<line class="global-chart-line" x1="604.0" y1="40.8" x2="666.0" y2="30.0" />
-<circle class="global-chart-point" cx="170.0" cy="22.2" r="4"><title>GW5: 99.9%</title></circle>
-<circle class="global-chart-point" cx="232.0" cy="28.2" r="4"><title>GW6: 97.2%</title></circle>
-<circle class="global-chart-point" cx="294.0" cy="24.3" r="4"><title>GW7: 98.9%</title></circle>
-<circle class="global-chart-point" cx="356.0" cy="29.4" r="4"><title>GW8: 96.6%</title></circle>
-<circle class="global-chart-point" cx="418.0" cy="35.3" r="4"><title>GW9: 93.9%</title></circle>
-<circle class="global-chart-point" cx="480.0" cy="50.3" r="4"><title>GW10: 87.1%</title></circle>
-<circle class="global-chart-point" cx="542.0" cy="56.8" r="4"><title>GW11: 84.2%</title></circle>
-<circle class="global-chart-point" cx="604.0" cy="40.8" r="4"><title>GW12: 91.5%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="30.0" r="4"><title>GW13: 96.4%</title></circle>
+<text class="global-chart-label" x="102.4" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="158.7" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="215.1" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="271.5" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="327.8" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="384.2" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="440.5" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="496.9" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="553.3" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="609.6" y="263" text-anchor="middle">13</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">14</text>
+<line class="global-chart-line" x1="158.7" y1="22.2" x2="215.1" y2="28.2" />
+<line class="global-chart-line" x1="215.1" y1="28.2" x2="271.5" y2="24.3" />
+<line class="global-chart-line" x1="271.5" y1="24.3" x2="327.8" y2="29.4" />
+<line class="global-chart-line" x1="327.8" y1="29.4" x2="384.2" y2="35.3" />
+<line class="global-chart-line" x1="384.2" y1="35.3" x2="440.5" y2="50.3" />
+<line class="global-chart-line" x1="440.5" y1="50.3" x2="496.9" y2="56.8" />
+<line class="global-chart-line" x1="496.9" y1="56.8" x2="553.3" y2="40.8" />
+<line class="global-chart-line" x1="553.3" y1="40.8" x2="609.6" y2="30.0" />
+<line class="global-chart-line" x1="609.6" y1="30.0" x2="666.0" y2="24.1" />
+<circle class="global-chart-point" cx="158.7" cy="22.2" r="4"><title>GW5: 99.9%</title></circle>
+<circle class="global-chart-point" cx="215.1" cy="28.2" r="4"><title>GW6: 97.2%</title></circle>
+<circle class="global-chart-point" cx="271.5" cy="24.3" r="4"><title>GW7: 98.9%</title></circle>
+<circle class="global-chart-point" cx="327.8" cy="29.4" r="4"><title>GW8: 96.6%</title></circle>
+<circle class="global-chart-point" cx="384.2" cy="35.3" r="4"><title>GW9: 93.9%</title></circle>
+<circle class="global-chart-point" cx="440.5" cy="50.3" r="4"><title>GW10: 87.1%</title></circle>
+<circle class="global-chart-point" cx="496.9" cy="56.8" r="4"><title>GW11: 84.2%</title></circle>
+<circle class="global-chart-point" cx="553.3" cy="40.8" r="4"><title>GW12: 91.5%</title></circle>
+<circle class="global-chart-point" cx="609.6" cy="30.0" r="4"><title>GW13: 96.4%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="24.1" r="4"><title>GW14: 99.0%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
@@ -762,33 +814,36 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line" x1="170.0" y1="148.3" x2="232.0" y2="180.3" />
-<line class="global-chart-line" x1="232.0" y1="180.3" x2="294.0" y2="165.3" />
-<line class="global-chart-line" x1="294.0" y1="165.3" x2="356.0" y2="108.0" />
-<line class="global-chart-line" x1="356.0" y1="108.0" x2="418.0" y2="134.0" />
-<line class="global-chart-line" x1="418.0" y1="134.0" x2="480.0" y2="142.2" />
-<line class="global-chart-line" x1="480.0" y1="142.2" x2="542.0" y2="124.5" />
-<line class="global-chart-line" x1="542.0" y1="124.5" x2="604.0" y2="100.4" />
-<line class="global-chart-line" x1="604.0" y1="100.4" x2="666.0" y2="98.3" />
-<circle class="global-chart-point" cx="170.0" cy="148.3" r="4"><title>GW5: 42.6%</title></circle>
-<circle class="global-chart-point" cx="232.0" cy="180.3" r="4"><title>GW6: 28.0%</title></circle>
-<circle class="global-chart-point" cx="294.0" cy="165.3" r="4"><title>GW7: 34.9%</title></circle>
-<circle class="global-chart-point" cx="356.0" cy="108.0" r="4"><title>GW8: 60.9%</title></circle>
-<circle class="global-chart-point" cx="418.0" cy="134.0" r="4"><title>GW9: 49.1%</title></circle>
-<circle class="global-chart-point" cx="480.0" cy="142.2" r="4"><title>GW10: 45.4%</title></circle>
-<circle class="global-chart-point" cx="542.0" cy="124.5" r="4"><title>GW11: 53.4%</title></circle>
-<circle class="global-chart-point" cx="604.0" cy="100.4" r="4"><title>GW12: 64.4%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="98.3" r="4"><title>GW13: 65.3%</title></circle>
+<text class="global-chart-label" x="102.4" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="158.7" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="215.1" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="271.5" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="327.8" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="384.2" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="440.5" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="496.9" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="553.3" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="609.6" y="263" text-anchor="middle">13</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">14</text>
+<line class="global-chart-line" x1="158.7" y1="148.3" x2="215.1" y2="180.3" />
+<line class="global-chart-line" x1="215.1" y1="180.3" x2="271.5" y2="165.3" />
+<line class="global-chart-line" x1="271.5" y1="165.3" x2="327.8" y2="108.0" />
+<line class="global-chart-line" x1="327.8" y1="108.0" x2="384.2" y2="134.0" />
+<line class="global-chart-line" x1="384.2" y1="134.0" x2="440.5" y2="142.2" />
+<line class="global-chart-line" x1="440.5" y1="142.2" x2="496.9" y2="124.5" />
+<line class="global-chart-line" x1="496.9" y1="124.5" x2="553.3" y2="100.4" />
+<line class="global-chart-line" x1="553.3" y1="100.4" x2="609.6" y2="98.3" />
+<line class="global-chart-line" x1="609.6" y1="98.3" x2="666.0" y2="90.4" />
+<circle class="global-chart-point" cx="158.7" cy="148.3" r="4"><title>GW5: 42.6%</title></circle>
+<circle class="global-chart-point" cx="215.1" cy="180.3" r="4"><title>GW6: 28.0%</title></circle>
+<circle class="global-chart-point" cx="271.5" cy="165.3" r="4"><title>GW7: 34.9%</title></circle>
+<circle class="global-chart-point" cx="327.8" cy="108.0" r="4"><title>GW8: 60.9%</title></circle>
+<circle class="global-chart-point" cx="384.2" cy="134.0" r="4"><title>GW9: 49.1%</title></circle>
+<circle class="global-chart-point" cx="440.5" cy="142.2" r="4"><title>GW10: 45.4%</title></circle>
+<circle class="global-chart-point" cx="496.9" cy="124.5" r="4"><title>GW11: 53.4%</title></circle>
+<circle class="global-chart-point" cx="553.3" cy="100.4" r="4"><title>GW12: 64.4%</title></circle>
+<circle class="global-chart-point" cx="609.6" cy="98.3" r="4"><title>GW13: 65.3%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="90.4" r="4"><title>GW14: 68.9%</title></circle>
 </svg>
 </div>
 <p class="global-chart-note">Line breaks mark weeks without a saved rank.</p>
@@ -796,6 +851,7 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 </div>
 <div data-global-panel="league" hidden>
 <div class="table-wrap"><table class="global-history-table"><thead><tr><th>GW</th><th>League rank</th><th>Rank change</th><th>Percentile</th><th>% change</th></tr></thead><tbody>
+<tr><td data-label="GW">14</td><td data-label="League rank">50 / 4,003</td><td data-label="Rank change"><span class="global-history-delta">↑ 20</span></td><td data-label="Percentile">98.8%</td><td data-label="% change"><span class="global-history-delta">↑ 0.5 pp</span></td></tr>
 <tr><td data-label="GW">13</td><td data-label="League rank">70 / 4,003</td><td data-label="Rank change"><span class="global-history-delta">↑ 5</span></td><td data-label="Percentile">98.3%</td><td data-label="% change"><span class="global-history-delta">↑ 0.1 pp</span></td></tr>
 <tr><td data-label="GW">12</td><td data-label="League rank">75 / 4,003</td><td data-label="Rank change"><span class="global-history-delta">↑ 41</span></td><td data-label="Percentile">98.2%</td><td data-label="% change"><span class="global-history-delta">↑ 1.0 pp</span></td></tr>
 <tr><td data-label="GW">11</td><td data-label="League rank">116 / 4,003</td><td data-label="Rank change"><span class="global-history-delta">↑ 92</span></td><td data-label="Percentile">97.1%</td><td data-label="% change"><span class="global-history-delta">↑ 2.3 pp</span></td></tr>
@@ -821,37 +877,40 @@ Ranks and percentiles are cumulative through each gameweek; changes compare with
 <line class="global-chart-grid" x1="46" y1="22.0" x2="666" y2="22.0" />
 <text class="global-chart-label" x="38" y="26.0" text-anchor="end">100%</text>
 <text class="global-chart-label" x="46.0" y="263" text-anchor="middle">3</text>
-<text class="global-chart-label" x="108.0" y="263" text-anchor="middle">4</text>
-<text class="global-chart-label" x="170.0" y="263" text-anchor="middle">5</text>
-<text class="global-chart-label" x="232.0" y="263" text-anchor="middle">6</text>
-<text class="global-chart-label" x="294.0" y="263" text-anchor="middle">7</text>
-<text class="global-chart-label" x="356.0" y="263" text-anchor="middle">8</text>
-<text class="global-chart-label" x="418.0" y="263" text-anchor="middle">9</text>
-<text class="global-chart-label" x="480.0" y="263" text-anchor="middle">10</text>
-<text class="global-chart-label" x="542.0" y="263" text-anchor="middle">11</text>
-<text class="global-chart-label" x="604.0" y="263" text-anchor="middle">12</text>
-<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">13</text>
-<line class="global-chart-line" x1="46.0" y1="69.1" x2="108.0" y2="38.1" />
-<line class="global-chart-line" x1="108.0" y1="38.1" x2="170.0" y2="30.2" />
-<line class="global-chart-line" x1="170.0" y1="30.2" x2="232.0" y2="29.8" />
-<line class="global-chart-line" x1="232.0" y1="29.8" x2="294.0" y2="40.2" />
-<line class="global-chart-line" x1="294.0" y1="40.2" x2="356.0" y2="34.1" />
-<line class="global-chart-line" x1="356.0" y1="34.1" x2="418.0" y2="31.8" />
-<line class="global-chart-line" x1="418.0" y1="31.8" x2="480.0" y2="33.4" />
-<line class="global-chart-line" x1="480.0" y1="33.4" x2="542.0" y2="28.3" />
-<line class="global-chart-line" x1="542.0" y1="28.3" x2="604.0" y2="26.1" />
-<line class="global-chart-line" x1="604.0" y1="26.1" x2="666.0" y2="25.8" />
+<text class="global-chart-label" x="102.4" y="263" text-anchor="middle">4</text>
+<text class="global-chart-label" x="158.7" y="263" text-anchor="middle">5</text>
+<text class="global-chart-label" x="215.1" y="263" text-anchor="middle">6</text>
+<text class="global-chart-label" x="271.5" y="263" text-anchor="middle">7</text>
+<text class="global-chart-label" x="327.8" y="263" text-anchor="middle">8</text>
+<text class="global-chart-label" x="384.2" y="263" text-anchor="middle">9</text>
+<text class="global-chart-label" x="440.5" y="263" text-anchor="middle">10</text>
+<text class="global-chart-label" x="496.9" y="263" text-anchor="middle">11</text>
+<text class="global-chart-label" x="553.3" y="263" text-anchor="middle">12</text>
+<text class="global-chart-label" x="609.6" y="263" text-anchor="middle">13</text>
+<text class="global-chart-label" x="666.0" y="263" text-anchor="middle">14</text>
+<line class="global-chart-line" x1="46.0" y1="69.1" x2="102.4" y2="38.1" />
+<line class="global-chart-line" x1="102.4" y1="38.1" x2="158.7" y2="30.2" />
+<line class="global-chart-line" x1="158.7" y1="30.2" x2="215.1" y2="29.8" />
+<line class="global-chart-line" x1="215.1" y1="29.8" x2="271.5" y2="40.2" />
+<line class="global-chart-line" x1="271.5" y1="40.2" x2="327.8" y2="34.1" />
+<line class="global-chart-line" x1="327.8" y1="34.1" x2="384.2" y2="31.8" />
+<line class="global-chart-line" x1="384.2" y1="31.8" x2="440.5" y2="33.4" />
+<line class="global-chart-line" x1="440.5" y1="33.4" x2="496.9" y2="28.3" />
+<line class="global-chart-line" x1="496.9" y1="28.3" x2="553.3" y2="26.1" />
+<line class="global-chart-line" x1="553.3" y1="26.1" x2="609.6" y2="25.8" />
+<line class="global-chart-line" x1="609.6" y1="25.8" x2="666.0" y2="24.7" />
 <circle class="global-chart-point" cx="46.0" cy="69.1" r="4"><title>GW3: 78.6%</title></circle>
-<circle class="global-chart-point" cx="108.0" cy="38.1" r="4"><title>GW4: 92.7%</title></circle>
-<circle class="global-chart-point" cx="170.0" cy="30.2" r="4"><title>GW5: 96.3%</title></circle>
-<circle class="global-chart-point" cx="232.0" cy="29.8" r="4"><title>GW6: 96.5%</title></circle>
-<circle class="global-chart-point" cx="294.0" cy="40.2" r="4"><title>GW7: 91.7%</title></circle>
-<circle class="global-chart-point" cx="356.0" cy="34.1" r="4"><title>GW8: 94.5%</title></circle>
-<circle class="global-chart-point" cx="418.0" cy="31.8" r="4"><title>GW9: 95.5%</title></circle>
-<circle class="global-chart-point" cx="480.0" cy="33.4" r="4"><title>GW10: 94.8%</title></circle>
-<circle class="global-chart-point" cx="542.0" cy="28.3" r="4"><title>GW11: 97.1%</title></circle>
-<circle class="global-chart-point" cx="604.0" cy="26.1" r="4"><title>GW12: 98.2%</title></circle>
-<circle class="global-chart-point" cx="666.0" cy="25.8" r="4"><title>GW13: 98.3%</title></circle>
+<circle class="global-chart-point" cx="102.4" cy="38.1" r="4"><title>GW4: 92.7%</title></circle>
+<circle class="global-chart-point" cx="158.7" cy="30.2" r="4"><title>GW5: 96.3%</title></circle>
+<circle class="global-chart-point" cx="215.1" cy="29.8" r="4"><title>GW6: 96.5%</title></circle>
+<circle class="global-chart-point" cx="271.5" cy="40.2" r="4"><title>GW7: 91.7%</title></circle>
+<circle class="global-chart-point" cx="327.8" cy="34.1" r="4"><title>GW8: 94.5%</title></circle>
+<circle class="global-chart-point" cx="384.2" cy="31.8" r="4"><title>GW9: 95.5%</title></circle>
+<circle class="global-chart-point" cx="440.5" cy="33.4" r="4"><title>GW10: 94.8%</title></circle>
+<circle class="global-chart-point" cx="496.9" cy="28.3" r="4"><title>GW11: 97.1%</title></circle>
+<circle class="global-chart-point" cx="553.3" cy="26.1" r="4"><title>GW12: 98.2%</title></circle>
+<circle class="global-chart-point" cx="609.6" cy="25.8" r="4"><title>GW13: 98.3%</title></circle>
+<circle class="global-chart-point" cx="666.0" cy="24.7" r="4"><title>GW14: 98.8%</title></circle>
 </svg>
 </div>
 </div>
@@ -877,16 +936,16 @@ Reigns, defenses, fight records, and the weekly belt path follow the same rules 
 
 </details>
 
-Current holder: Luke Lockwood.
+Current holder: Dylan Reid.
 
 ### Holder Summary
 
 | Team | Manager | Number of Reigns | Longest Defense Run | Current Holder |
 |---|---|---|---|---|
-| `Into the WOODwork*` | Luke Lockwood | 1 | 0 | Yes |
+| `Joao Bonito` | Dylan Reid | 2 | 3 | Yes |
 | `***NoHaalandNoParty` | Ryan Donlan | 1 | 5 |  |
-| `Joao Bonito` | Dylan Reid | 1 | 3 |  |
 | `Szoboszlickin good` | Ryan Houseman | 1 | 2 |  |
+| `Into the WOODwork*` | Luke Lockwood | 1 | 0 |  |
 | `*Saka It To Me Baby` | Levi Morant | 0 | 0 |  |
 | `Amorim de mi vida` | Julius Long | 0 | 0 |  |
 | `Bruno’s Balebas` | Drake Byrd | 0 | 0 |  |
@@ -898,16 +957,16 @@ Current holder: Luke Lockwood.
 
 | Team | Manager | Belt Fight Record | Avg Score in Belt Fights | Diff vs Non-Belt Avg |
 |---|---|---|---|---|
-| `***NoHaalandNoParty` | Ryan Donlan | 5-1 | 57.0 | +16.4 |
-| `Amorim de mi vida` | Julius Long | 0-1 | 55.0 | +17.7 |
-| `Joao Bonito` | Dylan Reid | 4-1 | 54.0 | +19.2 |
-| `Into the WOODwork*` | Luke Lockwood | 1-0 | 50.0 | +6.4 |
-| `Sue-nited FC**` | Justin Miller | 0-2 | 46.5 | +3.6 |
-| `Bruno’s Balebas` | Drake Byrd | 0-2 | 45.5 | +2.1 |
-| `Szoboszlickin good` | Ryan Houseman | 3-1 | 45.5 | +4.9 |
-| `*Saka It To Me Baby` | Levi Morant | 0-2 | 42.5 | +4.7 |
-| `Thanksgiving Cherki` | Ethan Ellsworth | 0-2 | 35.0 | -8.1 |
-| `ChabosSpurs@Law` | Alexander Chaban | 0-1 | 23.0 | -20.6 |
+| `***NoHaalandNoParty` | Ryan Donlan | 5-1 | 57.0 | +12.5 |
+| `Amorim de mi vida` | Julius Long | 0-1 | 55.0 | +17.2 |
+| `Joao Bonito` | Dylan Reid | 5-1 | 51.2 | +16.4 |
+| `Sue-nited FC**` | Justin Miller | 0-2 | 46.5 | +5.5 |
+| `Bruno’s Balebas` | Drake Byrd | 0-2 | 45.5 | +1.9 |
+| `Szoboszlickin good` | Ryan Houseman | 3-1 | 45.5 | +4.6 |
+| `*Saka It To Me Baby` | Levi Morant | 0-2 | 42.5 | +5.2 |
+| `Into the WOODwork*` | Luke Lockwood | 1-1 | 41.0 | -2.6 |
+| `Thanksgiving Cherki` | Ethan Ellsworth | 0-2 | 35.0 | -7.8 |
+| `ChabosSpurs@Law` | Alexander Chaban | 0-1 | 23.0 | -19.3 |
 
 ### Week-By-Week Belt Path
 
@@ -926,7 +985,8 @@ Current holder: Luke Lockwood.
 | 11 | Ryan Houseman | Levi Morant | 50-42 | Ryan Houseman |
 | 12 | Ryan Houseman | Drake Byrd | 56-52 | Ryan Houseman |
 | 13 | Ryan Houseman | Luke Lockwood | 39-50 | Luke Lockwood |
-| 14 | Luke Lockwood | Dylan Reid | — | Pending |
+| 14 | Luke Lockwood | Dylan Reid | 32-37 | Dylan Reid |
+| 15 | Dylan Reid | Ryan Donlan | — | Pending |
 
 </details>
 
@@ -1163,7 +1223,7 @@ Each manager's complete 15-player roster, grouped by position.
 <details>
 <summary><h2>Winning And Losing Streaks</h2></summary>
 
-Calculated through GW13.
+Calculated through GW14.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1176,21 +1236,21 @@ This section uses the same definitions and calculations as the prior season page
 |---|---|---|---|---|
 | `ChabosSpurs@Law` | 6 | 6-11 | 2 | 1-2 |
 | `***NoHaalandNoParty` | 5 | 1-5 | 6 | 6-11 |
-| `Sue-nited FC**` | 4 | 3-6 | 2 | 1-2 |
+| `Sue-nited FC**` | 4 | 3-6 | 2 | 1-2, 13-14 |
 | `Joao Bonito` | 4 | 6-9 | 3 | 3-5 |
 | `Bruno’s Balebas` | 3 | 1-3, 9-11 | 2 | 12-13 |
 | `Szoboszlickin good` | 3 | 10-12 | 2 | 5-6 |
 | `Into the WOODwork*` | 3 | 8-10 | 3 | 2-4 |
 | `Amorim de mi vida` | 1 | 4, 6, 9, 13 | 3 | 1-3, 10-12 |
 | `Thanksgiving Cherki` | 1 | 2, 5, 11, 13 | 5 | 6-10 |
-| `*Saka It To Me Baby` | 1 | 1, 3, 7 | 6 | 8-13 |
+| `*Saka It To Me Baby` | 1 | 1, 3, 7 | 7 | 8-14 |
 
 </details>
 
 <details>
 <summary><h2>Score Bands</h2></summary>
 
-Calculated through GW13.
+Calculated through GW14.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1201,23 +1261,23 @@ Cutoff ties are included in the higher band. A score can never count in both Top
 
 | Team | Top 1 | Top 3 | Top 5 | Bottom 5 | Bottom 3 | Bottom 1 |
 |---|---|---|---|---|---|---|
-| `***NoHaalandNoParty` | 38% | 46% | 62% | 38% | 31% | 15% |
-| `Joao Bonito` | 15% | 46% | 46% | 54% | 46% | 15% |
-| `Thanksgiving Cherki` | 15% | 38% | 62% | 38% | 15% | 8% |
-| `Into the WOODwork*` | 15% | 38% | 46% | 54% | 46% | 8% |
-| `Bruno’s Balebas` | 8% | 31% | 69% | 31% | 31% | 0% |
-| `ChabosSpurs@Law` | 8% | 31% | 62% | 38% | 38% | 15% |
-| `Sue-nited FC**` | 8% | 23% | 62% | 38% | 15% | 0% |
-| `Szoboszlickin good` | 8% | 23% | 46% | 54% | 15% | 15% |
-| `Amorim de mi vida` | 8% | 23% | 23% | 77% | 46% | 15% |
-| `*Saka It To Me Baby` | 0% | 15% | 38% | 62% | 23% | 8% |
+| `***NoHaalandNoParty` | 43% | 50% | 64% | 36% | 29% | 14% |
+| `Joao Bonito` | 14% | 43% | 43% | 57% | 43% | 14% |
+| `Thanksgiving Cherki` | 14% | 36% | 64% | 36% | 14% | 7% |
+| `Into the WOODwork*` | 14% | 36% | 43% | 57% | 43% | 7% |
+| `Bruno’s Balebas` | 7% | 36% | 71% | 29% | 29% | 0% |
+| `ChabosSpurs@Law` | 7% | 29% | 57% | 43% | 43% | 14% |
+| `Szoboszlickin good` | 7% | 29% | 50% | 50% | 14% | 14% |
+| `Sue-nited FC**` | 7% | 21% | 57% | 43% | 21% | 7% |
+| `Amorim de mi vida` | 7% | 21% | 29% | 71% | 43% | 14% |
+| `*Saka It To Me Baby` | 0% | 14% | 36% | 64% | 29% | 7% |
 
 </details>
 
 <details>
 <summary><h2>True Table / All-Play xPts</h2></summary>
 
-Calculated through GW13.
+Calculated through GW14.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1228,23 +1288,23 @@ This section uses the same definitions and calculations as the prior season page
 
 | True Rank | Team | xPts | Real H2H Pts | PF | Avg Weekly Rank |
 |---|---|---|---|---|---|
-| 1 | `***NoHaalandNoParty` | 22.0 | 21 | 626 | 4.77 |
-| 2 | `Thanksgiving Cherki` | 21.8 | 12 | 544 | 4.77 |
-| 3 | `Sue-nited FC**` | 21.1 | 21 | 565 | 5.08 |
-| 4 | `Bruno’s Balebas` | 21.0 | 24 | 568 | 5.00 |
-| 5 | `Into the WOODwork*` | 19.1 | 24 | 573 | 5.38 |
-| 6 | `Joao Bonito` | 18.9 | 21 | 548 | 5.54 |
-| 7 | `Szoboszlickin good` | 18.9 | 24 | 547 | 5.54 |
-| 8 | `ChabosSpurs@Law` | 18.9 | 27 | 546 | 5.54 |
-| 9 | `*Saka It To Me Baby` | 16.9 | 9 | 501 | 6.00 |
-| 10 | `Amorim de mi vida` | 15.1 | 12 | 503 | 6.46 |
+| 1 | `***NoHaalandNoParty` | 25.0 | 24 | 698 | 4.50 |
+| 2 | `Bruno’s Balebas` | 23.7 | 27 | 614 | 4.79 |
+| 3 | `Thanksgiving Cherki` | 23.4 | 12 | 584 | 4.79 |
+| 4 | `Szoboszlickin good` | 21.2 | 27 | 591 | 5.36 |
+| 5 | `Sue-nited FC**` | 21.1 | 21 | 585 | 5.43 |
+| 6 | `Joao Bonito` | 20.2 | 24 | 585 | 5.57 |
+| 7 | `Into the WOODwork*` | 20.1 | 24 | 605 | 5.50 |
+| 8 | `ChabosSpurs@Law` | 19.2 | 30 | 573 | 5.79 |
+| 9 | `*Saka It To Me Baby` | 17.6 | 9 | 532 | 6.14 |
+| 10 | `Amorim de mi vida` | 17.1 | 12 | 546 | 6.29 |
 
 </details>
 
 <details>
 <summary><h2>Schedule Luck</h2></summary>
 
-Calculated through GW13.
+Calculated through GW14.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1255,23 +1315,23 @@ This section uses the same definitions and calculations as the prior season page
 
 | Team | Actual H2H Pts | xPts | Luck | PA |
 |---|---|---|---|---|
-| `ChabosSpurs@Law` | 27 | 18.9 | +8.1 | 488 |
-| `Szoboszlickin good` | 24 | 18.9 | +5.1 | 495 |
-| `Into the WOODwork*` | 24 | 19.1 | +4.9 | 492 |
-| `Bruno’s Balebas` | 24 | 21.0 | +3.0 | 554 |
-| `Joao Bonito` | 21 | 18.9 | +2.1 | 506 |
-| `Sue-nited FC**` | 21 | 21.1 | -0.1 | 565 |
-| `***NoHaalandNoParty` | 21 | 22.0 | -1.0 | 538 |
-| `Amorim de mi vida` | 12 | 15.1 | -3.1 | 628 |
-| `*Saka It To Me Baby` | 9 | 16.9 | -7.9 | 608 |
-| `Thanksgiving Cherki` | 12 | 21.8 | -9.8 | 647 |
+| `ChabosSpurs@Law` | 30 | 19.2 | +10.8 | 508 |
+| `Szoboszlickin good` | 27 | 21.2 | +5.8 | 535 |
+| `Into the WOODwork*` | 24 | 20.1 | +3.9 | 529 |
+| `Joao Bonito` | 24 | 20.2 | +3.8 | 538 |
+| `Bruno’s Balebas` | 27 | 23.7 | +3.3 | 585 |
+| `Sue-nited FC**` | 21 | 21.1 | -0.1 | 592 |
+| `***NoHaalandNoParty` | 24 | 25.0 | -1.0 | 581 |
+| `Amorim de mi vida` | 12 | 17.1 | -5.1 | 700 |
+| `*Saka It To Me Baby` | 9 | 17.6 | -8.6 | 654 |
+| `Thanksgiving Cherki` | 12 | 23.4 | -11.4 | 691 |
 
 </details>
 
 <details>
 <summary><h2>Bad Beats And Soft Wins</h2></summary>
 
-Calculated through GW13.
+Calculated through GW14.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1282,16 +1342,16 @@ Bad beats are losses from the tie-aware top half; soft wins are wins from the bo
 
 | Team | Bad Beats | Soft Wins | Timing Balance |
 |---|---|---|---|
-| `Thanksgiving Cherki` | 4 | 0 | -4 |
+| `Thanksgiving Cherki` | 5 | 0 | -5 |
 | `*Saka It To Me Baby` | 3 | 1 | -2 |
 | `Bruno’s Balebas` | 2 | 1 | -1 |
 | `Sue-nited FC**` | 2 | 1 | -1 |
+| `Amorim de mi vida` | 2 | 2 | 0 |
 | `***NoHaalandNoParty` | 1 | 0 | -1 |
-| `Amorim de mi vida` | 1 | 2 | 1 |
-| `ChabosSpurs@Law` | 1 | 2 | 1 |
+| `ChabosSpurs@Law` | 1 | 3 | 2 |
 | `Into the WOODwork*` | 1 | 3 | 2 |
 | `Szoboszlickin good` | 1 | 3 | 2 |
-| `Joao Bonito` | 0 | 1 | 1 |
+| `Joao Bonito` | 0 | 2 | 2 |
 
 ### Manager Timing Details
 
@@ -1327,13 +1387,17 @@ Bad beats are losses from the tie-aware top half; soft wins are wins from the bo
 | 13 | Alexander Chaban | 26 | Dylan Reid | 20 | 37.5 | Soft Win |
 | 13 | Luke Lockwood | 50 | Ryan Houseman | 39 | 37.5 | Bad Beat |
 | 13 | Julius Long | 36 | Drake Byrd | 31 | 37.5 | Soft Win |
+| 14 | Ryan Donlan | 72 | Julius Long | 43 | 38.5 | Bad Beat |
+| 14 | Ryan Houseman | 44 | Ethan Ellsworth | 40 | 38.5 | Bad Beat |
+| 14 | Alexander Chaban | 27 | Justin Miller | 20 | 38.5 | Soft Win |
+| 14 | Dylan Reid | 37 | Luke Lockwood | 32 | 38.5 | Soft Win |
 
 </details>
 
 <details>
 <summary><h2>Weekly Scoring And Boom/Bust</h2></summary>
 
-Calculated through GW13.
+Calculated through GW14.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1344,16 +1408,16 @@ Average, median, standard deviation, best/worst scores, and weekly extremes matc
 
 | Team | Avg | Median | Stdev | Best | Worst | Top Scores | Bottom Scores |
 |---|---|---|---|---|---|---|---|
-| `***NoHaalandNoParty` | 48.2 | 42.0 | 18.6 | 83 | 25 | 5 | 2 |
-| `Bruno’s Balebas` | 43.7 | 40.0 | 14.1 | 82 | 26 | 1 | 0 |
-| `Joao Bonito` | 42.2 | 38.0 | 14.1 | 71 | 20 | 2 | 2 |
-| `Into the WOODwork*` | 44.1 | 40.0 | 13.4 | 75 | 27 | 2 | 1 |
-| `Amorim de mi vida` | 38.7 | 36.0 | 12.8 | 65 | 24 | 1 | 2 |
-| `ChabosSpurs@Law` | 42.0 | 44.0 | 12.4 | 62 | 23 | 1 | 2 |
-| `Szoboszlickin good` | 42.1 | 39.0 | 12.0 | 68 | 24 | 1 | 2 |
-| `Thanksgiving Cherki` | 41.8 | 43.0 | 9.8 | 57 | 24 | 2 | 1 |
-| `Sue-nited FC**` | 43.5 | 42.0 | 9.3 | 57 | 25 | 1 | 0 |
-| `*Saka It To Me Baby` | 38.5 | 37.0 | 6.0 | 48 | 26 | 0 | 1 |
+| `***NoHaalandNoParty` | 49.9 | 43.5 | 19.0 | 83 | 25 | 6 | 2 |
+| `Bruno’s Balebas` | 43.9 | 42.0 | 13.6 | 82 | 26 | 1 | 0 |
+| `Joao Bonito` | 41.8 | 37.5 | 13.6 | 71 | 20 | 2 | 2 |
+| `Into the WOODwork*` | 43.2 | 38.5 | 13.3 | 75 | 27 | 2 | 1 |
+| `ChabosSpurs@Law` | 40.9 | 42.5 | 12.6 | 62 | 23 | 1 | 2 |
+| `Amorim de mi vida` | 39.0 | 36.5 | 12.3 | 65 | 24 | 1 | 2 |
+| `Szoboszlickin good` | 42.2 | 39.5 | 11.5 | 68 | 24 | 1 | 2 |
+| `Sue-nited FC**` | 41.8 | 41.0 | 10.8 | 57 | 20 | 1 | 1 |
+| `Thanksgiving Cherki` | 41.7 | 41.5 | 9.5 | 57 | 24 | 2 | 1 |
+| `*Saka It To Me Baby` | 38.0 | 37.0 | 6.1 | 48 | 26 | 0 | 1 |
 
 ### Biggest Single-Week Scores
 
@@ -1363,6 +1427,7 @@ Average, median, standard deviation, best/worst scores, and weekly extremes matc
 | 2 | `Bruno’s Balebas` | 82 | 3 | 0 |
 | 4 | `***NoHaalandNoParty` | 81 | 3 | 1 |
 | 1 | `Into the WOODwork*` | 75 | 3 | 0 |
+| 14 | `***NoHaalandNoParty` | 72 | 3 | 0 |
 | 9 | `Joao Bonito` | 71 | 1 | 0 |
 | 8 | `Szoboszlickin good` | 68 | 3 | 0 |
 | 6 | `Amorim de mi vida` | 65 | 2 | 0 |
@@ -1378,14 +1443,13 @@ Average, median, standard deviation, best/worst scores, and weekly extremes matc
 | 5 | `***NoHaalandNoParty` | 57 | 2 | 0 |
 | 5 | `Thanksgiving Cherki` | 57 | 1 | 1 |
 | 8 | `Sue-nited FC**` | 57 | 1 | 0 |
-| 12 | `Thanksgiving Cherki` | 57 | 2 | 0 |
 
 </details>
 
 <details>
 <summary><h2>Lineup Efficiency</h2></summary>
 
-Official lineup decisions through GW13, compared with each squad's highest-scoring legal XI.
+Official lineup decisions through GW14, compared with each squad's highest-scoring legal XI.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1403,16 +1467,16 @@ Official lineup decisions through GW13, compared with each squad's highest-scori
 
 | Rank | Team | Actual | Optimal | Missed | Efficiency | Perfect GWs | Recoverable Results | Worst Miss |
 |---|---|---|---|---|---|---|---|---|
-| 1 | `***NoHaalandNoParty` | 626 | 648 | 22 | 96.6% | 6/13 | 1 | GW4 (+6) |
-| 2 | `ChabosSpurs@Law` | 546 | 576 | 30 | 94.8% | 6/13 | 0 | GW9 (+9) |
-| 3 | `Amorim de mi vida` | 503 | 536 | 33 | 93.8% | 7/13 | 1 | GW11 (+9) |
-| 4 | `Szoboszlickin good` | 547 | 587 | 40 | 93.2% | 3/13 | 1 | GW10 (+13) |
-| 5 | `Thanksgiving Cherki` | 544 | 588 | 44 | 92.5% | 1/13 | 1 | GW8 (+10) |
-| 6 | `Joao Bonito` | 548 | 593 | 45 | 92.4% | 6/13 | 2 | GW10 (+12) |
-| 7 | `Bruno’s Balebas` | 568 | 621 | 53 | 91.5% | 4/13 | 0 | GW3 (+15) |
-| 8 | `Sue-nited FC**` | 565 | 619 | 54 | 91.3% | 1/13 | 2 | GW7 (+9) |
-| 9 | `*Saka It To Me Baby` | 501 | 557 | 56 | 89.9% | 1/13 | 5 | GW12 (+14) |
-| 10 | `Into the WOODwork*` | 573 | 668 | 95 | 85.8% | 0/13 | 1 | GW6 (+15) |
+| 1 | `***NoHaalandNoParty` | 698 | 720 | 22 | 96.9% | 7/14 | 1 | GW4 (+6) |
+| 2 | `ChabosSpurs@Law` | 573 | 606 | 33 | 94.6% | 6/14 | 0 | GW9 (+9) |
+| 3 | `Amorim de mi vida` | 546 | 586 | 40 | 93.2% | 7/14 | 1 | GW11 (+9) |
+| 4 | `Szoboszlickin good` | 591 | 634 | 43 | 93.2% | 3/14 | 1 | GW10 (+13) |
+| 5 | `Thanksgiving Cherki` | 584 | 632 | 48 | 92.4% | 1/14 | 2 | GW8 (+10) |
+| 6 | `Bruno’s Balebas` | 614 | 669 | 55 | 91.8% | 4/14 | 0 | GW3 (+15) |
+| 7 | `Joao Bonito` | 585 | 642 | 57 | 91.1% | 6/14 | 2 | GW10 (+12) |
+| 8 | `Sue-nited FC**` | 585 | 647 | 62 | 90.4% | 1/14 | 3 | GW7 (+9) |
+| 9 | `*Saka It To Me Baby` | 532 | 589 | 57 | 90.3% | 1/14 | 5 | GW12 (+14) |
+| 10 | `Into the WOODwork*` | 605 | 710 | 105 | 85.2% | 0/14 | 2 | GW6 (+15) |
 
 ### Result-Changing Decisions
 
@@ -1432,6 +1496,9 @@ Official lineup decisions through GW13, compared with each squad's highest-scori
 | 11 | `Amorim de mi vida` | 40 | 49 | Dylan Reid | 45 | L→W vs Dylan Reid | In: Emegha (8), Walton (3); Out: Gyökeres (0), Donnarumma (2) |
 | 12 | `*Saka It To Me Baby` | 26 | 40 | Dylan Reid | 38 | L→W vs Dylan Reid | In: Horníček (11), Bassey (3), Murillo (3); Out: Boscagli (0), Thomas-Asante (1), Rushworth (2) |
 | 13 | `Sue-nited FC**` | 34 | 41 | Ethan Ellsworth | 40 | L→W vs Ethan Ellsworth | In: Barcola (7), Iwobi (2); Out: Alysson (1), Tavernier (1) |
+| 14 | `Into the WOODwork*` | 32 | 42 | Dylan Reid | 37 | L→W vs Dylan Reid | In: Verbruggen (9), Solanke (2), Ajer (2); Out: Petrović (1), Justin (1), Ndiaye (1) |
+| 14 | `Sue-nited FC**` | 20 | 28 | Alexander Chaban | 27 | L→W vs Alexander Chaban | In: Alysson (6); Out: Barcola (-2) |
+| 14 | `Thanksgiving Cherki` | 40 | 44 | Ryan Houseman | 44 | L→D vs Ryan Houseman | In: Madjo (5); Out: Schade (1) |
 
 ### Weekly Detail By Manager
 
@@ -1451,7 +1518,7 @@ Official lineup decisions through GW13, compared with each squad's highest-scori
 </details>
 
 <details class="position-group">
-<summary>Alexander Chaban — ChabosSpurs@Law — 30 recoverable points missed</summary>
+<summary>Alexander Chaban — ChabosSpurs@Law — 33 recoverable points missed</summary>
 
 | GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
 |---|---|---|---|---|---|---|---|
@@ -1462,11 +1529,12 @@ Official lineup decisions through GW13, compared with each squad's highest-scori
 | 9 | 41 | 50 | 9 | 82.0% | Vuskovic (6) | In: Vuskovic (6), Raya (5); Out: Suzuki (1), Pedro Porro (1) | No change |
 | 10 | 59 | 63 | 4 | 93.7% | Nketiah (5) | In: Nketiah (5); Out: Kayode (1) | No change |
 | 11 | 37 | 43 | 6 | 86.0% | Suzuki (6) | In: Suzuki (6), Sávio (1); Out: Vuskovic (0), Raya (1) | No change |
+| 14 | 27 | 30 | 3 | 90.0% | Raya (3) | In: Raya (3), Pedro Porro (2); Out: Suzuki (1), Doku (1) | No change |
 
 </details>
 
 <details class="position-group">
-<summary>Julius Long — Amorim de mi vida — 33 recoverable points missed</summary>
+<summary>Julius Long — Amorim de mi vida — 40 recoverable points missed</summary>
 
 | GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
 |---|---|---|---|---|---|---|---|
@@ -1476,11 +1544,12 @@ Official lineup decisions through GW13, compared with each squad's highest-scori
 | 10 | 24 | 31 | 7 | 77.4% | Castagne (7) | In: Castagne (7), Walton (2); Out: Donnarumma (1), Emersonn (1) | No change |
 | 11 | 40 | 49 | 9 | 81.6% | Emegha (8) | In: Emegha (8), Walton (3); Out: Gyökeres (0), Donnarumma (2) | L→W vs Dylan Reid |
 | 13 | 36 | 40 | 4 | 90.0% | Donnarumma (6) | In: Donnarumma (6), Gyökeres (2); Out: Cunha (1), Walton (3) | No change |
+| 14 | 43 | 50 | 7 | 86.0% | Donnarumma (3) | In: Donnarumma (3), Van de Ven (2), Castagne (1); Out: Dedić (-2), Maatsen (0), Walton (1) | No change |
 
 </details>
 
 <details class="position-group">
-<summary>Ryan Houseman — Szoboszlickin good — 40 recoverable points missed</summary>
+<summary>Ryan Houseman — Szoboszlickin good — 43 recoverable points missed</summary>
 
 | GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
 |---|---|---|---|---|---|---|---|
@@ -1494,11 +1563,12 @@ Official lineup decisions through GW13, compared with each squad's highest-scori
 | 11 | 50 | 51 | 1 | 98.0% | Trafford (2) | In: Trafford (2); Out: Pickford (1) | No change |
 | 12 | 56 | 60 | 4 | 93.3% | Igor Jesus (6) | In: Igor Jesus (6); Out: Gomez (2) | No change |
 | 13 | 39 | 48 | 9 | 81.2% | White (8) | In: White (8), Lewis-Potter (2); Out: Strand Larsen (0), Mykolenko (1) | No change |
+| 14 | 44 | 47 | 3 | 93.6% | Rúben (4) | In: Rúben (4); Out: Mykolenko (1) | No change |
 
 </details>
 
 <details class="position-group">
-<summary>Ethan Ellsworth — Thanksgiving Cherki — 44 recoverable points missed</summary>
+<summary>Ethan Ellsworth — Thanksgiving Cherki — 48 recoverable points missed</summary>
 
 | GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
 |---|---|---|---|---|---|---|---|
@@ -1514,26 +1584,12 @@ Official lineup decisions through GW13, compared with each squad's highest-scori
 | 10 | 43 | 44 | 1 | 97.7% | Wissa (2) | In: Wissa (2); Out: Matheus N. (1) | No change |
 | 12 | 57 | 60 | 3 | 95.0% | Branthwaite (4) | In: Branthwaite (4); Out: Matheus N. (1) | No change |
 | 13 | 40 | 47 | 7 | 85.1% | Isidor (8) | In: Isidor (8); Out: Georginio (1) | No change |
+| 14 | 40 | 44 | 4 | 90.9% | Madjo (5) | In: Madjo (5); Out: Schade (1) | L→D vs Ryan Houseman |
 
 </details>
 
 <details class="position-group">
-<summary>Dylan Reid — Joao Bonito — 45 recoverable points missed</summary>
-
-| GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
-|---|---|---|---|---|---|---|---|
-| 1 | 31 | 36 | 5 | 86.1% | Gravenberch (5) | In: Gravenberch (5); Out: Thiago (0) | L→W vs Ryan Houseman |
-| 2 | 47 | 54 | 7 | 87.0% | Enciso (5) | In: Enciso (5), Woltemade (4); Out: Lacroix (1), Wilson (1) | No change |
-| 3 | 28 | 30 | 2 | 93.3% | Lacroix (2) | In: Lacroix (2); Out: Truffert (0) | No change |
-| 4 | 35 | 46 | 11 | 76.1% | Leno (9) | In: Leno (9), Truffert (3); Out: N.Jackson (0), Petrović (1) | No change |
-| 6 | 49 | 53 | 4 | 92.5% | Manzambi (5) | In: Manzambi (5); Out: Rashford (1) | No change |
-| 7 | 54 | 58 | 4 | 93.1% | Petrović (6) | In: Truffert (6); Out: João Pedro (2) | No change |
-| 10 | 32 | 44 | 12 | 72.7% | Mukiele (9) | In: Mukiele (9), Leno (3); Out: Thiago (-2), Penders (2) | L→W vs Ryan Houseman |
-
-</details>
-
-<details class="position-group">
-<summary>Drake Byrd — Bruno’s Balebas — 53 recoverable points missed</summary>
+<summary>Drake Byrd — Bruno’s Balebas — 55 recoverable points missed</summary>
 
 | GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
 |---|---|---|---|---|---|---|---|
@@ -1546,11 +1602,28 @@ Official lineup decisions through GW13, compared with each squad's highest-scori
 | 10 | 59 | 68 | 9 | 86.8% | Roefs (9) | In: Roefs (9), Dunk (5); Out: Davis (-1), Tzolakis (6) | No change |
 | 11 | 45 | 46 | 1 | 97.8% | Tzolakis (10) | In: Elanga (1); Out: Muñoz (0) | No change |
 | 13 | 31 | 32 | 1 | 96.9% | Tzolakis (3) | In: Tzolakis (3); Out: Roefs (2) | No change |
+| 14 | 46 | 48 | 2 | 95.8% | Tzolakis (11) | In: Tzolakis (11); Out: Roefs (9) | No change |
 
 </details>
 
 <details class="position-group">
-<summary>Justin Miller — Sue-nited FC** — 54 recoverable points missed</summary>
+<summary>Dylan Reid — Joao Bonito — 57 recoverable points missed</summary>
+
+| GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
+|---|---|---|---|---|---|---|---|
+| 1 | 31 | 36 | 5 | 86.1% | Gravenberch (5) | In: Gravenberch (5); Out: Thiago (0) | L→W vs Ryan Houseman |
+| 2 | 47 | 54 | 7 | 87.0% | Enciso (5) | In: Enciso (5), Woltemade (4); Out: Lacroix (1), Wilson (1) | No change |
+| 3 | 28 | 30 | 2 | 93.3% | Lacroix (2) | In: Lacroix (2); Out: Truffert (0) | No change |
+| 4 | 35 | 46 | 11 | 76.1% | Leno (9) | In: Leno (9), Truffert (3); Out: N.Jackson (0), Petrović (1) | No change |
+| 6 | 49 | 53 | 4 | 92.5% | Manzambi (5) | In: Manzambi (5); Out: Rashford (1) | No change |
+| 7 | 54 | 58 | 4 | 93.1% | Petrović (6) | In: Truffert (6); Out: João Pedro (2) | No change |
+| 10 | 32 | 44 | 12 | 72.7% | Mukiele (9) | In: Mukiele (9), Leno (3); Out: Thiago (-2), Penders (2) | L→W vs Ryan Houseman |
+| 14 | 37 | 49 | 12 | 75.5% | O'Reilly (11) | In: O'Reilly (11), A.Becker (3), Van Hecke (2); Out: Manzambi (1), N.Jackson (1), Leno (2) | No change |
+
+</details>
+
+<details class="position-group">
+<summary>Justin Miller — Sue-nited FC** — 62 recoverable points missed</summary>
 
 | GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
 |---|---|---|---|---|---|---|---|
@@ -1566,11 +1639,12 @@ Official lineup decisions through GW13, compared with each squad's highest-scori
 | 11 | 39 | 41 | 2 | 95.1% | Sels (2) | In: Tonali (0); Out: Costinha (-2) | No change |
 | 12 | 43 | 50 | 7 | 86.0% | Alysson (7) | In: Alysson (7); Out: Kostoulas (0) | No change |
 | 13 | 34 | 41 | 7 | 82.9% | Barcola (7) | In: Barcola (7), Iwobi (2); Out: Alysson (1), Tavernier (1) | L→W vs Ethan Ellsworth |
+| 14 | 20 | 28 | 8 | 71.4% | Alysson (6) | In: Alysson (6); Out: Barcola (-2) | L→W vs Alexander Chaban |
 
 </details>
 
 <details class="position-group">
-<summary>Levi Morant — *Saka It To Me Baby — 56 recoverable points missed</summary>
+<summary>Levi Morant — *Saka It To Me Baby — 57 recoverable points missed</summary>
 
 | GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
 |---|---|---|---|---|---|---|---|
@@ -1586,11 +1660,12 @@ Official lineup decisions through GW13, compared with each squad's highest-scori
 | 11 | 42 | 52 | 10 | 80.8% | A.Becker (7) | In: A.Becker (7), Havertz (5); Out: Horníček (1), Marmoush (1) | L→W vs Ryan Houseman |
 | 12 | 26 | 40 | 14 | 65.0% | Horníček (11) | In: Horníček (11), Bassey (3), Murillo (3); Out: Boscagli (0), Thomas-Asante (1), Rushworth (2) | L→W vs Dylan Reid |
 | 13 | 47 | 48 | 1 | 97.9% | Horníček (2) | In: Bassey (2); Out: Havertz (1) | No change |
+| 14 | 31 | 32 | 1 | 96.9% | Rushworth (3) | In: Rushworth (3); Out: Horníček (2) | No change |
 
 </details>
 
 <details class="position-group">
-<summary>Luke Lockwood — Into the WOODwork* — 95 recoverable points missed</summary>
+<summary>Luke Lockwood — Into the WOODwork* — 105 recoverable points missed</summary>
 
 | GW | Actual | Optimal | Missed | Efficiency | Best Unused | Optimal Changes | Result Impact |
 |---|---|---|---|---|---|---|---|
@@ -1607,6 +1682,7 @@ Official lineup decisions through GW13, compared with each squad's highest-scori
 | 11 | 36 | 45 | 9 | 80.0% | Petrović (6) | In: Petrović (6), Osula (5), Fofana (2); Out: Mbeumo (1), McGinn (1), Verbruggen (2) | No change |
 | 12 | 37 | 41 | 4 | 90.2% | Petrović (2) | In: Solanke (2), Guéhi (2); Out: Fofana (-1), Ndiaye (1) | No change |
 | 13 | 50 | 54 | 4 | 92.6% | Petrović (7) | In: Mbeumo (4); Out: Justin (0) | No change |
+| 14 | 32 | 42 | 10 | 76.2% | Verbruggen (9) | In: Verbruggen (9), Solanke (2), Ajer (2); Out: Petrović (1), Justin (1), Ndiaye (1) | L→W vs Dylan Reid |
 
 </details>
 
@@ -1615,7 +1691,7 @@ Official lineup decisions through GW13, compared with each squad's highest-scori
 <details>
 <summary><h2>Positional Scoring</h2></summary>
 
-Official starting-lineup and roster scoring through GW13. The 4+ week pool metric is provisional this early in the season.
+Official starting-lineup and roster scoring through GW14. The 4+ week pool metric is provisional this early in the season.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1628,19 +1704,19 @@ Starter, rostered, and long-term free-agent pool scoring use the same definition
 
 | Position | Starter Weekly Avg | Rostered Weekly Avg | 4+ Week Pool Weekly Avg |
 |---|---|---|---|
-| GKP | 3.69 | 3.22 | 3.16 |
-| DEF | 3.86 | 3.30 | 3.30 |
-| MID | 3.91 | 3.41 | 3.41 |
-| FWD | 3.85 | 2.94 | 2.71 |
+| GKP | 3.66 | 3.27 | 3.18 |
+| DEF | 3.81 | 3.26 | 3.26 |
+| MID | 3.90 | 3.42 | 3.33 |
+| FWD | 3.87 | 2.95 | 2.67 |
 
 ### Position Points/Start Leaders
 
 | Position | Points/Start Leader | Starter Points | Starts | Points/Start |
 |---|---|---|---|---|
-| GKP | `ChabosSpurs@Law` | 68 | 13 | 5.23 |
-| DEF | `ChabosSpurs@Law` | 246 | 55 | 4.47 |
-| MID | `***NoHaalandNoParty` | 223 | 50 | 4.46 |
-| FWD | `***NoHaalandNoParty` | 163 | 30 | 5.43 |
+| GKP | `ChabosSpurs@Law` | 69 | 14 | 4.93 |
+| DEF | `ChabosSpurs@Law` | 261 | 59 | 4.42 |
+| MID | `***NoHaalandNoParty` | 247 | 54 | 4.57 |
+| FWD | `***NoHaalandNoParty` | 195 | 33 | 5.91 |
 
 ### Team-By-Position Starter Scoring
 
@@ -1649,16 +1725,16 @@ Starter, rostered, and long-term free-agent pool scoring use the same definition
 
 | Team | Starter Points | Starts | Points/Start |
 |---|---|---|---|
-| `ChabosSpurs@Law` | 68 | 13 | 5.23 |
-| `Into the WOODwork*` | 61 | 13 | 4.69 |
-| `Szoboszlickin good` | 57 | 13 | 4.38 |
-| `***NoHaalandNoParty` | 51 | 13 | 3.92 |
-| `Bruno’s Balebas` | 46 | 13 | 3.54 |
-| `Thanksgiving Cherki` | 45 | 13 | 3.46 |
-| `Amorim de mi vida` | 42 | 13 | 3.23 |
-| `Joao Bonito` | 41 | 13 | 3.15 |
-| `*Saka It To Me Baby` | 40 | 13 | 3.08 |
-| `Sue-nited FC**` | 29 | 13 | 2.23 |
+| `ChabosSpurs@Law` | 69 | 14 | 4.93 |
+| `Into the WOODwork*` | 62 | 14 | 4.43 |
+| `Szoboszlickin good` | 59 | 14 | 4.21 |
+| `***NoHaalandNoParty` | 56 | 14 | 4.00 |
+| `Bruno’s Balebas` | 55 | 14 | 3.93 |
+| `Thanksgiving Cherki` | 49 | 14 | 3.50 |
+| `Amorim de mi vida` | 43 | 14 | 3.07 |
+| `Joao Bonito` | 43 | 14 | 3.07 |
+| `*Saka It To Me Baby` | 42 | 14 | 3.00 |
+| `Sue-nited FC**` | 35 | 14 | 2.50 |
 
 </details>
 
@@ -1667,16 +1743,16 @@ Starter, rostered, and long-term free-agent pool scoring use the same definition
 
 | Team | Starter Points | Starts | Points/Start |
 |---|---|---|---|
-| `ChabosSpurs@Law` | 246 | 55 | 4.47 |
-| `Sue-nited FC**` | 230 | 55 | 4.18 |
-| `Szoboszlickin good` | 206 | 51 | 4.04 |
-| `Into the WOODwork*` | 201 | 52 | 3.87 |
-| `Thanksgiving Cherki` | 197 | 51 | 3.86 |
-| `Amorim de mi vida` | 177 | 46 | 3.85 |
-| `***NoHaalandNoParty` | 189 | 50 | 3.78 |
-| `Joao Bonito` | 196 | 52 | 3.77 |
-| `Bruno’s Balebas` | 171 | 51 | 3.35 |
-| `*Saka It To Me Baby` | 132 | 41 | 3.22 |
+| `ChabosSpurs@Law` | 261 | 59 | 4.42 |
+| `Szoboszlickin good` | 225 | 54 | 4.17 |
+| `Sue-nited FC**` | 240 | 60 | 4.00 |
+| `Thanksgiving Cherki` | 213 | 56 | 3.80 |
+| `***NoHaalandNoParty` | 200 | 53 | 3.77 |
+| `Joao Bonito` | 207 | 55 | 3.76 |
+| `Into the WOODwork*` | 205 | 55 | 3.73 |
+| `Amorim de mi vida` | 181 | 49 | 3.69 |
+| `Bruno’s Balebas` | 182 | 55 | 3.31 |
+| `*Saka It To Me Baby` | 144 | 44 | 3.27 |
 
 </details>
 
@@ -1685,16 +1761,16 @@ Starter, rostered, and long-term free-agent pool scoring use the same definition
 
 | Team | Starter Points | Starts | Points/Start |
 |---|---|---|---|
-| `***NoHaalandNoParty` | 223 | 50 | 4.46 |
-| `Thanksgiving Cherki` | 238 | 54 | 4.41 |
-| `Bruno’s Balebas` | 204 | 49 | 4.16 |
-| `Szoboszlickin good` | 239 | 59 | 4.05 |
-| `Into the WOODwork*` | 223 | 57 | 3.91 |
-| `*Saka It To Me Baby` | 215 | 55 | 3.91 |
-| `Sue-nited FC**` | 199 | 52 | 3.83 |
-| `Amorim de mi vida` | 204 | 55 | 3.71 |
-| `Joao Bonito` | 176 | 50 | 3.52 |
-| `ChabosSpurs@Law` | 163 | 52 | 3.13 |
+| `***NoHaalandNoParty` | 247 | 54 | 4.57 |
+| `Thanksgiving Cherki` | 251 | 57 | 4.40 |
+| `Bruno’s Balebas` | 228 | 54 | 4.22 |
+| `Szoboszlickin good` | 256 | 64 | 4.00 |
+| `Amorim de mi vida` | 236 | 60 | 3.93 |
+| `Into the WOODwork*` | 240 | 62 | 3.87 |
+| `*Saka It To Me Baby` | 227 | 59 | 3.85 |
+| `Sue-nited FC**` | 200 | 55 | 3.64 |
+| `Joao Bonito` | 190 | 55 | 3.45 |
+| `ChabosSpurs@Law` | 173 | 57 | 3.04 |
 
 </details>
 
@@ -1703,16 +1779,16 @@ Starter, rostered, and long-term free-agent pool scoring use the same definition
 
 | Team | Starter Points | Starts | Points/Start |
 |---|---|---|---|
-| `***NoHaalandNoParty` | 163 | 30 | 5.43 |
-| `Bruno’s Balebas` | 147 | 30 | 4.90 |
-| `Joao Bonito` | 135 | 28 | 4.82 |
-| `Sue-nited FC**` | 107 | 23 | 4.65 |
-| `Into the WOODwork*` | 88 | 21 | 4.19 |
-| `*Saka It To Me Baby` | 114 | 34 | 3.35 |
-| `ChabosSpurs@Law` | 69 | 23 | 3.00 |
-| `Amorim de mi vida` | 80 | 29 | 2.76 |
-| `Thanksgiving Cherki` | 64 | 25 | 2.56 |
-| `Szoboszlickin good` | 45 | 20 | 2.25 |
+| `***NoHaalandNoParty` | 195 | 33 | 5.91 |
+| `Joao Bonito` | 145 | 30 | 4.83 |
+| `Bruno’s Balebas` | 149 | 31 | 4.81 |
+| `Sue-nited FC**` | 110 | 25 | 4.40 |
+| `Into the WOODwork*` | 98 | 23 | 4.26 |
+| `*Saka It To Me Baby` | 119 | 37 | 3.22 |
+| `ChabosSpurs@Law` | 70 | 24 | 2.92 |
+| `Amorim de mi vida` | 86 | 31 | 2.77 |
+| `Thanksgiving Cherki` | 71 | 27 | 2.63 |
+| `Szoboszlickin good` | 51 | 22 | 2.32 |
 
 </details>
 
@@ -1721,7 +1797,7 @@ Starter, rostered, and long-term free-agent pool scoring use the same definition
 <details>
 <summary><h2>Manager Best XIs</h2></summary>
 
-Each manager's highest-scoring legal XI using contributed starting-lineup points through GW13.
+Each manager's highest-scoring legal XI using contributed starting-lineup points through GW14.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -1733,12 +1809,12 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </details>
 
 <details class="position-group season-best-xi-manager">
-<summary>Alexander Chaban — 5-3-2 · 489 contributed points</summary>
+<summary>Alexander Chaban — 5-3-2 · 510 contributed points</summary>
 
-<section class="manager-best-xi" data-manager-best-xi="Alexander Chaban" data-formation="5-3-2" data-total="489">
+<section class="manager-best-xi" data-manager-best-xi="Alexander Chaban" data-formation="5-3-2" data-total="510">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 5-3-2</span>
-<strong>489 contributed points</strong>
+<strong>510 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 2" aria-label="FWD">
@@ -1757,39 +1833,39 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Morgan Rogers</strong>
-<span class="manager-best-xi-points">61 pts</span>
+<span class="manager-best-xi-points">64 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Rayan Vitor Simplício Rocha</strong>
-<span class="manager-best-xi-points">38 pts</span>
+<span class="manager-best-xi-points">40 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Jérémy Doku</strong>
-<span class="manager-best-xi-points">34 pts</span>
+<span class="manager-best-xi-points">35 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 5" aria-label="DEF">
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Luka Vušković</strong>
-<span class="manager-best-xi-points">70 pts</span>
+<span class="manager-best-xi-points">79 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Ezri Konsa Ngoyo</strong>
-<span class="manager-best-xi-points">55 pts</span>
+<span class="manager-best-xi-points">58 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Virgil van Dijk</strong>
-<span class="manager-best-xi-points">55 pts</span>
+<span class="manager-best-xi-points">56 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Michael Kayode</strong>
-<span class="manager-best-xi-points">28 pts</span>
+<span class="manager-best-xi-points">30 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
@@ -1810,96 +1886,19 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </details>
 
 <details class="position-group season-best-xi-manager">
-<summary>Luke Lockwood — 4-5-1 · 475 contributed points</summary>
+<summary>Drake Byrd — 3-5-2 · 557 contributed points</summary>
 
-<section class="manager-best-xi" data-manager-best-xi="Luke Lockwood" data-formation="4-5-1" data-total="475">
-<header class="manager-best-xi-head">
-<span><strong>Best legal XI</strong> · 4-5-1</span>
-<strong>475 contributed points</strong>
-</header>
-<div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
-<div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 1" aria-label="FWD">
-<article class="manager-best-xi-player manager-best-xi-pos-fwd">
-<span>FWD</span>
-<strong>Thierno Barry</strong>
-<span class="manager-best-xi-points">64 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 5" aria-label="MID">
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Kiernan Dewsbury-Hall</strong>
-<span class="manager-best-xi-points">59 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Bryan Mbeumo</strong>
-<span class="manager-best-xi-points">47 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Iliman Ndiaye</strong>
-<span class="manager-best-xi-points">38 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Enzo Le Fée</strong>
-<span class="manager-best-xi-points">26 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Mamadou Sangaré</strong>
-<span class="manager-best-xi-points">22 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 4" aria-label="DEF">
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Kristoffer Ajer</strong>
-<span class="manager-best-xi-points">64 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>James Justin</strong>
-<span class="manager-best-xi-points">41 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Marc Guéhi</strong>
-<span class="manager-best-xi-points">36 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Benjamin White</strong>
-<span class="manager-best-xi-points">21 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
-<article class="manager-best-xi-player manager-best-xi-pos-gkp">
-<span>GKP</span>
-<strong>Bart Verbruggen</strong>
-<span class="manager-best-xi-points">57 pts</span>
-</article>
-</div>
-</div>
-</section>
-
-</details>
-
-<details class="position-group season-best-xi-manager">
-<summary>Drake Byrd — 3-5-2 · 512 contributed points</summary>
-
-<section class="manager-best-xi" data-manager-best-xi="Drake Byrd" data-formation="3-5-2" data-total="512">
+<section class="manager-best-xi" data-manager-best-xi="Drake Byrd" data-formation="3-5-2" data-total="557">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 3-5-2</span>
-<strong>512 contributed points</strong>
+<strong>557 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 2" aria-label="FWD">
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Francisco Evanilson de Lima Barbosa</strong>
-<span class="manager-best-xi-points">76 pts</span>
+<span class="manager-best-xi-points">78 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
@@ -1910,13 +1909,13 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 5" aria-label="MID">
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
-<strong>Martin Ødegaard</strong>
-<span class="manager-best-xi-points">58 pts</span>
+<strong>Bruno Borges Fernandes</strong>
+<span class="manager-best-xi-points">68 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
-<strong>Bruno Borges Fernandes</strong>
-<span class="manager-best-xi-points">52 pts</span>
+<strong>Martin Ødegaard</strong>
+<span class="manager-best-xi-points">60 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -1926,36 +1925,36 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Youri Tielemans</strong>
-<span class="manager-best-xi-points">36 pts</span>
+<span class="manager-best-xi-points">40 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Anthony Elanga</strong>
-<span class="manager-best-xi-points">18 pts</span>
+<span class="manager-best-xi-points">20 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 3" aria-label="DEF">
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Riccardo Calafiori</strong>
-<span class="manager-best-xi-points">58 pts</span>
+<span class="manager-best-xi-points">60 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Lewis Hall</strong>
-<span class="manager-best-xi-points">57 pts</span>
+<span class="manager-best-xi-points">59 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Daniel Muñoz Mejía</strong>
-<span class="manager-best-xi-points">25 pts</span>
+<span class="manager-best-xi-points">31 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
 <article class="manager-best-xi-player manager-best-xi-pos-gkp">
 <span>GKP</span>
-<strong>Konstantinos Tzolakis</strong>
-<span class="manager-best-xi-points">23 pts</span>
+<strong>Robin Roefs</strong>
+<span class="manager-best-xi-points">32 pts</span>
 </article>
 </div>
 </div>
@@ -1964,12 +1963,12 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </details>
 
 <details class="position-group season-best-xi-manager">
-<summary>Ryan Houseman — 4-5-1 · 436 contributed points</summary>
+<summary>Ryan Houseman — 4-5-1 · 472 contributed points</summary>
 
-<section class="manager-best-xi" data-manager-best-xi="Ryan Houseman" data-formation="4-5-1" data-total="436">
+<section class="manager-best-xi" data-manager-best-xi="Ryan Houseman" data-formation="4-5-1" data-total="472">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 4-5-1</span>
-<strong>436 contributed points</strong>
+<strong>472 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 1" aria-label="FWD">
@@ -1983,34 +1982,34 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Diego Gómez Amarilla</strong>
-<span class="manager-best-xi-points">59 pts</span>
+<span class="manager-best-xi-points">62 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Pedro Lomba Neto</strong>
-<span class="manager-best-xi-points">55 pts</span>
+<span class="manager-best-xi-points">62 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Dominik Szoboszlai</strong>
-<span class="manager-best-xi-points">48 pts</span>
+<span class="manager-best-xi-points">50 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Enzo Fernández</strong>
-<span class="manager-best-xi-points">41 pts</span>
+<span class="manager-best-xi-points">44 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Keane Lewis-Potter</strong>
-<span class="manager-best-xi-points">23 pts</span>
+<span class="manager-best-xi-points">25 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 4" aria-label="DEF">
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Gabriel dos Santos Magalhães</strong>
-<span class="manager-best-xi-points">70 pts</span>
+<span class="manager-best-xi-points">80 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
@@ -2020,12 +2019,12 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Semi Ajayi</strong>
-<span class="manager-best-xi-points">23 pts</span>
+<span class="manager-best-xi-points">31 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Vitalii Mykolenko</strong>
-<span class="manager-best-xi-points">23 pts</span>
+<span class="manager-best-xi-points">24 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
@@ -2041,46 +2040,46 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </details>
 
 <details class="position-group season-best-xi-manager">
-<summary>Ryan Donlan — 4-4-2 · 520 contributed points</summary>
+<summary>Ryan Donlan — 4-3-3 · 557 contributed points</summary>
 
-<section class="manager-best-xi" data-manager-best-xi="Ryan Donlan" data-formation="4-4-2" data-total="520">
+<section class="manager-best-xi" data-manager-best-xi="Ryan Donlan" data-formation="4-3-3" data-total="557">
 <header class="manager-best-xi-head">
-<span><strong>Best legal XI</strong> · 4-4-2</span>
-<strong>520 contributed points</strong>
+<span><strong>Best legal XI</strong> · 4-3-3</span>
+<strong>557 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
-<div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 2" aria-label="FWD">
+<div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 3" aria-label="FWD">
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Erling Haaland</strong>
-<span class="manager-best-xi-points">89 pts</span>
+<span class="manager-best-xi-points">95 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Dominic Calvert-Lewin</strong>
-<span class="manager-best-xi-points">55 pts</span>
+<span class="manager-best-xi-points">68 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-fwd">
+<span>FWD</span>
+<strong>Jean-Philippe Mateta</strong>
+<span class="manager-best-xi-points">20 pts</span>
 </article>
 </div>
-<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 4" aria-label="MID">
+<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 3" aria-label="MID">
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Pascal Groß</strong>
-<span class="manager-best-xi-points">79 pts</span>
+<span class="manager-best-xi-points">82 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Morgan Gibbs-White</strong>
-<span class="manager-best-xi-points">62 pts</span>
+<span class="manager-best-xi-points">65 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Harvey Barnes</strong>
-<span class="manager-best-xi-points">24 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Justin Kluivert</strong>
-<span class="manager-best-xi-points">15 pts</span>
+<span class="manager-best-xi-points">26 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 4" aria-label="DEF">
@@ -2109,7 +2108,7 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-gkp">
 <span>GKP</span>
 <strong>Caoimhín Kelleher</strong>
-<span class="manager-best-xi-points">49 pts</span>
+<span class="manager-best-xi-points">54 pts</span>
 </article>
 </div>
 </div>
@@ -2118,41 +2117,195 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </details>
 
 <details class="position-group season-best-xi-manager">
-<summary>Justin Miller — 4-4-2 · 468 contributed points</summary>
+<summary>Luke Lockwood — 4-5-1 · 499 contributed points</summary>
 
-<section class="manager-best-xi" data-manager-best-xi="Justin Miller" data-formation="4-4-2" data-total="468">
+<section class="manager-best-xi" data-manager-best-xi="Luke Lockwood" data-formation="4-5-1" data-total="499">
+<header class="manager-best-xi-head">
+<span><strong>Best legal XI</strong> · 4-5-1</span>
+<strong>499 contributed points</strong>
+</header>
+<div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
+<div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 1" aria-label="FWD">
+<article class="manager-best-xi-player manager-best-xi-pos-fwd">
+<span>FWD</span>
+<strong>Thierno Barry</strong>
+<span class="manager-best-xi-points">72 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 5" aria-label="MID">
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Kiernan Dewsbury-Hall</strong>
+<span class="manager-best-xi-points">69 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Bryan Mbeumo</strong>
+<span class="manager-best-xi-points">49 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Iliman Ndiaye</strong>
+<span class="manager-best-xi-points">39 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Enzo Le Fée</strong>
+<span class="manager-best-xi-points">26 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>John McGinn</strong>
+<span class="manager-best-xi-points">22 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 4" aria-label="DEF">
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Kristoffer Ajer</strong>
+<span class="manager-best-xi-points">64 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>James Justin</strong>
+<span class="manager-best-xi-points">42 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Marc Guéhi</strong>
+<span class="manager-best-xi-points">38 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Benjamin White</strong>
+<span class="manager-best-xi-points">21 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
+<article class="manager-best-xi-player manager-best-xi-pos-gkp">
+<span>GKP</span>
+<strong>Bart Verbruggen</strong>
+<span class="manager-best-xi-points">57 pts</span>
+</article>
+</div>
+</div>
+</section>
+
+</details>
+
+<details class="position-group season-best-xi-manager">
+<summary>Dylan Reid — 4-3-3 · 481 contributed points</summary>
+
+<section class="manager-best-xi" data-manager-best-xi="Dylan Reid" data-formation="4-3-3" data-total="481">
+<header class="manager-best-xi-head">
+<span><strong>Best legal XI</strong> · 4-3-3</span>
+<strong>481 contributed points</strong>
+</header>
+<div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
+<div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 3" aria-label="FWD">
+<article class="manager-best-xi-player manager-best-xi-pos-fwd">
+<span>FWD</span>
+<strong>Nicolas Jackson</strong>
+<span class="manager-best-xi-points">59 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-fwd">
+<span>FWD</span>
+<strong>João Pedro Junqueira de Jesus</strong>
+<span class="manager-best-xi-points">47 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-fwd">
+<span>FWD</span>
+<strong>Igor Thiago Nascimento Rodrigues</strong>
+<span class="manager-best-xi-points">39 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 3" aria-label="MID">
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Declan Rice</strong>
+<span class="manager-best-xi-points">61 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Julio Enciso</strong>
+<span class="manager-best-xi-points">37 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Johan Manzambi</strong>
+<span class="manager-best-xi-points">34 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 4" aria-label="DEF">
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Jan Paul van Hecke</strong>
+<span class="manager-best-xi-points">69 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Nordi Mukiele</strong>
+<span class="manager-best-xi-points">41 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Adrien Truffert</strong>
+<span class="manager-best-xi-points">38 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-def">
+<span>DEF</span>
+<strong>Jayden Bogle</strong>
+<span class="manager-best-xi-points">32 pts</span>
+</article>
+</div>
+<div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
+<article class="manager-best-xi-player manager-best-xi-pos-gkp">
+<span>GKP</span>
+<strong>Bernd Leno</strong>
+<span class="manager-best-xi-points">24 pts</span>
+</article>
+</div>
+</div>
+</section>
+
+</details>
+
+<details class="position-group season-best-xi-manager">
+<summary>Justin Miller — 4-4-2 · 483 contributed points</summary>
+
+<section class="manager-best-xi" data-manager-best-xi="Justin Miller" data-formation="4-4-2" data-total="483">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 4-4-2</span>
-<strong>468 contributed points</strong>
+<strong>483 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 2" aria-label="FWD">
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Alexander Isak</strong>
-<span class="manager-best-xi-points">61 pts</span>
+<span class="manager-best-xi-points">63 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Charalampos Kostoulas</strong>
-<span class="manager-best-xi-points">42 pts</span>
+<span class="manager-best-xi-points">43 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 4" aria-label="MID">
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Marcus Tavernier</strong>
-<span class="manager-best-xi-points">77 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Bradley Barcola</strong>
-<span class="manager-best-xi-points">32 pts</span>
+<span class="manager-best-xi-points">79 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Anton Stach</strong>
 <span class="manager-best-xi-points">31 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Bradley Barcola</strong>
+<span class="manager-best-xi-points">30 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -2164,17 +2317,17 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Tarik Muharemović</strong>
-<span class="manager-best-xi-points">57 pts</span>
+<span class="manager-best-xi-points">61 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>António João Pereira de Albuquerque Tavares da Silva</strong>
-<span class="manager-best-xi-points">55 pts</span>
+<span class="manager-best-xi-points">56 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Jeremy Jacquet</strong>
-<span class="manager-best-xi-points">45 pts</span>
+<span class="manager-best-xi-points">46 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
@@ -2186,7 +2339,7 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-gkp">
 <span>GKP</span>
 <strong>Matz Sels</strong>
-<span class="manager-best-xi-points">26 pts</span>
+<span class="manager-best-xi-points">32 pts</span>
 </article>
 </div>
 </div>
@@ -2195,89 +2348,12 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </details>
 
 <details class="position-group season-best-xi-manager">
-<summary>Dylan Reid — 4-3-3 · 449 contributed points</summary>
+<summary>Ethan Ellsworth — 4-5-1 · 472 contributed points</summary>
 
-<section class="manager-best-xi" data-manager-best-xi="Dylan Reid" data-formation="4-3-3" data-total="449">
+<section class="manager-best-xi" data-manager-best-xi="Ethan Ellsworth" data-formation="4-5-1" data-total="472">
 <header class="manager-best-xi-head">
-<span><strong>Best legal XI</strong> · 4-3-3</span>
-<strong>449 contributed points</strong>
-</header>
-<div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
-<div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 3" aria-label="FWD">
-<article class="manager-best-xi-player manager-best-xi-pos-fwd">
-<span>FWD</span>
-<strong>Nicolas Jackson</strong>
-<span class="manager-best-xi-points">58 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-fwd">
-<span>FWD</span>
-<strong>João Pedro Junqueira de Jesus</strong>
-<span class="manager-best-xi-points">47 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-fwd">
-<span>FWD</span>
-<strong>Igor Thiago Nascimento Rodrigues</strong>
-<span class="manager-best-xi-points">30 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 3" aria-label="MID">
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Declan Rice</strong>
-<span class="manager-best-xi-points">54 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Julio Enciso</strong>
-<span class="manager-best-xi-points">36 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Johan Manzambi</strong>
-<span class="manager-best-xi-points">33 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 4" aria-label="DEF">
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Jan Paul van Hecke</strong>
-<span class="manager-best-xi-points">69 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Adrien Truffert</strong>
-<span class="manager-best-xi-points">37 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Nordi Mukiele</strong>
-<span class="manager-best-xi-points">33 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Jayden Bogle</strong>
-<span class="manager-best-xi-points">30 pts</span>
-</article>
-</div>
-<div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
-<article class="manager-best-xi-player manager-best-xi-pos-gkp">
-<span>GKP</span>
-<strong>Bernd Leno</strong>
-<span class="manager-best-xi-points">22 pts</span>
-</article>
-</div>
-</div>
-</section>
-
-</details>
-
-<details class="position-group season-best-xi-manager">
-<summary>Ethan Ellsworth — 5-4-1 · 454 contributed points</summary>
-
-<section class="manager-best-xi" data-manager-best-xi="Ethan Ellsworth" data-formation="5-4-1" data-total="454">
-<header class="manager-best-xi-head">
-<span><strong>Best legal XI</strong> · 5-4-1</span>
-<strong>454 contributed points</strong>
+<span><strong>Best legal XI</strong> · 4-5-1</span>
+<strong>472 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 1" aria-label="FWD">
@@ -2287,11 +2363,16 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <span class="manager-best-xi-points">22 pts</span>
 </article>
 </div>
-<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 4" aria-label="MID">
+<div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 5" aria-label="MID">
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Florian Wirtz</strong>
-<span class="manager-best-xi-points">77 pts</span>
+<span class="manager-best-xi-points">79 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Kevin Schade</strong>
+<span class="manager-best-xi-points">55 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -2300,8 +2381,8 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
-<strong>Kevin Schade</strong>
-<span class="manager-best-xi-points">54 pts</span>
+<strong>Mohammed Kudus</strong>
+<span class="manager-best-xi-points">28 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -2309,31 +2390,26 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <span class="manager-best-xi-points">27 pts</span>
 </article>
 </div>
-<div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 5" aria-label="DEF">
+<div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 4" aria-label="DEF">
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>James Hill</strong>
-<span class="manager-best-xi-points">54 pts</span>
+<span class="manager-best-xi-points">55 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Jarrad Branthwaite</strong>
-<span class="manager-best-xi-points">45 pts</span>
+<span class="manager-best-xi-points">51 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Milos Kerkez</strong>
-<span class="manager-best-xi-points">35 pts</span>
+<span class="manager-best-xi-points">36 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Matheus Nunes</strong>
-<span class="manager-best-xi-points">29 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-def">
-<span>DEF</span>
-<strong>Andrew Robertson</strong>
-<span class="manager-best-xi-points">23 pts</span>
+<span class="manager-best-xi-points">31 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
@@ -2349,23 +2425,23 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </details>
 
 <details class="position-group season-best-xi-manager">
-<summary>Julius Long — 3-5-2 · 360 contributed points</summary>
+<summary>Julius Long — 3-5-2 · 397 contributed points</summary>
 
-<section class="manager-best-xi" data-manager-best-xi="Julius Long" data-formation="3-5-2" data-total="360">
+<section class="manager-best-xi" data-manager-best-xi="Julius Long" data-formation="3-5-2" data-total="397">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 3-5-2</span>
-<strong>360 contributed points</strong>
+<strong>397 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 2" aria-label="FWD">
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Emersonn Correia da Silva</strong>
-<span class="manager-best-xi-points">30 pts</span>
+<span class="manager-best-xi-points">32 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
-<strong>Jørgen Strand Larsen</strong>
+<strong>Emmanuel Emegha</strong>
 <span class="manager-best-xi-points">18 pts</span>
 </article>
 </div>
@@ -2373,17 +2449,17 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Matheus Santos Carneiro da Cunha</strong>
-<span class="manager-best-xi-points">48 pts</span>
+<span class="manager-best-xi-points">62 pts</span>
+</article>
+<article class="manager-best-xi-player manager-best-xi-pos-mid">
+<span>MID</span>
+<strong>Mohamed Belloumi</strong>
+<span class="manager-best-xi-points">40 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Antoine Semenyo</strong>
 <span class="manager-best-xi-points">37 pts</span>
-</article>
-<article class="manager-best-xi-player manager-best-xi-pos-mid">
-<span>MID</span>
-<strong>Mohamed Belloumi</strong>
-<span class="manager-best-xi-points">33 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -2393,14 +2469,14 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Jack Rudoni</strong>
-<span class="manager-best-xi-points">22 pts</span>
+<span class="manager-best-xi-points">30 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 3" aria-label="DEF">
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
 <strong>Maxim De Cuyper</strong>
-<span class="manager-best-xi-points">66 pts</span>
+<span class="manager-best-xi-points">72 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
@@ -2426,36 +2502,36 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </details>
 
 <details class="position-group season-best-xi-manager">
-<summary>Levi Morant — 3-4-3 · 379 contributed points</summary>
+<summary>Levi Morant — 3-4-3 · 394 contributed points</summary>
 
-<section class="manager-best-xi" data-manager-best-xi="Levi Morant" data-formation="3-4-3" data-total="379">
+<section class="manager-best-xi" data-manager-best-xi="Levi Morant" data-formation="3-4-3" data-total="394">
 <header class="manager-best-xi-head">
 <span><strong>Best legal XI</strong> · 3-4-3</span>
-<strong>379 contributed points</strong>
+<strong>394 contributed points</strong>
 </header>
 <div class="manager-best-xi-pitch" role="group" aria-label="Manager Best XI">
 <div class="manager-best-xi-line manager-best-xi-line-fwd" style="--xi-count: 3" aria-label="FWD">
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Kai Havertz</strong>
-<span class="manager-best-xi-points">44 pts</span>
+<span class="manager-best-xi-points">46 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Brandon Thomas-Asante</strong>
-<span class="manager-best-xi-points">32 pts</span>
+<span class="manager-best-xi-points">34 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-fwd">
 <span>FWD</span>
 <strong>Omar Marmoush</strong>
-<span class="manager-best-xi-points">32 pts</span>
+<span class="manager-best-xi-points">33 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-mid" style="--xi-count: 4" aria-label="MID">
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Cole Palmer</strong>
-<span class="manager-best-xi-points">53 pts</span>
+<span class="manager-best-xi-points">58 pts</span>
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
@@ -2470,7 +2546,7 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <article class="manager-best-xi-player manager-best-xi-pos-mid">
 <span>MID</span>
 <strong>Noni Madueke</strong>
-<span class="manager-best-xi-points">26 pts</span>
+<span class="manager-best-xi-points">28 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-def" style="--xi-count: 3" aria-label="DEF">
@@ -2486,8 +2562,8 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 </article>
 <article class="manager-best-xi-player manager-best-xi-pos-def">
 <span>DEF</span>
-<strong>Nikola Milenković</strong>
-<span class="manager-best-xi-points">12 pts</span>
+<strong>Murillo Costa dos Santos</strong>
+<span class="manager-best-xi-points">15 pts</span>
 </article>
 </div>
 <div class="manager-best-xi-line manager-best-xi-line-gkp" style="--xi-count: 1" aria-label="GKP">
@@ -2507,7 +2583,7 @@ Each manager's highest-scoring legal XI using contributed starting-lineup points
 <details>
 <summary><h2>Waiver-Inspired Wins</h2></summary>
 
-Calculated through GW13 from accepted waiver/free-agent moves recorded for each gameweek, official lineups, and the dropped players' counterfactual scores.
+Calculated through GW14 from accepted waiver/free-agent moves recorded for each gameweek, official lineups, and the dropped players' counterfactual scores.
 
 <details class="notes">
 <summary>Definitions and calculation notes</summary>
@@ -2521,14 +2597,14 @@ Only players added and dropped immediately before that gameweek are attributed t
 | Team | Waiver-Inspired Wins | Total Wins | Share of Wins | Avg Waiver-Inspired Win Margin |
 |---|---|---|---|---|
 | `Amorim de mi vida` | 1 | 4 | 25% | 3.0 |
-| `***NoHaalandNoParty` | 1 | 7 | 14% | 2.0 |
 | `Sue-nited FC**` | 1 | 7 | 14% | 1.0 |
-| `Bruno’s Balebas` | 1 | 8 | 12% | 1.0 |
+| `***NoHaalandNoParty` | 1 | 8 | 12% | 2.0 |
 | `Into the WOODwork*` | 1 | 8 | 12% | 11.0 |
+| `Bruno’s Balebas` | 1 | 9 | 11% | 1.0 |
 | `*Saka It To Me Baby` | 0 | 3 | 0% | — |
-| `ChabosSpurs@Law` | 0 | 9 | 0% | — |
-| `Joao Bonito` | 0 | 7 | 0% | — |
-| `Szoboszlickin good` | 0 | 8 | 0% | — |
+| `ChabosSpurs@Law` | 0 | 10 | 0% | — |
+| `Joao Bonito` | 0 | 8 | 0% | — |
+| `Szoboszlickin good` | 0 | 9 | 0% | — |
 | `Thanksgiving Cherki` | 0 | 4 | 0% | — |
 
 ### Waiver-Inspired Losses
@@ -2536,15 +2612,15 @@ Only players added and dropped immediately before that gameweek are attributed t
 | Team | Waiver-Inspired Losses | Total Losses | Share of Losses | Avg Waiver-Inspired Loss Margin |
 |---|---|---|---|---|
 | `Szoboszlickin good` | 2 | 5 | 40% | 6.0 |
-| `*Saka It To Me Baby` | 2 | 10 | 20% | 2.0 |
-| `Amorim de mi vida` | 1 | 9 | 11% | 2.0 |
+| `*Saka It To Me Baby` | 2 | 11 | 18% | 2.0 |
+| `Amorim de mi vida` | 1 | 10 | 10% | 2.0 |
 | `***NoHaalandNoParty` | 0 | 6 | 0% | — |
 | `Bruno’s Balebas` | 0 | 5 | 0% | — |
 | `ChabosSpurs@Law` | 0 | 4 | 0% | — |
-| `Into the WOODwork*` | 0 | 5 | 0% | — |
+| `Into the WOODwork*` | 0 | 6 | 0% | — |
 | `Joao Bonito` | 0 | 6 | 0% | — |
-| `Sue-nited FC**` | 0 | 6 | 0% | — |
-| `Thanksgiving Cherki` | 0 | 9 | 0% | — |
+| `Sue-nited FC**` | 0 | 7 | 0% | — |
+| `Thanksgiving Cherki` | 0 | 10 | 0% | — |
 
 ### Qualifying Matchups
 

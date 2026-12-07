@@ -1,11 +1,11 @@
 rank,team,manager,record,h2h_points,points_for,points_against,avg,avg_weekly_rank,expected_h2h_points,schedule_luck,top_score_weeks,bottom_score_weeks
-1,ChabosSpurs@Law,Alexander Chaban,9-0-4,27,546,488,42.0,5.54,18.89,8.11,1,2
-2,Into the WOODwork*,Luke Lockwood,8-0-5,24,573,492,44.08,5.38,19.11,4.89,2,1
-3,Bruno’s Balebas,Drake Byrd,8-0-5,24,568,554,43.69,5,21.0,3.0,1,0
-4,Szoboszlickin good,Ryan Houseman,8-0-5,24,547,495,42.08,5.54,18.89,5.11,1,2
-5,***NoHaalandNoParty,Ryan Donlan,7-0-6,21,626,538,48.15,4.77,22.0,-1.0,5,2
-6,Sue-nited FC**,Justin Miller,7-0-6,21,565,565,43.46,5.08,21.11,-0.11,1,0
-7,Joao Bonito,Dylan Reid,7-0-6,21,548,506,42.15,5.54,18.89,2.11,2,2
-8,Thanksgiving Cherki,Ethan Ellsworth,4-0-9,12,544,647,41.85,4.77,21.78,-9.78,2,1
-9,Amorim de mi vida,Julius Long,4-0-9,12,503,628,38.69,6.46,15.11,-3.11,1,2
-10,*Saka It To Me Baby,Levi Morant,3-0-10,9,501,608,38.54,6,16.89,-7.89,0,1
+1,ChabosSpurs@Law,Alexander Chaban,10-0-4,30,573,508,40.93,5.79,19.22,10.78,1,2
+2,Bruno’s Balebas,Drake Byrd,9-0-5,27,614,585,43.86,4.79,23.67,3.33,1,0
+3,Szoboszlickin good,Ryan Houseman,9-0-5,27,591,535,42.21,5.36,21.22,5.78,1,2
+4,***NoHaalandNoParty,Ryan Donlan,8-0-6,24,698,581,49.86,4.5,25.0,-1.0,6,2
+5,Into the WOODwork*,Luke Lockwood,8-0-6,24,605,529,43.21,5.5,20.11,3.89,2,1
+6,Joao Bonito,Dylan Reid,8-0-6,24,585,538,41.79,5.57,20.22,3.78,2,2
+7,Sue-nited FC**,Justin Miller,7-0-7,21,585,592,41.79,5.43,21.11,-0.11,1,1
+8,Thanksgiving Cherki,Ethan Ellsworth,4-0-10,12,584,691,41.71,4.79,23.44,-11.44,2,1
+9,Amorim de mi vida,Julius Long,4-0-10,12,546,700,39.0,6.29,17.11,-5.11,1,2
+10,*Saka It To Me Baby,Levi Morant,3-0-11,9,532,654,38.0,6.14,17.56,-8.56,0,1
