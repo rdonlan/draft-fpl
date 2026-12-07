@@ -21,3 +21,6 @@ trade_id,asset_type,asset,from_manager,to_manager
 2026-27-06,Player,Rúben Dias (MCI),Donny,Ryan Houseman
 2026-27-06,Player,Jean-Philippe Mateta (CRY),Ryan Houseman,Donny
 2026-27-06,Player,Neco Williams (NFO),Ryan Houseman,Donny
+2026-27-07,Player,Viktor Gyökeres (ARS),Julius,Levi
+2026-27-07,Draft Pick,2027 4th-round pick (via Julius),Julius,Levi
+2026-27-07,Player,Kai Havertz (ARS),Levi,Julius

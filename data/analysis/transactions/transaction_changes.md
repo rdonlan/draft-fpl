@@ -40,3 +40,9 @@
 - Player: Jean-Philippe Mateta (CRY) — Ryan Houseman → Donny
 - Player: Neco Williams (NFO) — Ryan Houseman → Donny
 
+## 2026-27-07
+
+- Player: Viktor Gyökeres (ARS) — Julius → Levi
+- Draft Pick: 2027 4th-round pick (via Julius) — Julius → Levi
+- Player: Kai Havertz (ARS) — Levi → Julius
+

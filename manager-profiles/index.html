@@ -731,6 +731,34 @@
       outline-offset: 2px;
       border-radius: 4px;
     }
+    .site-sort-button {
+      display: block;
+      position: relative;
+      width: 100%;
+      padding: 0 1.2em 0 0;
+      border: 0;
+      background: transparent;
+      color: inherit;
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
+    .site-sort-button::after {
+      content: "↕";
+      position: absolute;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.78em;
+      opacity: 0.7;
+    }
+    th[data-site-sort-state="asc"] .site-sort-button::after { content: "▲"; }
+    th[data-site-sort-state="desc"] .site-sort-button::after { content: "▼"; }
+    .site-sort-button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
     .keeper-view-switcher {
       margin: 18px 0 22px;
       padding: 12px;
@@ -5858,7 +5886,7 @@
 <tbody>
 <tr><td data-label="Metric">Belt Fights</td><td data-label="Value">0</td></tr>
 <tr><td data-label="Metric">Cup Meetings</td><td data-label="Value">1 (Levi Morant 0-0-1, Julius Long 1-0-0)</td></tr>
-<tr><td data-label="Metric">Trades</td><td data-label="Value">4</td></tr>
+<tr><td data-label="Metric">Trades</td><td data-label="Value">5</td></tr>
 </tbody></table></div>
 </article>
 <article class="rivalry-card" data-rivalry-card data-manager-a="Drake Byrd" data-manager-b="Dylan Reid" hidden>
@@ -10031,6 +10059,128 @@
       headerCells[initialSortIndex].setAttribute("aria-sort", "descending");
     }
   });
+})();
+</script>
+  <script>
+(() => {
+  const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
+  const missing = /^(?:—|–|-|n\/a|not saved|none)$/i;
+
+  const cellText = (row, index) => row.cells[index]?.textContent.trim() || "";
+  const sortValue = (text) => {
+    const value = text.replace(/,/g, "").replace(/\u00a0/g, " ").replace(/−/g, "-").trim();
+    if (!value || missing.test(value)) return null;
+
+    const movement = value.match(/^([↑↓→])\s*([+-]?\d+(?:\.\d+)?)/);
+    if (movement) {
+      const sign = movement[1] === "↓" ? -1 : movement[1] === "↑" ? 1 : 0;
+      return { kind: "number", value: sign * Number(movement[2]) };
+    }
+
+    const record = value.match(/^(\d+)-(\d+)-(\d+)$/);
+    if (record) {
+      const wins = Number(record[1]), draws = Number(record[2]), losses = Number(record[3]);
+      return { kind: "record", value: wins * 3 + draws, wins, losses };
+    }
+
+    const numeric = value.match(/^[#£€$]?\s*([+-]?\d+(?:\.\d+)?)(?:\s*(?:%|pp|pts?|points?))?(?:\s*\/\s*\d+(?:\.\d+)?)?$/i);
+    if (numeric) return { kind: "number", value: Number(numeric[1]) };
+
+    const leading = value.match(/^([+-]?\d+(?:\.\d+)?)(?=\s|[(/%]|$)/);
+    if (leading) return { kind: "number", value: Number(leading[1]) };
+    return { kind: "text", value };
+  };
+
+  const columnKind = (rows, index) => {
+    const kinds = rows.map((row) => sortValue(cellText(row, index))?.kind).filter(Boolean);
+    return kinds.length && kinds.every((kind) => kind === kinds[0]) ? kinds[0] : "text";
+  };
+
+  const defaultDirection = (label, kind) => {
+    if (kind === "text") return "asc";
+    return /\b(rank|position|place|seed)\b/i.test(label) && !/\bchange\b/i.test(label) ? "asc" : "desc";
+  };
+
+  const prepare = (table) => {
+    if (table.dataset.sortReady === "true" || table.dataset.siteSortReady === "true") return;
+    const head = table.tHead;
+    const body = table.tBodies[0];
+    if (!head || head.rows.length !== 1 || !body) return;
+    const headers = Array.from(head.rows[0].cells);
+    if (!headers.length || headers.some((header) =>
+      header.tagName !== "TH" || header.colSpan !== 1 || header.rowSpan !== 1 ||
+      header.querySelector("button, select, input")
+    )) return;
+
+    table.dataset.siteSortReady = "true";
+    headers.forEach((header, index) => {
+      const label = header.textContent.trim();
+      const button = document.createElement("button");
+      const content = document.createElement("span");
+      button.type = "button";
+      button.className = "site-sort-button";
+      button.setAttribute("aria-label", "Sort by " + label);
+      content.className = "site-sort-label";
+      while (header.firstChild) content.appendChild(header.firstChild);
+      button.appendChild(content);
+      header.appendChild(button);
+      header.setAttribute("aria-sort", "none");
+
+      button.addEventListener("click", () => {
+        const rows = Array.from(body.rows);
+        if (rows.length < 2 || rows.some((row) =>
+          Array.from(row.cells).some((cell) => cell.colSpan !== 1 || cell.rowSpan !== 1)
+        )) return;
+        rows.forEach((row, rowIndex) => {
+          if (row.dataset.siteOriginalIndex === undefined) row.dataset.siteOriginalIndex = String(rowIndex);
+        });
+        const kind = columnKind(rows, index);
+        const direction = table.dataset.siteSortIndex === String(index)
+          ? (table.dataset.siteSortDirection === "asc" ? "desc" : "asc")
+          : defaultDirection(label, kind);
+
+        rows.sort((a, b) => {
+          const textA = cellText(a, index), textB = cellText(b, index);
+          const valueA = sortValue(textA), valueB = sortValue(textB);
+          if (!valueA && !valueB) return Number(a.dataset.siteOriginalIndex) - Number(b.dataset.siteOriginalIndex);
+          if (!valueA) return 1;
+          if (!valueB) return -1;
+          let result = 0;
+          if (kind === "record") {
+            result = valueA.value - valueB.value || valueA.wins - valueB.wins || valueB.losses - valueA.losses;
+          } else if (kind === "number") {
+            result = valueA.value - valueB.value;
+          } else {
+            result = collator.compare(textA, textB);
+          }
+          return result ? (direction === "asc" ? result : -result)
+            : Number(a.dataset.siteOriginalIndex) - Number(b.dataset.siteOriginalIndex);
+        });
+
+        const fragment = document.createDocumentFragment();
+        rows.forEach((row) => fragment.appendChild(row));
+        body.appendChild(fragment);
+        table.dataset.siteSortIndex = String(index);
+        table.dataset.siteSortDirection = direction;
+        headers.forEach((cell, cellIndex) => {
+          const state = cellIndex === index ? direction : "";
+          cell.dataset.siteSortState = state;
+          cell.setAttribute("aria-sort", state === "asc" ? "ascending" : state === "desc" ? "descending" : "none");
+        });
+      });
+    });
+  };
+
+  document.querySelectorAll("table").forEach(prepare);
+  new MutationObserver((changes) => {
+    changes.forEach((change) => {
+      change.addedNodes.forEach((node) => {
+        if (node.nodeType !== 1) return;
+        if (node.matches?.("table")) prepare(node);
+        node.querySelectorAll?.("table").forEach(prepare);
+      });
+    });
+  }).observe(document.body, { childList: true, subtree: true });
 })();
 </script>
   <script>
